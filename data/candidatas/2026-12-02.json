@@ -1,0 +1,420 @@
+{
+ "generado": "2026-12-02T08:59:06",
+ "fecha_barrido": "02-12-2026 08:59",
+ "candidatas": [
+  {
+   "palabras": [
+    "datalogger"
+   ],
+   "registro": {
+    "id": "1057500-94-LE26",
+    "nombre": "SERVICIO DE CALIBRACION DATALOGGER",
+    "entidad": "SERVICIO DE SALUD METROPOLITANO SUR ORIENTE - Bienes y Servicios",
+    "region": "Metropolitana",
+    "comuna": "Puente Alto",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "36 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057500-94-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "15-12-2026 15:00",
+    "fcierre_iso": "2026-12-15T15:00:00",
+    "finicio_preguntas_raw": "30-11-2026 16:35",
+    "finicio_preguntas_iso": "2026-11-30T16:35:00",
+    "ffinal_preguntas_raw": "07-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-07T16:00:00",
+    "frespuestas_raw": "11-12-2026 15:00",
+    "frespuestas_iso": "2026-12-11T15:00:00",
+    "fapertura_tecnica_raw": "15-12-2026 15:01",
+    "fapertura_tecnica_iso": "2026-12-15T15:01:00",
+    "fapertura_economica_raw": "15-12-2026 15:01",
+    "fapertura_economica_iso": "2026-12-15T15:01:00",
+    "fadjudicacion_raw": "31-01-2027 15:00",
+    "fadjudicacion_iso": "2027-01-31T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "Garantizar que las mediciones de temperatura y humedad del datalogger Elitech RC-4HC sean exactas, confiables y tengan validez legal y técnica ante auditorías.",
+    "tipo": "LE",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Control de calidad · Ensayo y calibrado de equipos · “SERVICIO DE CALIBRACION DATALOGGER”,"
+    ],
+    "fuente_financiamiento": "SERVICIO DE SALUD METROPOLITANO SUR ORIENTE"
+   }
+  },
+  {
+   "palabras": [
+    "SSR",
+    "pozo profundo"
+   ],
+   "registro": {
+    "id": "1469-426-LP26",
+    "nombre": "PERFORACIÓN DE POZO PROFUNDO PARA SSR EN ANGOL",
+    "entidad": "UNIVERSIDAD DE TALCA - Universidad de Talca",
+    "region": "Maule",
+    "comuna": "Talca",
+    "fpub": "01-12-2026",
+    "monto_raw": "$150.000.000",
+    "monto_num": 150000000,
+    "plazo": "60 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-426-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 19:00",
+    "fcierre_iso": "2026-12-21T19:00:00",
+    "finicio_preguntas_raw": "01-12-2026 14:57",
+    "finicio_preguntas_iso": "2026-12-01T14:57:00",
+    "ffinal_preguntas_raw": "11-12-2026 18:30",
+    "ffinal_preguntas_iso": "2026-12-11T18:30:00",
+    "frespuestas_raw": "16-12-2026 18:30",
+    "frespuestas_iso": "2026-12-16T18:30:00",
+    "fapertura_tecnica_raw": "22-12-2026 10:00",
+    "fapertura_tecnica_iso": "2026-12-22T10:00:00",
+    "fapertura_economica_raw": "22-12-2026 10:00",
+    "fapertura_economica_iso": "2026-12-22T10:00:00",
+    "fadjudicacion_raw": "04-02-2027 18:43",
+    "fadjudicacion_iso": "2027-02-04T18:43:00"
+   },
+   "contexto": {
+    "descripcion": "Contratación integral, bajo precio unitario, para ejecutar un\r\npozo profundo destinado al SSR Parque Los Álamos.\r\nPerforación base referencial de 70 m de profundidad y\r\ndiámetro mínimo de 12, mediante Rotopercusión Dual\r\nRotary muestreo y control de perforación; proposición y\r\nhabilitación del sistema captante.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de perforación del pozo petrolero · Servicios de perforación de pozo · Perforación, habilitación y ensayos de pozo profundo para\r\nSSR Parque Los Álamos, comuna de Angol, Región de La\r\nAraucanía."
+    ],
+    "fuente_financiamiento": "Extrapresupuestario  Convenio DGOP-UTalca. FCI-PE"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-24-O126",
+    "nombre": "AMPLIACIÓN Y MEJORAMIENTO SSR QUEBRADA HERRERA, COMUNA DE PUTAENDO",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-24-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "05-01-2027 10:30",
+    "fcierre_iso": "2027-01-05T10:30:00",
+    "finicio_preguntas_raw": "30-11-2026 15:21",
+    "finicio_preguntas_iso": "2026-11-30T15:21:00",
+    "ffinal_preguntas_raw": "15-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-15T12:00:00",
+    "frespuestas_raw": "22-12-2026 18:00",
+    "frespuestas_iso": "2026-12-22T18:00:00",
+    "fapertura_tecnica_raw": "05-01-2027 10:31",
+    "fapertura_tecnica_iso": "2027-01-05T10:31:00",
+    "fapertura_economica_raw": "15-01-2027 10:30",
+    "fapertura_economica_iso": "2027-01-15T10:30:00",
+    "fadjudicacion_raw": "20-04-2027 18:00",
+    "fadjudicacion_iso": "2027-04-20T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "AMPLIACIÓN Y MEJORAMIENTO SSR QUEBRADA HERRERA, COMUNA DE PUTAENDO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "3621-68-LE26",
+    "nombre": "MEJORAMIENTO DE ALCANTARILLADO SUR LA VEGA",
+    "entidad": "I MUNICIPALIDAD DE CABILDO - I MUNICIPALIDAD DE CABILDO",
+    "region": "Valparaíso",
+    "comuna": "Cabildo",
+    "fpub": "30-11-2026",
+    "monto_raw": "$14.638.735",
+    "monto_num": 14638735,
+    "plazo": "75 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3621-68-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "15-12-2026 10:30",
+    "fcierre_iso": "2026-12-15T10:30:00",
+    "finicio_preguntas_raw": "30-11-2026 10:31",
+    "finicio_preguntas_iso": "2026-11-30T10:31:00",
+    "ffinal_preguntas_raw": "06-12-2026 23:00",
+    "ffinal_preguntas_iso": "2026-12-06T23:00:00",
+    "frespuestas_raw": "08-12-2026 17:30",
+    "frespuestas_iso": "2026-12-08T17:30:00",
+    "fapertura_tecnica_raw": "15-12-2026 10:31",
+    "fapertura_tecnica_iso": "2026-12-15T10:31:00",
+    "fapertura_economica_raw": "17-12-2026 10:31",
+    "fapertura_economica_iso": "2026-12-17T10:31:00",
+    "fadjudicacion_raw": "22-01-2027 18:00",
+    "fadjudicacion_iso": "2027-01-22T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO DE ALCANTARILLADO INFRAESTRUCTURA SERVICIO URGANCIA RURAL SUR LA VEGA",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · MEJORAMIENTO ALCANTARILLADO SERVICIO DE URGENCIA RURAL, LA VEGA"
+    ],
+    "fuente_financiamiento": "inversión municipal"
+   }
+  },
+  {
+   "palabras": [
+    "hidrogeológico"
+   ],
+   "registro": {
+    "id": "4377-73-LE26",
+    "nombre": "ESTUDIO DE CARACTERIZACIÓN HIDROGEOLÓGICA PARA TERRENO VILLA SAN ROSENDO LOCALIDAD RURAL CASABLANCA",
+    "entidad": "I MUNICIPALIDAD DE SAN ROSENDO - Ilustre Municipalidad de San Rosendo",
+    "region": "Biobío",
+    "comuna": "",
+    "fpub": "01-12-2026",
+    "monto_raw": "$10.000.000",
+    "monto_num": 10000000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4377-73-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "15-12-2026 13:30",
+    "fcierre_iso": "2026-12-15T13:30:00",
+    "finicio_preguntas_raw": "01-12-2026 17:20",
+    "finicio_preguntas_iso": "2026-12-01T17:20:00",
+    "ffinal_preguntas_raw": "07-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-07T12:00:00",
+    "frespuestas_raw": "09-12-2026 18:00",
+    "frespuestas_iso": "2026-12-09T18:00:00",
+    "fapertura_tecnica_raw": "15-12-2026 13:45",
+    "fapertura_tecnica_iso": "2026-12-15T13:45:00",
+    "fapertura_economica_raw": "15-12-2026 13:45",
+    "fapertura_economica_iso": "2026-12-15T13:45:00",
+    "fadjudicacion_raw": "18-12-2026 18:00",
+    "fadjudicacion_iso": "2026-12-18T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "contratación y ejecución del ESTUDIO DE CARACTERIZACIÓN HIDROGEOLÓGICA PARA TERRENO VILLA SAN ROSENDO LOCALIDAD RURAL CASABLANCA. \r\nEn la localidad existe la necesidad de materializar 1 pozo profundo para abastecer al menos 160 arranques de agua potable.\r\n\r\nUtilizando los parámetros establecidos por SEREMI de Salud, se estima que se requiere la construcción de pozo con un caudal mínimo mayor a los 3,5 lt/seg.\r\n",
+    "tipo": "LE",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios gestión y proceso de datos e información sobre petróleo y gas / Servicios de interpretación y traducción del campo petrolífero · Servicios de geología · \r\nDe acuerdo a Bases Administrativas y Términos de referencia",
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios relativos a la meteorología y ciencias de la tierra / Oceanografía e hidrología · Estudios hidrológicos · De acuerdo a Bases Administrativas y Términos de referencia"
+    ],
+    "fuente_financiamiento": "Recursos Municipales "
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural",
+    "sondaje"
+   ],
+   "registro": {
+    "id": "5661-65-O126",
+    "nombre": "CONSTRUCCION SERVICIO SANITARIO RURAL DE LOS VENADOS, MARIQUINA SONDAJE",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - XIV Región",
+    "region": "Los Ríos",
+    "comuna": "",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5661-65-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "07-01-2027 11:00",
+    "fcierre_iso": "2027-01-07T11:00:00",
+    "finicio_preguntas_raw": "30-11-2026 16:01",
+    "finicio_preguntas_iso": "2026-11-30T16:01:00",
+    "ffinal_preguntas_raw": "21-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-21T12:00:00",
+    "frespuestas_raw": "30-12-2026 16:00",
+    "frespuestas_iso": "2026-12-30T16:00:00",
+    "fapertura_tecnica_raw": "07-01-2027 11:01",
+    "fapertura_tecnica_iso": "2027-01-07T11:01:00",
+    "fapertura_economica_raw": "22-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-22T11:00:00",
+    "fadjudicacion_raw": "04-03-2027 12:00",
+    "fadjudicacion_iso": "2027-03-04T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "CONSTRUCCION SERVICIO SANITARIO RURAL DE LOS VENADOS, MARIQUINA SONDAJE",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial MOP. "
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural",
+    "sondaje"
+   ],
+   "registro": {
+    "id": "5661-74-O126",
+    "nombre": "CONSTRUCCIÓN SERVICIO SANITARIO RURAL DE EL REBELLÍN, VALDIVIA SONDAJE",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - XIV Región",
+    "region": "Los Ríos",
+    "comuna": "",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5661-74-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "07-01-2027 10:59",
+    "fcierre_iso": "2027-01-07T10:59:00",
+    "finicio_preguntas_raw": "30-11-2026 16:01",
+    "finicio_preguntas_iso": "2026-11-30T16:01:00",
+    "ffinal_preguntas_raw": "21-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-21T12:00:00",
+    "frespuestas_raw": "30-12-2026 12:00",
+    "frespuestas_iso": "2026-12-30T12:00:00",
+    "fapertura_tecnica_raw": "07-01-2027 11:00",
+    "fapertura_tecnica_iso": "2027-01-07T11:00:00",
+    "fapertura_economica_raw": "22-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-22T11:00:00",
+    "fadjudicacion_raw": "01-03-2027 12:00",
+    "fadjudicacion_iso": "2027-03-01T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "CONSTRUCCIÓN SERVICIO SANITARIO RURAL DE EL REBELLÍN, VALDIVIA SONDAJE",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial MOP. "
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "5908-42-LP26",
+    "nombre": "DISEÑO “CONSTRUCCIÓN SISTEMA DE ALCANTARILLADO Y AGUAS SERVIDAS DE LA LOCALIDAD DE PISAGUA”",
+    "entidad": "ILUSTRE MUNICIPALIDAD DE HUARA - SECPLAC",
+    "region": "Tarapacá",
+    "comuna": "Huara",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "170 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5908-42-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 16:00",
+    "fcierre_iso": "2026-12-21T16:00:00",
+    "finicio_preguntas_raw": "30-11-2026 18:31",
+    "finicio_preguntas_iso": "2026-11-30T18:31:00",
+    "ffinal_preguntas_raw": "07-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-07T16:00:00",
+    "frespuestas_raw": "11-12-2026 17:00",
+    "frespuestas_iso": "2026-12-11T17:00:00",
+    "fapertura_tecnica_raw": "21-12-2026 16:01",
+    "fapertura_tecnica_iso": "2026-12-21T16:01:00",
+    "fapertura_economica_raw": "21-12-2026 16:01",
+    "fapertura_economica_iso": "2026-12-21T16:01:00",
+    "fadjudicacion_raw": "26-02-2027 17:30",
+    "fadjudicacion_iso": "2027-02-26T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "Contratar una consultoría para elaborar el diseño del proyecto denominado “CONSTRUCCIÓN SISTEMA DE ALCANTARILLADO Y AGUAS SERVIDAS DE LA LOCALIDAD DE PISAGUA”, código BIP 40042619-0. La consultoría comprende tres etapas: antecedentes preliminares, anteproyecto y proyecto definitivo, de conformidad con las Bases Administrativas y los Términos Técnicos de Referencia.",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Consultores hidráulicos · DISEÑO “CONSTRUCCIÓN SISTEMA DE ALCANTARILLADO Y AGUAS SERVIDAS DE LA LOCALIDAD DE PISAGUA”, CÓDIGO BIP 40042619-0                \r\n"
+    ],
+    "fuente_financiamiento": "FONDOS SERVIU - PPL PISAGUA"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "818-15-O126",
+    "nombre": "Cons. SSR Punta Carrera, Punta Arenas",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - XII Región",
+    "region": "Magallanes",
+    "comuna": "Punta Arenas",
+    "fpub": "30-11-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=818-15-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "17-12-2026 09:30",
+    "fcierre_iso": "2026-12-17T09:30:00",
+    "finicio_preguntas_raw": "30-11-2026 10:01",
+    "finicio_preguntas_iso": "2026-11-30T10:01:00",
+    "ffinal_preguntas_raw": "04-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-04T15:00:00",
+    "frespuestas_raw": "10-12-2026 15:00",
+    "frespuestas_iso": "2026-12-10T15:00:00",
+    "fapertura_tecnica_raw": "17-12-2026 10:00",
+    "fapertura_tecnica_iso": "2026-12-17T10:00:00",
+    "fapertura_economica_raw": "17-12-2026 10:00",
+    "fapertura_economica_iso": "2026-12-17T10:00:00",
+    "fadjudicacion_raw": "29-12-2026 12:00",
+    "fadjudicacion_iso": "2026-12-29T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "Consiste en la conservación del Sistema de Agua Potable Rural de Punta Carrera mediante mejoras en la línea de impulsión, reposición de equipos de bombeo y dosificación, mantención eléctrica y pintura de la caseta de tratamiento. Incluye optimizar cámaras de ventosas y desagüe, limpieza y pintado del estanque, reparación del cierre perimetral, pilón de abastecimiento y lavado de la red.\r\n\r\n",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "948354-180-LP26",
+    "nombre": "CONTRATACIÓN DEL SERVICIO DE LIMPIEZA DE CÁMARAS DE ALCANTARILLADO DEL HOSPITAL DIPRECA",
+    "entidad": "FONDO HOSPITAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE - Unidad de Compra de Bienes y Servicios",
+    "region": "Metropolitana",
+    "comuna": "Las Condes",
+    "fpub": "30-11-2026",
+    "monto_raw": "$180.000.000",
+    "monto_num": 180000000,
+    "plazo": "36 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=948354-180-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 16:00",
+    "fcierre_iso": "2026-12-21T16:00:00",
+    "finicio_preguntas_raw": "30-11-2026 17:01",
+    "finicio_preguntas_iso": "2026-11-30T17:01:00",
+    "ffinal_preguntas_raw": "04-12-2026 17:00",
+    "ffinal_preguntas_iso": "2026-12-04T17:00:00",
+    "frespuestas_raw": "10-12-2026 17:00",
+    "frespuestas_iso": "2026-12-10T17:00:00",
+    "fapertura_tecnica_raw": "21-12-2026 16:01",
+    "fapertura_tecnica_iso": "2026-12-21T16:01:00",
+    "fapertura_economica_raw": "21-12-2026 16:01",
+    "fapertura_economica_iso": "2026-12-21T16:01:00",
+    "fadjudicacion_raw": "29-04-2027 18:00",
+    "fadjudicacion_iso": "2027-04-29T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "El Hospital de la Dirección de Previsión de Carabineros de Chile, ubicado en Vital Apoquindo N°1.200, Comuna de Las Condes, Región Metropolitana, en adelante “EL HOSPITAL”, llama a Licitación Pública para Contratación del Servicio de Mantenimiento de Barrera Vehícular, en adelante “EL SERVICIO”, por un periodo de 36 meses, cuyas características y requisitos técnicos constan en las Bases Administrativas y Técnicas de esta Licitación con sus respectivos anexos.",
+    "tipo": "LP",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO DE CÁMARAS DE ALCANTARILLADO"
+    ],
+    "fuente_financiamiento": "FONDO HOSPITAL DIPRECA"
+   }
+  }
+ ]
+}

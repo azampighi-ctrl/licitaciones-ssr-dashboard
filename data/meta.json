@@ -1,16 +1,19 @@
 {
  "fecha_barrido": "30-11-2026 07:57",
  "api": {
-  "fecha": "2026-12-01T08:57:27",
-  "peticiones": 79,
-  "activas": 4529,
-  "candidatas": 8,
+  "fecha": "2026-12-02T08:59:06",
+  "peticiones": 68,
+  "activas": 4599,
+  "candidatas": 10,
   "excluidas_construccion_mantencion": 36,
-  "actualizadas": 0,
+  "actualizadas": 3,
   "actas": 0,
   "errores": 0,
   "postulaciones_detectadas": 0,
-  "novedades": []
+  "novedades": [
+   "1506-29-O126 «DISEÑO MEJORAMIENTO ESTABILIZACIÓN DE TALUDES SSR SANTA OLGA-LOS AROMOS, CONSTITUCIÓN»: estado Cerrada → Revocada.",
+   "4353-31-LE26 «ENSAYES DE LABORATORIO PARA EXPLORACION DE SUELOS ESTUDIOS GEOTECNICO ESTUDIO GEOFISICO ReMi DE PROYECTO: LOTEO 80 VIVIENDAS SOCIALES VICUÑA MACKENNA ALTO ORIENTE COMUNA DE FREIRINA»: estado Publicada → Cerrada."
+  ]
  },
  "ultimo_resumen": {
   "nuevas": 0,
