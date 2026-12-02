@@ -648,5 +648,40 @@
   "nombre": "Mejoramiento SSR Pellines",
   "motivo": "Obra civil de mejoramiento del SSR (estanque, redes, arranques) de la DOH; es construcción.",
   "fecha": "28-11-2026"
+ },
+ "1057500-94-LE26": {
+  "nombre": "SERVICIO DE CALIBRACION DATALOGGER",
+  "motivo": "Calibración de datalogger de temperatura y humedad de uso clínico/general (Servicio de Salud); no corresponde a instrumentación hídrica ni ambiental.",
+  "fecha": "02-12-2026"
+ },
+ "1504-24-O126": {
+  "nombre": "AMPLIACIÓN Y MEJORAMIENTO SSR QUEBRADA HERRERA, COMUNA DE PUTAENDO",
+  "motivo": "Ampliación y mejoramiento de SSR licitado como obra (tipo O1, DOH); no es ingeniería ni estudio.",
+  "fecha": "02-12-2026"
+ },
+ "3621-68-LE26": {
+  "nombre": "MEJORAMIENTO DE ALCANTARILLADO SUR LA VEGA",
+  "motivo": "Obra civil de mejoramiento de alcantarillado de un servicio de urgencia rural; construcción.",
+  "fecha": "02-12-2026"
+ },
+ "5661-65-O126": {
+  "nombre": "CONSTRUCCION SERVICIO SANITARIO RURAL DE LOS VENADOS, MARIQUINA SONDAJE",
+  "motivo": "Construcción de SSR con sondaje (obra tipo O1, DOH); no es estudio.",
+  "fecha": "02-12-2026"
+ },
+ "5661-74-O126": {
+  "nombre": "CONSTRUCCIÓN SERVICIO SANITARIO RURAL DE EL REBELLÍN, VALDIVIA SONDAJE",
+  "motivo": "Construcción de SSR con sondaje (obra tipo O1, DOH); no es estudio.",
+  "fecha": "02-12-2026"
+ },
+ "818-15-O126": {
+  "nombre": "Cons. SSR Punta Carrera, Punta Arenas",
+  "motivo": "Conservación de sistema APR (obra de mantención y reposición de equipos, DOH).",
+  "fecha": "02-12-2026"
+ },
+ "948354-180-LP26": {
+  "nombre": "CONTRATACIÓN DEL SERVICIO DE LIMPIEZA DE CÁMARAS DE ALCANTARILLADO DEL HOSPITAL DIPRECA",
+  "motivo": "Servicio de limpieza y mantención de cámaras de alcantarillado de un hospital; operación/mantención.",
+  "fecha": "02-12-2026"
  }
 }
