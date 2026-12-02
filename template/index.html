@@ -101,38 +101,8 @@
   }
   #global-search:focus{ outline:none; border-color:var(--blue-700); box-shadow:0 0 0 2px rgba(0,96,156,0.15); }
 
-  .hdg-badge{ display:inline-block; margin-left:6px; padding:1px 7px; border-radius:9px; font-size:10.5px; font-weight:bold; background:var(--green-bg); color:var(--green); white-space:nowrap; }
-  .ofer-row.es-hdg{ background:var(--green-bg); }
-
   .category-block{ margin-bottom:28px; }
   .category-block.hidden{ display:none; }
-  /* Pestaña Postulaciones HDG */
-  tr.post-detail{ display:none; }
-  tr.post-detail.open{ display:table-row; }
-  .oferentes-toggle{ background:var(--blue-700); color:#fff; border:none; padding:4px 9px; border-radius:5px; cursor:pointer; font-size:12px; white-space:nowrap; }
-  .oferentes-toggle.open{ background:var(--blue-900); }
-  .ofer-box{ padding:6px 4px; display:flex; flex-direction:column; gap:4px; }
-  .ofer-row{ display:flex; align-items:center; gap:10px; padding:5px 9px; background:var(--gray-50,#f6f8fc); border-radius:5px; }
-  .ofer-name{ flex:1; font-weight:600; }
-  .ofer-monto{ font-variant-numeric:tabular-nums; color:var(--blue-900,#1F3864); font-weight:600; }
-  .post-toolbar{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:10px; padding:10px 12px; background:var(--gray-50,#f6f8fc); border:1px solid var(--gray-200,#e2e8f0); border-radius:8px; }
-  .post-nota{ font-size:12px; color:#5f6b7a; flex:1; min-width:220px; }
-  /* Edición de postulaciones */
-  .post-btn{ display:inline-block; margin-top:8px; background:var(--white); color:var(--blue-700); border:1px solid var(--blue-700); border-radius:14px; padding:3px 10px; font-size:11.5px; cursor:pointer; white-space:nowrap; font-family:inherit; }
-  .post-btn:hover{ background:var(--blue-100); }
-  .post-btn.on{ background:var(--green-bg); color:var(--green); border-color:var(--green); }
-  .post-btn:disabled, .post-sel:disabled, .post-notas:disabled{ opacity:.55; cursor:wait; }
-  .post-sel{ border:1px solid var(--gray-200); border-radius:5px; padding:4px 6px; font-size:12px; font-family:inherit; background:var(--white); }
-  .post-notas{ width:100%; min-width:160px; min-height:34px; border:1px solid var(--gray-200); border-radius:5px; padding:5px 7px; font-size:12px; font-family:inherit; resize:vertical; }
-  .post-sel:focus, .post-notas:focus{ outline:none; border-color:var(--blue-700); box-shadow:0 0 0 2px rgba(0,96,156,0.15); }
-  .post-quitar{ background:none; border:none; color:var(--gray-400); font-size:11px; cursor:pointer; padding:4px 0 0; text-decoration:underline; font-family:inherit; }
-  .post-quitar:hover{ color:var(--red); }
-  .post-meta{ font-size:10.5px; color:var(--gray-400); margin-top:4px; }
-  .link-btn{ background:var(--white); border:1px solid var(--gray-200); border-radius:6px; padding:6px 12px; font-size:12px; cursor:pointer; color:var(--gray-700); font-family:inherit; }
-  .link-btn:hover{ border-color:var(--blue-700); color:var(--blue-700); }
-  .toast{ position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:var(--blue-900); color:#fff; padding:10px 16px; border-radius:8px; font-size:13px; box-shadow:0 4px 14px rgba(0,0,0,.18); z-index:50; max-width:calc(100% - 32px); opacity:0; transition:opacity .2s; pointer-events:none; }
-  .toast.show{ opacity:1; }
-  .toast.error{ background:var(--red); }
   .todas-seccion{ margin-bottom:22px; }
   .seccion-titulo{ font-size:14px; color:var(--blue-900); margin:0 0 8px; padding-bottom:4px; border-bottom:2px solid var(--hdg-green); display:flex; align-items:center; gap:8px; }
   .seccion-titulo svg{ color:var(--blue-700); }
@@ -184,8 +154,7 @@
   .badge-avoid{ background:var(--red-bg); color:var(--red); margin-top:3px; }
   /* Welko SpA: naranja corporativo #FF6C0E */
   .badge-welko{ background:#FFE9DB; color:#B84400; font-size:10px; padding:1px 7px; }
-  .nav-item[data-tab="Equipos e Instrumentación (Welko)"] .nav-ico, .nav-item[data-tab="Seguimiento Welko"] .nav-ico{ color:#FF6C0E; }
-  .category-block[data-cat="Seguimiento Welko"] .category-header h3 svg{ color:#FF6C0E; }
+  .nav-item[data-tab="Equipos e Instrumentación (Welko)"] .nav-ico{ color:#FF6C0E; }
   .category-block[data-cat="Equipos e Instrumentación (Welko)"] .category-header h3 svg,
   .seccion-titulo.welko svg{ color:#FF6C0E; }
 
@@ -268,32 +237,20 @@ const AGUAS_LLUVIAS = "Aguas Lluvias";
 const ACTIVE_CATEGORIES = ["Diseños SSR/APR", "Estudios Hidrogeológicos", "Estudio Tarifario", "Diagnósticos Técnicos", "Gestión Hídrica", AGUAS_LLUVIAS, WELKO];
 // Welko va totalmente aparte: las vistas, contadores y cierres próximos de Hidrogestión la excluyen.
 const HDG_CATEGORIES = ACTIVE_CATEGORIES.filter(c => c !== WELKO);
-const WELKO_SEG = "Seguimiento Welko";
 const esWelko = t => t.categoria === WELKO;
 const GESTION_HIDRICA = "Gestión Hídrica";
-const POST_CIERRE_CATEGORIES = ["Apertura Oferta Técnica", "Apertura Oferta Económica", "Resultados"];
-// Pestaña transversal: licitaciones a las que HDG postuló (flag `aplicamos`),
-// independiente de la etapa (categoria_display). Reemplaza en la barra a "Pasadas".
-const POSTULACIONES = "Postulaciones HDG";
-
 // ── Vistas de la barra lateral ─────────────────────────────────────────────
-// Vigentes: aún se puede ofertar (fecha de cierre futura). Seguimiento: post-cierre.
+// Solo se listan licitaciones vigentes: aquellas a las que aún se puede ofertar (fecha de cierre futura).
 const SSR_CATS = ["Diseños SSR/APR", "Diagnósticos Técnicos", "Estudio Tarifario"];
-const EVALUACION = "En evaluación";
-const PASADAS = "Pasadas";
 const ICONOS = {
   "Todas": '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   "SSR": '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 11.5c-1.6 2-2.4 3.3-2.4 4.3a2.4 2.4 0 0 0 4.8 0c0-1-.8-2.3-2.4-4.3z"/>',
   "Estudios Hidrogeológicos": '<path d="M3 7c2.5-1.5 4.5-1.5 7 0s4.5 1.5 7 0 3-1 4-1"/><path d="M3 12c2.5-1.5 4.5-1.5 7 0s4.5 1.5 7 0 3-1 4-1"/><path d="M3 17c2.5-1.5 4.5-1.5 7 0s4.5 1.5 7 0 3-1 4-1"/><path d="M12 3v18"/>',
   "Gestión Hídrica": '<path d="M2 8c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0"/><path d="M2 13c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0"/><path d="M2 18c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0"/>',
-  "En evaluación": '<path d="M6 3h12"/><path d="M6 21h12"/><path d="M7 3c0 5 5 6 5 9s-5 4-5 9"/><path d="M17 3c0 5-5 6-5 9s5 4 5 9"/>',
-  "Postulaciones HDG": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M8.5 13l2.5 2.5 4.5-5"/>',
-  "Pasadas": '<rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8"/><path d="M10 12h4"/>',
   "Diseños SSR/APR": '<path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/>',
   "Diagnósticos Técnicos": '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
   "Estudio Tarifario": '<path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/>',
   [AGUAS_LLUVIAS]: '<path d="M7 15a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 7.5a3.5 3.5 0 0 1 .5 7"/><path d="M8 18l-1 2.5"/><path d="M12 18l-1 2.5"/><path d="M16 18l-1 2.5"/>',
-  [WELKO_SEG]: '<path d="M6 3h12"/><path d="M6 21h12"/><path d="M7 3c0 5 5 6 5 9s-5 4-5 9"/><path d="M17 3c0 5-5 6-5 9s5 4 5 9"/>',
   [WELKO]: '<path d="M4.5 17a8 8 0 1 1 15 0"/><path d="M12 13l4-4"/><circle cx="12" cy="13" r="1.3"/><path d="M3 20h18"/>',
 };
 function icono(clave, size){
@@ -302,35 +259,26 @@ function icono(clave, size){
   return `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 }
 const VISTAS = [
-  { grupo: "Hidrogestión · vigentes", clave: "Todas", etiqueta: "Vigentes HDG", desc: "Licitaciones de Hidrogestión SpA a las que aún se puede ofertar, agrupadas por categoría." },
-  { grupo: "Hidrogestión · vigentes", clave: "SSR", etiqueta: "SSR / APR", desc: "Diseños, diagnósticos técnicos y estudios tarifarios de servicios sanitarios rurales." },
-  { grupo: "Hidrogestión · vigentes", clave: "Estudios Hidrogeológicos", etiqueta: "Estudios hidrogeológicos", desc: "Estudios hidrogeológicos y geofísicos, prospección de aguas subterráneas y redes de monitoreo." },
-  { grupo: "Hidrogestión · vigentes", clave: GESTION_HIDRICA, etiqueta: "Gestión hídrica", desc: "Planes y estrategias de gestión hídrica, estudios de cuencas y modelación hidrológica e hidráulica." },
-  { grupo: "Hidrogestión · vigentes", clave: AGUAS_LLUVIAS, etiqueta: "Aguas lluvias", desc: "Diseños, estudios y planes maestros de evacuación y drenaje de aguas lluvias (colectores, redes urbanas, pavimentación con aguas lluvias)." },
-  { grupo: "Hidrogestión · seguimiento", clave: EVALUACION, etiqueta: "En evaluación", desc: "Licitaciones de Hidrogestión cerradas: aperturas, oferentes y adjudicación en curso." },
-  { grupo: "Hidrogestión · seguimiento", clave: POSTULACIONES, etiqueta: "Postulaciones HDG", desc: "Licitaciones en las que Hidrogestión SpA presentó oferta." },
-  { grupo: "Hidrogestión · seguimiento", clave: PASADAS, etiqueta: "Pasadas", desc: "Adjudicadas, desiertas o revocadas hace más de 5 días. Se conservan para trazabilidad." },
+  { grupo: "Hidrogestión", clave: "Todas", etiqueta: "Vigentes HDG", desc: "Licitaciones de Hidrogestión SpA a las que aún se puede ofertar, agrupadas por categoría." },
+  { grupo: "Hidrogestión", clave: "SSR", etiqueta: "SSR / APR", desc: "Diseños, diagnósticos técnicos y estudios tarifarios de servicios sanitarios rurales." },
+  { grupo: "Hidrogestión", clave: "Estudios Hidrogeológicos", etiqueta: "Estudios hidrogeológicos", desc: "Estudios hidrogeológicos y geofísicos, prospección de aguas subterráneas y redes de monitoreo." },
+  { grupo: "Hidrogestión", clave: GESTION_HIDRICA, etiqueta: "Gestión hídrica", desc: "Planes y estrategias de gestión hídrica, estudios de cuencas y modelación hidrológica e hidráulica." },
+  { grupo: "Hidrogestión", clave: AGUAS_LLUVIAS, etiqueta: "Aguas lluvias", desc: "Diseños, estudios y planes maestros de evacuación y drenaje de aguas lluvias (colectores, redes urbanas, pavimentación con aguas lluvias)." },
   { grupo: "Welko", clave: WELKO, etiqueta: "Vigentes Welko", desc: "Compra, arriendo, instalación o calibración de equipos de medición e instrumentación: caudal, nivel y presión, calidad de agua, telemetría y automatización, meteorología, monitoreo de extracciones efectivas (DGA). Oportunidades para Welko SpA." },
-  { grupo: "Welko", clave: WELKO_SEG, etiqueta: "Seguimiento Welko", desc: "Licitaciones de Welko ya cerradas: aperturas, oferentes, adjudicación e historial." },
 ];
 const TABS = VISTAS.map(v => v.clave);
 const VISTA = Object.fromEntries(VISTAS.map(v => [v.clave, v]));
 const TODAS_SECCIONES = HDG_CATEGORIES; // secciones por categoría dentro de "Vigentes HDG"
 function esVigente(t){ const d = daysRemaining(t.fcierre_iso); return d !== null && d >= 0; }
 function tabItems(tab){
-  if(tab === POSTULACIONES) return TENDERS.filter(t => t.aplicamos === true && !esWelko(t));
-  if(tab === WELKO_SEG) return TENDERS.filter(t => esWelko(t) && !esVigente(t));
   if(tab === "SSR") return TENDERS.filter(t => esVigente(t) && SSR_CATS.includes(t.categoria));
   if(tab === GESTION_HIDRICA) return TENDERS.filter(t => esVigente(t) && t.categoria === GESTION_HIDRICA);
   if(tab === WELKO) return TENDERS.filter(t => esVigente(t) && t.categoria === WELKO);
   if(tab === AGUAS_LLUVIAS) return TENDERS.filter(t => esVigente(t) && t.categoria === AGUAS_LLUVIAS);
   if(tab === "Estudios Hidrogeológicos") return TENDERS.filter(t => esVigente(t) && t.categoria === "Estudios Hidrogeológicos");
-  if(tab === EVALUACION) return TENDERS.filter(t => !esWelko(t) && !esVigente(t) && t.categoria_display !== PASADAS);
-  if(tab === PASADAS) return TENDERS.filter(t => !esWelko(t) && t.categoria_display === PASADAS);
   if(tab.indexOf("Todas::") === 0){ const cat = tab.slice(7); return TENDERS.filter(t => esVigente(t) && t.categoria === cat); }
   return TENDERS.filter(t => esVigente(t) && !esWelko(t)); // "Todas" = vigentes HDG
 }
-const esHdg = (nombre) => /hidrogesti/i.test(normalize(nombre || ""));
 
 const AVOID_REGIONS = ["biobio", "coquimbo"];
 
@@ -383,29 +331,6 @@ function closingBadge(t){
   if(d <= 2) return `<span class="badge badge-red">⏰ Cierra en ${fmtDiasHoras(ms)}</span>`;
   if(d <= 7) return `<span class="badge badge-orange">Cierra en ${fmtDiasHoras(ms)}</span>`;
   return `<span class="badge badge-green">Cierra en ${Math.ceil(d)} días</span>`;
-}
-
-// Próximo hito post-cierre según los datos de la ficha MP
-// (apertura técnica → apertura económica → adjudicación).
-function proximoHito(t){
-  const now = new Date();
-  const hitos = [
-    ["Apertura técnica", t.fapertura_tecnica_iso, t.fapertura_tecnica_raw],
-    ["Apertura económica", t.fapertura_economica_iso, t.fapertura_economica_raw],
-    ["Adjudicación", t.fadjudicacion_iso, t.fadjudicacion_raw]
-  ].filter(h => h[1]);
-  for(const [lbl, iso, raw] of hitos){
-    const d = new Date(iso);
-    if(d >= now) return { lbl, raw, ms: d - now };
-  }
-  return null;
-}
-
-function hitoHtml(t){
-  const h = proximoHito(t);
-  if(h) return `<div class="hito-next">➡ ${h.lbl}: ${h.raw} <span class="badge badge-blue">en ${fmtDiasHoras(h.ms)}</span></div>`;
-  if(t.fadjudicacion_raw) return `<div class="hito-next">🏁 Adjudicación: ${t.fadjudicacion_raw} (fecha cumplida)</div>`;
-  return "";
 }
 
 function preguntasBadge(t){
@@ -502,14 +427,10 @@ const COLUMNS = [
     render: t => t.fpub
   },
   {
-    key: "fcierre", label: "Cierre / Próximo hito", sortable: true, filterable: true,
+    key: "fcierre", label: "Cierre", sortable: true, filterable: true,
     sortVal: t => t.fcierre_iso || "",
     filterVal: t => (t.fcierre_raw || "").toLowerCase(),
     render: t => {
-      const postCierre = POST_CIERRE_CATEGORIES.includes(t.categoria_display) || t.categoria_display === "Pasadas";
-      if(postCierre){
-        return `<div class="closing-cell">${t.fcierre_raw}<span class="badge badge-gray">Cerrada</span>${hitoHtml(t)}</div>`;
-      }
       return `<div class="closing-cell">${t.fcierre_raw}${closingBadge(t)}</div>`;
     }
   },
@@ -539,237 +460,12 @@ const COLUMNS = [
   },
   {
     key: "link", label: "", sortable: false, filterable: false,
-    render: t => `<a class="mp-link" href="${t.link}" target="_blank" rel="noopener">Ver ficha →</a><br>${postBtnHtml(t)}`
+    render: t => `<a class="mp-link" href="${t.link}" target="_blank" rel="noopener">Ver ficha →</a>`
   }
 ];
 
-// ── Pestaña "Postulaciones HDG" ────────────────────────────────────────────
-// Vista transversal de licitaciones con aplicamos===true. Columnas fijas:
-// apertura técnica/económica/adjudicación + resultado + oferentes (nombre y monto).
-function resultadoBadge(r){
-  const m = { "Adjudicada":"badge-green", "No adjudicada":"badge-gray", "Desierta":"badge-gray", "Pendiente":"badge-orange" };
-  return `<span class="badge ${m[r] || "badge-orange"}">${r || "Pendiente"}</span>`;
-}
-function fmtHitoCell(raw, iso){
-  if(!raw) return `<span class="preguntas-na">—</span>`;
-  const past = iso && new Date(iso) <= new Date();
-  return `${raw}${past ? ` <span class="badge badge-gray">✓</span>` : ""}`;
-}
-function oferentesResumen(t){
-  const of = Array.isArray(t.oferentes) ? t.oferentes : [];
-  const hdg = of.some(o => esHdg(o.nombre)) ? `<div style="margin-top:5px;"><span class="hdg-badge">Hidrogestión ofertó</span></div>` : "";
-  if(of.length) return `<button class="oferentes-toggle" data-id="${t.id}">▸ ${of.length} oferente${of.length > 1 ? "s" : ""}</button>${hdg}`;
-  const aperturaPasada = t.fapertura_tecnica_iso && new Date(t.fapertura_tecnica_iso) <= new Date();
-  return aperturaPasada
-    ? `<span class="badge badge-gray">Sin datos aún</span>`
-    : `<span class="preguntas-na">Pendiente apertura</span>`;
-}
-function oferentesDetalleHtml(t){
-  const of = Array.isArray(t.oferentes) ? t.oferentes : [];
-  if(!of.length) return "";
-  const rows = of.map(o => {
-    const rechazada = o.estado === "Rechazada";
-    const montoTxt = (o.monto === null || o.monto === undefined || o.monto === "") ? (rechazada ? "" : "—") : fmtCLP(o.monto);
-    const estBadge = rechazada ? ` <span class="badge badge-gray">Rechazada</span>` : "";
-    const adj = o.adjudicado ? ` <span class="badge badge-green">✔ Adjudicado</span>` : "";
-    return `<div class="ofer-row${esHdg(o.nombre) ? " es-hdg" : ""}"><span class="ofer-name">${o.nombre}</span><span class="ofer-monto">${montoTxt}</span>${estBadge}${adj}</div>`;
-  }).join("");
-  return `<div class="ofer-box">${rows}</div>`;
-}
-// ── Registro de postulaciones (guardado en GitHub vía /api/postulaciones) ───
-const RESULTADOS_HDG = ["Pendiente", "Adjudicada", "No adjudicada", "Desierta"];
-const API_POST = "/api/postulaciones";
-const guardando = new Set();
-
 function esc(s){
   return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
-}
-function postBtnHtml(t){
-  if(esWelko(t)) return "";
-  const dis = guardando.has(t.id) ? " disabled" : "";
-  return t.aplicamos
-    ? `<button class="post-btn on" data-post-toggle="${t.id}" title="Quitar de Postulaciones HDG"${dis}>✓ Postulada</button>`
-    : `<button class="post-btn" data-post-toggle="${t.id}" title="Marcar que Hidrogestión postuló"${dis}>＋ Postulamos</button>`;
-}
-function leerCredenciales(){
-  try{ return JSON.parse(localStorage.getItem("hdg_dash_editor")) || {}; }catch(e){ return {}; }
-}
-function guardarCredenciales(c){
-  try{ localStorage.setItem("hdg_dash_editor", JSON.stringify(c)); }catch(e){}
-}
-function pedirCredenciales(forzar){
-  const c = leerCredenciales();
-  if(c.clave && !forzar) return c;
-  const clave = prompt("Clave de edición del equipo (la entrega quien administra el dashboard):", forzar ? "" : (c.clave || ""));
-  if(!clave) return null;
-  const por = prompt("¿Tu nombre? (queda registrado junto al cambio)", c.por || "") || "";
-  const nueva = { clave: clave.trim(), por: por.trim() };
-  guardarCredenciales(nueva);
-  return nueva;
-}
-let toastTimer;
-function toast(msg, error){
-  let el = document.getElementById("toast");
-  if(!el){ el = document.createElement("div"); el.id = "toast"; el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
-  el.textContent = msg;
-  el.classList.toggle("error", !!error);
-  el.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove("show"), error ? 6000 : 3000);
-}
-function aplicarRegistro(reg){
-  TENDERS.forEach(t => {
-    const p = reg[t.id] || {};
-    t.aplicamos = p.aplicamos === true;
-    t.resultado_hdg = p.resultado_hdg || "Pendiente";
-    t.notas_hdg = p.notas || "";
-    t.post_actualizado = p.actualizado || "";
-    t.post_por = p.actualizado_por || "";
-  });
-}
-function refrescarVistas(){
-  TABS.forEach(cat => renderTbody(cat));
-  actualizarContadores();
-}
-async function guardarPostulacion(t, cambios){
-  const cred = pedirCredenciales(false);
-  if(!cred) return;
-  const previo = { aplicamos: t.aplicamos, resultado_hdg: t.resultado_hdg, notas_hdg: t.notas_hdg };
-  Object.assign(t, cambios);                       // actualización optimista
-  guardando.add(t.id); refrescarVistas();
-  try{
-    const r = await fetch(API_POST, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Authorization": `Bearer ${cred.clave}` },
-      body: JSON.stringify({ id: t.id, nombre: t.nombre, aplicamos: t.aplicamos, resultado_hdg: t.resultado_hdg, notas: t.notas_hdg, por: cred.por })
-    });
-    const j = await r.json().catch(() => ({}));
-    if(r.status === 401){ guardarCredenciales({ por: cred.por }); throw new Error("Clave incorrecta. Vuelve a intentarlo para ingresarla de nuevo."); }
-    if(!r.ok) throw new Error(j.error || `Error ${r.status}`);
-    if(j.registro) aplicarRegistro(j.registro);
-    toast("Cambio guardado ✓");
-  }catch(e){
-    Object.assign(t, previo);
-    toast(`No se pudo guardar: ${e.message}`, true);
-  }finally{
-    guardando.delete(t.id); refrescarVistas();
-  }
-}
-async function cargarRegistro(){
-  // Los datos incrustados vienen del último deploy; esto trae cambios más recientes.
-  try{
-    const r = await fetch(API_POST, { cache: "no-store" });
-    if(!r.ok) return;
-    aplicarRegistro(await r.json());
-    refrescarVistas();
-  }catch(e){ /* sin conexión o vista local: se usan los datos incrustados */ }
-}
-document.addEventListener("click", e => {
-  const tog = e.target.closest("[data-post-toggle]");
-  if(tog){
-    const t = TENDERS.find(x => x.id === tog.dataset.postToggle);
-    if(t) guardarPostulacion(t, { aplicamos: !t.aplicamos });
-    return;
-  }
-  if(e.target.closest("#post-credenciales")){
-    if(pedirCredenciales(true)) toast("Clave actualizada");
-  }
-});
-document.addEventListener("change", e => {
-  const sel = e.target.closest(".post-sel");
-  if(sel){
-    const t = TENDERS.find(x => x.id === sel.dataset.id);
-    if(t && sel.value !== t.resultado_hdg) guardarPostulacion(t, { resultado_hdg: sel.value });
-    return;
-  }
-  const notas = e.target.closest(".post-notas");
-  if(notas){
-    const t = TENDERS.find(x => x.id === notas.dataset.id);
-    if(t && notas.value.trim() !== (t.notas_hdg || "")) guardarPostulacion(t, { notas_hdg: notas.value.trim() });
-  }
-});
-
-function postulacionesItems(){
-  return TENDERS.filter(t => t.aplicamos === true && matchesGlobal(t))
-                .slice().sort((a, b) => (a.fcierre_iso || "9999").localeCompare(b.fcierre_iso || "9999"));
-}
-function buildPostulacionesTable(){
-  const heads = ["Licitación", "Cierre", "Apertura técnica", "Apertura económica", "Adjudicación", "Resultado", "Notas", "Oferentes"];
-  const barra = `<div class="post-toolbar">
-    <span class="post-nota">Para agregar una licitación, usa el botón «＋ Postulamos» en cualquier pestaña. Aquí puedes cambiar el resultado y las notas; los cambios se guardan al instante y quedan registrados con tu nombre.</span>
-    <button class="link-btn" id="post-credenciales" type="button">🔑 Cambiar clave o nombre</button>
-  </div>`;
-  return barra + `<div class="table-wrap"><table class="tenders" data-cat="${POSTULACIONES}">
-    <thead><tr class="header-row">${heads.map(h => `<th>${h}</th>`).join("")}</tr></thead>
-    <tbody id="tbody-${catId(POSTULACIONES)}"></tbody>
-  </table></div>`;
-}
-function renderPostulacionesTbody(){
-  const tb = document.getElementById(`tbody-${catId(POSTULACIONES)}`);
-  if(!tb) return;
-  // No re-renderizar mientras alguien escribe una nota (el refresco cada 60 s la borraría).
-  if(document.activeElement && tb.contains(document.activeElement) && document.activeElement.classList.contains("post-notas")) return;
-  const items = postulacionesItems();
-  if(!items.length){
-    tb.innerHTML = `<tr class="empty-row"><td colspan="8">Aún no hay licitaciones marcadas como postuladas. Usa el botón «＋ Postulamos» en la pestaña «Todas».</td></tr>`;
-  } else {
-    tb.innerHTML = items.map(t => {
-      const dis = guardando.has(t.id) ? " disabled" : "";
-      const opciones = RESULTADOS_HDG.map(r => `<option${r === (t.resultado_hdg || "Pendiente") ? " selected" : ""}>${r}</option>`).join("");
-      const meta = t.post_actualizado ? `<div class="post-meta">Actualizado ${esc(t.post_actualizado)}${t.post_por ? " · " + esc(t.post_por) : ""}</div>` : "";
-      const main = `<tr class="${isAvoid(t) ? "tr-avoid" : ""}">
-        <td><a class="tender-name" href="${t.link}" target="_blank" rel="noopener" title="Abrir ficha en Mercado Público">${t.nombre}</a><div class="tender-meta">${t.entidad} · ${t.region}</div><div class="tender-id">${t.id}</div><a class="mp-link" href="${t.link}" target="_blank" rel="noopener">Ver ficha →</a></td>
-        <td>${t.fcierre_raw || "—"}</td>
-        <td>${fmtHitoCell(t.fapertura_tecnica_raw, t.fapertura_tecnica_iso)}</td>
-        <td>${fmtHitoCell(t.fapertura_economica_raw, t.fapertura_economica_iso)}</td>
-        <td>${fmtHitoCell(t.fadjudicacion_raw, t.fadjudicacion_iso)}</td>
-        <td>${resultadoBadge(t.resultado_hdg)}<div style="margin-top:6px;"><select class="post-sel" data-id="${t.id}" aria-label="Resultado HDG"${dis}>${opciones}</select></div>
-            <button class="post-quitar" data-post-toggle="${t.id}"${dis}>Quitar de postulaciones</button>${meta}</td>
-        <td><textarea class="post-notas" data-id="${t.id}" maxlength="1000" placeholder="Agregar nota…" aria-label="Notas"${dis}>${esc(t.notas_hdg)}</textarea></td>
-        <td>${oferentesResumen(t)}</td></tr>`;
-      const det = `<tr class="post-detail" data-detail="${t.id}"><td colspan="8">${oferentesDetalleHtml(t)}</td></tr>`;
-      return main + det;
-    }).join("");
-  }
-  const countEl = document.getElementById(`count-${catId(POSTULACIONES)}`);
-  if(countEl) countEl.textContent = `${items.length} postulaci${items.length === 1 ? "ón" : "ones"}`;
-}
-
-// ── Vistas de seguimiento (En evaluación, Pasadas): hitos, estado y oferentes ──
-function estadoMpBadge(e){
-  const n = normalize(e);
-  const cls = n.startsWith("adjudicada") ? "badge-green" : (n.startsWith("desierta") || n.startsWith("revocada") || n.startsWith("suspendida")) ? "badge-gray" : n.startsWith("publicada") ? "badge-blue" : "badge-orange";
-  return `<span class="badge ${cls}">${esc(e || "—")}</span>`;
-}
-function seguimientoItems(key){
-  const items = tabItems(key).filter(matchesGlobal);
-  const f = t => t.fadjudicacion_iso || t.fcierre_iso || "";
-  return items.slice().sort((a, b) => (key === PASADAS || key === WELKO_SEG) ? f(b).localeCompare(f(a)) : f(a).localeCompare(f(b)));
-}
-function buildSeguimientoTable(key){
-  const heads = ["Licitación", "Cierre", "Apertura técnica", "Apertura económica", "Adjudicación", "Estado en MP", "Oferentes"];
-  return `<div class="table-wrap"><table class="tenders" data-cat="${key}">
-    <thead><tr class="header-row">${heads.map(h => `<th>${h}</th>`).join("")}</tr></thead>
-    <tbody id="tbody-${catId(key)}"></tbody>
-  </table></div>`;
-}
-function renderSeguimientoTbody(key){
-  const tb = document.getElementById(`tbody-${catId(key)}`);
-  if(!tb) return;
-  const items = seguimientoItems(key);
-  tb.innerHTML = !items.length
-    ? `<tr class="empty-row"><td colspan="7">Sin licitaciones para esta vista.</td></tr>`
-    : items.map(t => `<tr class="${isAvoid(t) ? "tr-avoid" : ""}">
-        <td><a class="tender-name" href="${t.link}" target="_blank" rel="noopener" title="Abrir ficha en Mercado Público">${t.nombre}</a><div class="tender-meta">${t.entidad} · ${t.region}</div><div class="tender-id">${t.id} · ${esc(t.categoria || "")}</div><a class="mp-link" href="${t.link}" target="_blank" rel="noopener">Ver ficha →</a><br>${postBtnHtml(t)}</td>
-        <td>${t.fcierre_raw || "—"}</td>
-        <td>${fmtHitoCell(t.fapertura_tecnica_raw, t.fapertura_tecnica_iso)}</td>
-        <td>${fmtHitoCell(t.fapertura_economica_raw, t.fapertura_economica_iso)}</td>
-        <td>${fmtHitoCell(t.fadjudicacion_raw, t.fadjudicacion_iso)}</td>
-        <td>${estadoMpBadge(t.estado_mp)}</td>
-        <td>${oferentesResumen(t)}</td></tr>
-        <tr class="post-detail" data-detail="${t.id}"><td colspan="7">${oferentesDetalleHtml(t)}</td></tr>`).join("");
-  const c = document.getElementById(`count-${catId(key)}`);
-  if(c) c.textContent = `${items.length} licitaci${items.length === 1 ? "ón" : "ones"}`;
 }
 
 const tableState = {};
@@ -908,8 +604,6 @@ function rowsHtml(items){
 }
 
 function renderTbody(cat){
-  if(cat === POSTULACIONES){ renderPostulacionesTbody(); return; }
-  if(cat === EVALUACION || cat === PASADAS || cat === WELKO_SEG){ renderSeguimientoTbody(cat); return; }
   if(cat === "Todas"){ TODAS_SECCIONES.forEach(scat => { const k = "Todas::" + scat; if(tableState[k]) renderTbodyTable(k); }); return; }
   renderTbodyTable(cat);
 }
@@ -960,18 +654,9 @@ function renderCategories(){
   // Se renderizan TODAS las etapas (incluso vacías) para que cada pestaña
   // muestre siempre contenido coherente al seleccionarla.
   const blocksHtml = TABS.map(cat => {
-    const isPost = cat === POSTULACIONES;
     const id = catId(cat);
     let inner, countTxt;
-    if(cat === EVALUACION || cat === PASADAS || cat === WELKO_SEG){
-      const n = tabItems(cat).length;
-      inner = buildSeguimientoTable(cat);
-      countTxt = `${n} licitaci${n === 1 ? "ón" : "ones"}`;
-    } else if(isPost){
-      const items = tabItems(cat);
-      inner = buildPostulacionesTable();
-      countTxt = `${items.length} postulaci${items.length === 1 ? "ón" : "ones"}`;
-    } else if(cat === "Todas"){
+    if(cat === "Todas"){
       const secciones = TODAS_SECCIONES.map(scat => {
         const k = "Todas::" + scat;
         const n = tabItems(k).length;
@@ -998,22 +683,11 @@ function renderCategories(){
   const container = document.getElementById("categories");
   container.innerHTML = blocksHtml;
 
-  const allKeys = TABS.filter(c => ![POSTULACIONES, EVALUACION, PASADAS].includes(c))
-                     .flatMap(cat => cat === "Todas" ? TODAS_SECCIONES.map(s => "Todas::" + s) : [cat]);
+  const allKeys = TABS.flatMap(cat => cat === "Todas" ? TODAS_SECCIONES.map(s => "Todas::" + s) : [cat]);
   allKeys.forEach(k => { tableState[k] = { sortKey: null, sortDir: 1, filters: {} }; });
   TABS.forEach(cat => renderTbody(cat));
 
   container.addEventListener("click", e => {
-    const tog = e.target.closest(".oferentes-toggle");
-    if(tog){
-      const det = tog.closest("tbody").querySelector(`tr.post-detail[data-detail="${tog.dataset.id}"]`);
-      if(det){
-        const open = det.classList.toggle("open");
-        tog.classList.toggle("open", open);
-        tog.textContent = (open ? "▾ " : "▸ ") + tog.textContent.replace(/^[▸▾]\s*/, "");
-      }
-      return;
-    }
     const th = e.target.closest(".sortable-th");
     if(!th) return;
     const cat = th.dataset.cat, key = th.dataset.key;
@@ -1051,20 +725,17 @@ function renderStats(){
     { label: "Último barrido", value: ULTIMO_BARRIDO, small: true },
     { label: "Vigentes", value: vig.length },
     { label: "Cierran ≤ 7 días", value: cierran, alert: cierran > 0 },
-    { label: "En evaluación", value: tabItems(EVALUACION).length },
-    { label: "Postulaciones", value: tabItems(POSTULACIONES).length },
   ];
   document.getElementById("head-stats").innerHTML = stats.map(x =>
     `<div class="stat${x.alert ? " alert" : ""}"><div class="stat-label">${x.label}</div><div class="stat-value${x.small ? " small" : ""}">${x.value}</div></div>`).join("");
 }
 function renderMeta(){
   const nW = TENDERS.filter(esWelko).length;
-  document.getElementById("meta-line").textContent = `Monitoreo diario de Mercado Público · ${TENDERS.length - nW} licitaciones HDG` + (nW ? ` · ${nW} Welko` : "");
+  document.getElementById("meta-line").textContent = `Buscador de licitaciones en Mercado Público · ${TENDERS.length - nW} licitaciones HDG` + (nW ? ` · ${nW} Welko` : "");
   document.getElementById("sb-foot").textContent = `Último barrido: ${ULTIMO_BARRIDO}`;
   renderStats();
   document.getElementById("footer").innerHTML = `
     <p>Generado automáticamente por el monitoreo diario de licitaciones de ingeniería SSR/APR y de gestión hídrica en Mercado Público. No incluye licitaciones de construcción de obra ni de Asesoría a la Inspección Fiscal (AIF).</p>
-    <p>Una vez vencida la "Fecha de cierre" (plazo límite para presentar la oferta, columna que no se modifica en etapas posteriores), la licitación avanza por los estados "Apertura Oferta Técnica", "Apertura Oferta Económica" y "Resultados" conforme se registran los hitos de la ficha en Mercado Público. Mientras tanto se muestra en «En evaluación». Transcurridos 5 días corridos desde la fecha de adjudicación, la licitación se traslada de forma definitiva a «Pasadas», donde permanece visible de manera indefinida para trazabilidad (no se retira nunca de este dashboard ni del registro en GitHub).</p>
     <p>Las filas resaltadas en rojo corresponden a licitaciones de la Dirección de Obras Hidráulicas (DOH) en regiones fuera del foco prioritario de Hidrogestión (Biobío, Coquimbo) — se mantienen en el listado por trazabilidad, no se excluyen automáticamente. Las de otros mandantes en esas regiones se muestran sin advertencia. La advertencia no aplica a las licitaciones de Welko.</p>
     <p>El nivel de interés/prioridad de cada licitación es un criterio del equipo y no se incluye en este dashboard.</p>
   `;
@@ -1083,8 +754,6 @@ renderMeta();
   if(st.q){ input.value = st.q; globalSearch = st.q; TABS.forEach(cat => renderTbody(cat)); }
   setActiveTab(st.tab && TABS.includes(st.tab) ? st.tab : "Todas");
 })();
-
-cargarRegistro();
 
 // Actualiza contadores de días/horas (cierre, preguntas, hitos) cada 60 s sin recargar
 // la página. Solo refresca KPIs, panel de urgentes y cuerpos de tabla (no cabeceras),

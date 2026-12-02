@@ -9,19 +9,10 @@ const raiz = path.join(__dirname, "..");
 const leer = (p) => JSON.parse(fs.readFileSync(path.join(raiz, p), "utf8"));
 
 const licitaciones = leer("data/licitaciones.json");
-const postulaciones = leer("data/postulaciones.json");
 const meta = leer("data/meta.json");
 
-// El registro de postulaciones (editable desde el dashboard) prevalece sobre los datos del barrido.
-const tenders = licitaciones.map((t) => {
-  const p = postulaciones[t.id] || {};
-  return {
-    ...t,
-    aplicamos: p.aplicamos === true,
-    resultado_hdg: p.resultado_hdg || "Pendiente",
-    notas_hdg: p.notas || "",
-  };
-});
+// Solo buscador: no se incorporan datos de seguimiento ni de postulaciones.
+const tenders = licitaciones;
 
 const plantilla = fs.readFileSync(path.join(raiz, "template/index.html"), "utf8");
 if (!plantilla.includes("/*__TENDERS__*/[]") || !plantilla.includes("__FECHA_BARRIDO__")) {
