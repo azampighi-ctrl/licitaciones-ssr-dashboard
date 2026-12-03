@@ -1,18 +1,18 @@
 {
  "fecha_barrido": "02-12-2026 08:59",
  "api": {
-  "fecha": "2026-12-02T08:59:06",
+  "fecha": "2026-12-03T09:04:34",
   "peticiones": 68,
-  "activas": 4599,
-  "candidatas": 10,
-  "excluidas_construccion_mantencion": 36,
-  "actualizadas": 3,
-  "actas": 0,
+  "activas": 4699,
+  "candidatas": 5,
+  "excluidas_construccion_mantencion": 37,
+  "actualizadas": 2,
+  "actas": 1,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "1506-29-O126 «DISEÑO MEJORAMIENTO ESTABILIZACIÓN DE TALUDES SSR SANTA OLGA-LOS AROMOS, CONSTITUCIÓN»: estado Cerrada → Revocada.",
-   "4353-31-LE26 «ENSAYES DE LABORATORIO PARA EXPLORACION DE SUELOS ESTUDIOS GEOTECNICO ESTUDIO GEOFISICO ReMi DE PROYECTO: LOTEO 80 VIVIENDAS SOCIALES VICUÑA MACKENNA ALTO ORIENTE COMUNA DE FREIRINA»: estado Publicada → Cerrada."
+   "2794-30-LE26 «Diseño Mejoramiento APR Sector Riecillo Los Andes»: estado Cerrada → Adjudicada.",
+   "2794-30-LE26 «Diseño Mejoramiento APR Sector Riecillo Los Andes»: acta de adjudicación con 2 oferentes; adjudicada a CONSULTORA OLIVER TAPIA E.I.R.L. ($36.890.756)."
   ]
  },
  "ultimo_resumen": {

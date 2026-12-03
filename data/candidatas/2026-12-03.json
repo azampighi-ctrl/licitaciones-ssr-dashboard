@@ -1,0 +1,216 @@
+{
+ "generado": "2026-12-03T09:04:34",
+ "fecha_barrido": "03-12-2026 09:04",
+ "candidatas": [
+  {
+   "palabras": [
+    "agua potable",
+    "SSR"
+   ],
+   "registro": {
+    "id": "1043046-8-LP26",
+    "nombre": "Servicio entrega de agua potable S.S.R. Rucapequen",
+    "entidad": "DELEGACIÓN PRESIDENCIAL REGIONAL DE ÑUBLE - DELEGACIÓN PRESIDENCIAL REGIONAL DE ÑUBLE",
+    "region": "Ñuble",
+    "comuna": "Chillán",
+    "fpub": "02-12-2026",
+    "monto_raw": "$185.180.376",
+    "monto_num": 185180376,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1043046-8-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 15:00",
+    "fcierre_iso": "2026-12-14T15:00:00",
+    "finicio_preguntas_raw": "02-12-2026 13:56",
+    "finicio_preguntas_iso": "2026-12-02T13:56:00",
+    "ffinal_preguntas_raw": "03-12-2026 14:00",
+    "ffinal_preguntas_iso": "2026-12-03T14:00:00",
+    "frespuestas_raw": "05-12-2026 13:56",
+    "frespuestas_iso": "2026-12-05T13:56:00",
+    "fapertura_tecnica_raw": "15-12-2026 14:29",
+    "fapertura_tecnica_iso": "2026-12-15T14:29:00",
+    "fapertura_economica_raw": "15-12-2026 14:29",
+    "fapertura_economica_iso": "2026-12-15T14:29:00",
+    "fadjudicacion_raw": "17-12-2026 14:29",
+    "fadjudicacion_iso": "2026-12-17T14:29:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIOS DE ENTREGA DE AGUA POTABLE EN ALJIBES EN FAVOR DEL SISTEMA SANITARIO RURAL S.S.R. COOPERATIVA DE AGUA POTABLE RURAL RUCAPEQUÉN DE LA COMUNA DE CHILLÁN VIEJO.",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · SERVICIOS DE ENTREGA DE AGUA POTABLE EN ALJIBES EN FAVOR DEL SISTEMA SANITARIO RURAL (S.S.R.) COOPERATIVA DE AGUA POTABLE RURAL RUCAPEQUÉN DE LA COMUNA DE CHILLÁN VIEJO."
+    ],
+    "fuente_financiamiento": "Subsecretaria del Interior"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "2047-9-LP26",
+    "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA SAN JAVIER",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE LINARES - DELEGACIÓN PRESIDENCIAL PROVINCIAL DE LINARES",
+    "region": "Maule",
+    "comuna": "Linares",
+    "fpub": "02-12-2026",
+    "monto_raw": "$130.000.000",
+    "monto_num": 130000000,
+    "plazo": "6 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2047-9-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 15:31",
+    "fcierre_iso": "2026-12-14T15:31:00",
+    "finicio_preguntas_raw": "02-12-2026 16:05",
+    "finicio_preguntas_iso": "2026-12-02T16:05:00",
+    "ffinal_preguntas_raw": "04-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-04T15:00:00",
+    "frespuestas_raw": "07-12-2026 17:30",
+    "frespuestas_iso": "2026-12-07T17:30:00",
+    "fapertura_tecnica_raw": "14-12-2026 15:40",
+    "fapertura_tecnica_iso": "2026-12-14T15:40:00",
+    "fapertura_economica_raw": "14-12-2026 15:40",
+    "fapertura_economica_iso": "2026-12-14T15:40:00",
+    "fadjudicacion_raw": "18-12-2026 16:30",
+    "fadjudicacion_iso": "2026-12-18T16:30:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA SAN JAVIER PERIODO 1 DE ENERO 2027 AL 30 JUNIO 2027.",
+    "tipo": "LP",
+    "items": [
+     "Artículos para estructuras, obras y construcciones / Construcciones permanentes / Construcciones para servicios · Aljibes · Servicio Distribución Agua Potable consumo humano Comuna de San Javier,  período 01 enero 2027 al 30 junio 2027."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "3573-70-LP26",
+    "nombre": "EXTENSIÓN DE RED DE AGUA POTABLE Y ALCANTARILLADO SECTOR CLODOMIRO FIGUEROA INTERIOR",
+    "entidad": "I MUNICIPALIDAD DE PANGUIPULLI - Secretaria Comunal de Planificación ",
+    "region": "Los Ríos",
+    "comuna": "Panguipulli",
+    "fpub": "02-12-2026",
+    "monto_raw": "$110.869.262",
+    "monto_num": 110869262,
+    "plazo": "150 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3573-70-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "22-12-2026 16:00",
+    "fcierre_iso": "2026-12-22T16:00:00",
+    "finicio_preguntas_raw": "02-12-2026 19:00",
+    "finicio_preguntas_iso": "2026-12-02T19:00:00",
+    "ffinal_preguntas_raw": "15-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-15T16:00:00",
+    "frespuestas_raw": "16-12-2026 18:00",
+    "frespuestas_iso": "2026-12-16T18:00:00",
+    "fapertura_tecnica_raw": "23-12-2026 09:00",
+    "fapertura_tecnica_iso": "2026-12-23T09:00:00",
+    "fapertura_economica_raw": "23-12-2026 09:00",
+    "fapertura_economica_iso": "2026-12-23T09:00:00",
+    "fadjudicacion_raw": "15-01-2027 18:00",
+    "fadjudicacion_iso": "2027-01-15T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "EXTENSIÓN DE RED DE AGUA POTABLE Y ALCANTARILLADO SECTOR CLODOMIRO FIGUEROA INTERIOR, SEGÚN ANTECEDENTES ADJUNTOS.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · EXTENSIÓN DE RED DE AGUA POTABLE Y ALCANTARILLADO SECTOR CLODOMIRO FIGUEROA INTERIOR, SEGÚN ANTECEDENTES ADJUNTOS.\r\n"
+    ],
+    "fuente_financiamiento": "PMB – SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "APR"
+   ],
+   "registro": {
+    "id": "4284-210-LP26",
+    "nombre": "GENERADORES APR Y CAMIONETA DE PRIMERA INTERVENCIÓN CUNCO” CÓDIGO BIP 40082566-0",
+    "entidad": "I MUNICIPALIDAD DE CUNCO - Municipalidad de Cunco",
+    "region": "La Araucanía",
+    "comuna": "Cunco",
+    "fpub": "02-12-2026",
+    "monto_raw": "$155.861.440",
+    "monto_num": 155861440,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4284-210-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 16:00",
+    "fcierre_iso": "2026-12-14T16:00:00",
+    "finicio_preguntas_raw": "02-12-2026 16:10",
+    "finicio_preguntas_iso": "2026-12-02T16:10:00",
+    "ffinal_preguntas_raw": "07-12-2026 20:00",
+    "ffinal_preguntas_iso": "2026-12-07T20:00:00",
+    "frespuestas_raw": "09-12-2026 17:00",
+    "frespuestas_iso": "2026-12-09T17:00:00",
+    "fapertura_tecnica_raw": "14-12-2026 16:00",
+    "fapertura_tecnica_iso": "2026-12-14T16:00:00",
+    "fapertura_economica_raw": "14-12-2026 16:00",
+    "fapertura_economica_iso": "2026-12-14T16:00:00",
+    "fadjudicacion_raw": "30-12-2026 17:43",
+    "fadjudicacion_iso": "2026-12-30T17:43:00"
+   },
+   "contexto": {
+    "descripcion": "ADQUISICIÓN DE GENERADORES PARA CONTINUIDAD DE SERVICIO DE APR Y CAMIONETA DE PRIMERA INTERVENCIÓN ANTE EMERGENCIAS, COMUNA DE CUNCO",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos · Instalación o servicio de sistemas de energía eléctrica · Línea 1, correspondiente a tres (3) grupos electrógenos diésel insonorizados con tablero de transferencia automática, instalación y puesta en marcha, destinados a los Comités de Agua Potable Rural de Villa García, Los Laureles y Faja 12.000 – 14.000 de Hu",
+     "Vehículos y equipamiento en general / Vehículos motorizados / Vehículos para turismo · Camiones ligeros o vehículos de deporte de utilidad · Línea 2, correspondiente a una (1) camioneta de primera intervención ante emergencias 4x4 doble cabina, carrozada y equipada, por un monto máximo de $113.645.000 IVA incluido"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "703036-19-LP26",
+    "nombre": "ADQ. EQUIPAMIENTO PARA SSR COMUNA DE CANELA",
+    "entidad": "I MUNICIPALIDAD DE CANELA - SECRETARIA COMUNAL DE PLANIFICACION",
+    "region": "Coquimbo",
+    "comuna": "Canela",
+    "fpub": "02-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "30 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=703036-19-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 15:00",
+    "fcierre_iso": "2026-12-14T15:00:00",
+    "finicio_preguntas_raw": "02-12-2026 15:19",
+    "finicio_preguntas_iso": "2026-12-02T15:19:00",
+    "ffinal_preguntas_raw": "07-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-07T15:00:00",
+    "frespuestas_raw": "09-12-2026 23:00",
+    "frespuestas_iso": "2026-12-09T23:00:00",
+    "fapertura_tecnica_raw": "14-12-2026 15:05",
+    "fapertura_tecnica_iso": "2026-12-14T15:05:00",
+    "fapertura_economica_raw": "14-12-2026 15:10",
+    "fapertura_economica_iso": "2026-12-14T15:10:00",
+    "fadjudicacion_raw": "29-12-2026 18:49",
+    "fadjudicacion_iso": "2026-12-29T18:49:00"
+   },
+   "contexto": {
+    "descripcion": "EJECUTAR LA INICIATIVA DENOMINADA “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES 2026, COMUNA DE CANELA”, EN LA QUE SE ADQUIRIRAN LOS PRODUCTOS YO SERVICIOS POR LINEA DE ACUERDO A LAS BASES, ESPECIFICACIONES TECNICAS Y CONVENIO.",
+    "tipo": "LP",
+    "items": [
+     "Maquinaria para minería y perforación / Equipo de perforación y explotación de pozos / Maquinaria de perforación y explotación · Kits de accesorios o herramientas de perforación de pozos · adquisición de MATERIALES Y/O HERRAMIENTAS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea",
+     "Equipos y suministros de limpieza / Tratamiento, suministros y eliminación de agua y aguas residuales / Equipos para el tratamiento y suministro de agua · Equipo de depuración de agua · adquisición de INSTRUMENTOS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea",
+     "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Bombas y compresores industriales / Piezas y accesorios para bomba · Piezas de repuesto de la bomba de agua · adquisición de EQUIPAMIENTOS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea"
+    ],
+    "fuente_financiamiento": "GOBIERNO REGIONAL DE COQUIMBO"
+   }
+  }
+ ]
+}
