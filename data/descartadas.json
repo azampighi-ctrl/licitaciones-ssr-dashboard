@@ -683,5 +683,25 @@
   "nombre": "CONTRATACIÓN DEL SERVICIO DE LIMPIEZA DE CÁMARAS DE ALCANTARILLADO DEL HOSPITAL DIPRECA",
   "motivo": "Servicio de limpieza y mantención de cámaras de alcantarillado de un hospital; operación/mantención.",
   "fecha": "02-12-2026"
+ },
+ "1043046-8-LP26": {
+  "nombre": "Servicio entrega de agua potable S.S.R. Rucapequen",
+  "motivo": "Suministro de agua potable en aljibes para SSR; no es ingeniería, estudio ni instrumentación.",
+  "fecha": "03-12-2026"
+ },
+ "2047-9-LP26": {
+  "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA SAN JAVIER",
+  "motivo": "Servicio de distribución de agua potable en camiones aljibe; suministro, no corresponde.",
+  "fecha": "03-12-2026"
+ },
+ "3573-70-LP26": {
+  "nombre": "EXTENSIÓN DE RED DE AGUA POTABLE Y ALCANTARILLADO SECTOR CLODOMIRO FIGUEROA INTERIOR",
+  "motivo": "Obra de extensión de red de agua potable y alcantarillado (construcción de obras civiles).",
+  "fecha": "03-12-2026"
+ },
+ "4284-210-LP26": {
+  "nombre": "GENERADORES APR Y CAMIONETA DE PRIMERA INTERVENCIÓN CUNCO” CÓDIGO BIP 40082566-0",
+  "motivo": "Compra de grupos electrógenos y camioneta de emergencia para APR; no es instrumentación de medición ni estudio.",
+  "fecha": "03-12-2026"
  }
 }

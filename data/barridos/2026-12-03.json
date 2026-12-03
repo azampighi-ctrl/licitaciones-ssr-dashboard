@@ -1,0 +1,60 @@
+{
+ "fecha_barrido": "03-12-2026 09:04",
+ "nuevas": [
+  {
+   "id": "703036-19-LP26",
+   "nombre": "ADQ. EQUIPAMIENTO PARA SSR COMUNA DE CANELA",
+   "entidad": "I MUNICIPALIDAD DE CANELA - SECRETARIA COMUNAL DE PLANIFICACION",
+   "region": "Coquimbo",
+   "comuna": "Canela",
+   "fpub": "02-12-2026",
+   "monto_raw": "No informado en ficha pública",
+   "monto_num": null,
+   "plazo": "30 días",
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=703036-19-LP26",
+   "visita_terreno": "Verificar visita",
+   "estado_mp": "Publicada",
+   "fcierre_raw": "14-12-2026 15:00",
+   "fcierre_iso": "2026-12-14T15:00:00",
+   "finicio_preguntas_raw": "02-12-2026 15:19",
+   "finicio_preguntas_iso": "2026-12-02T15:19:00",
+   "ffinal_preguntas_raw": "07-12-2026 15:00",
+   "ffinal_preguntas_iso": "2026-12-07T15:00:00",
+   "frespuestas_raw": "09-12-2026 23:00",
+   "frespuestas_iso": "2026-12-09T23:00:00",
+   "fapertura_tecnica_raw": "14-12-2026 15:05",
+   "fapertura_tecnica_iso": "2026-12-14T15:05:00",
+   "fapertura_economica_raw": "14-12-2026 15:10",
+   "fapertura_economica_iso": "2026-12-14T15:10:00",
+   "fadjudicacion_raw": "29-12-2026 18:49",
+   "fadjudicacion_iso": "2026-12-29T18:49:00",
+   "categoria": "Equipos e Instrumentación (Welko)",
+   "interes": "Medio",
+   "estado": "Revisar - Verificar Alcance",
+   "observaciones": "Adquisición de equipamiento para SSR de Canela (convenio mandato GORE Coquimbo), por líneas: instrumentos, equipos de depuración, repuestos de bombas y herramientas de perforación. Verificar si las líneas de «instrumentos» incluyen equipos de medición hídrica."
+  }
+ ],
+ "actualizaciones": [],
+ "descartadas": [
+  {
+   "id": "1043046-8-LP26",
+   "nombre": "Servicio entrega de agua potable S.S.R. Rucapequen",
+   "motivo": "Suministro de agua potable en aljibes para SSR; no es ingeniería, estudio ni instrumentación."
+  },
+  {
+   "id": "2047-9-LP26",
+   "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA SAN JAVIER",
+   "motivo": "Servicio de distribución de agua potable en camiones aljibe; suministro, no corresponde."
+  },
+  {
+   "id": "3573-70-LP26",
+   "nombre": "EXTENSIÓN DE RED DE AGUA POTABLE Y ALCANTARILLADO SECTOR CLODOMIRO FIGUEROA INTERIOR",
+   "motivo": "Obra de extensión de red de agua potable y alcantarillado (construcción de obras civiles)."
+  },
+  {
+   "id": "4284-210-LP26",
+   "nombre": "GENERADORES APR Y CAMIONETA DE PRIMERA INTERVENCIÓN CUNCO” CÓDIGO BIP 40082566-0",
+   "motivo": "Compra de grupos electrógenos y camioneta de emergencia para APR; no es instrumentación de medición ni estudio."
+  }
+ ]
+}
