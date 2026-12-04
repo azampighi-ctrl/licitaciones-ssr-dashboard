@@ -1,18 +1,20 @@
 {
  "fecha_barrido": "03-12-2026 09:04",
  "api": {
-  "fecha": "2026-12-03T09:04:34",
-  "peticiones": 68,
-  "activas": 4699,
-  "candidatas": 5,
+  "fecha": "2026-12-04T07:44:20",
+  "peticiones": 75,
+  "activas": 4708,
+  "candidatas": 2,
   "excluidas_construccion_mantencion": 37,
-  "actualizadas": 2,
+  "actualizadas": 3,
   "actas": 1,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "2794-30-LE26 «Diseño Mejoramiento APR Sector Riecillo Los Andes»: estado Cerrada → Adjudicada.",
-   "2794-30-LE26 «Diseño Mejoramiento APR Sector Riecillo Los Andes»: acta de adjudicación con 2 oferentes; adjudicada a CONSULTORA OLIVER TAPIA E.I.R.L. ($36.890.756)."
+   "4295-100-LP26 «PREVENCIÓN APOYO EQUIPAMIENTOS SSR LA SERENA»: estado Publicada → Revocada.",
+   "1019-135-LE26 «Insumos y repuestos para sondas multiparamétricas»: estado Cerrada → Adjudicada.",
+   "1019-135-LE26 «Insumos y repuestos para sondas multiparamétricas»: acta de adjudicación con 2 oferentes; adjudicada a SERVICIOS INDUSTRIALES Y TECNICA CIENTIFICA LIMITADA ($1.455.835).",
+   "1507-35-O126 «DIS. MEJ. Y AMPL. SSR LOTATO – ALTOS DEL SOL, COMUNA DE CONCEPCIÓN»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {

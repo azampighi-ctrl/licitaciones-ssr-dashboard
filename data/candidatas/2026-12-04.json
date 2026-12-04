@@ -1,0 +1,88 @@
+{
+ "generado": "2026-12-04T07:44:20",
+ "fecha_barrido": "04-12-2026 07:44",
+ "candidatas": [
+  {
+   "palabras": [
+    "sistema sanitario rural"
+   ],
+   "registro": {
+    "id": "1966-16-O126",
+    "nombre": "Mejoramiento Integral Sistema Sanitario Rural de Cuya, comuna de Camarones",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas- XV Región Adquisiciones",
+    "region": "Arica y Parinacota",
+    "comuna": "Arica",
+    "fpub": "03-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1966-16-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-12-2026 10:00",
+    "fcierre_iso": "2026-12-18T10:00:00",
+    "finicio_preguntas_raw": "03-12-2026 20:16",
+    "finicio_preguntas_iso": "2026-12-03T20:16:00",
+    "ffinal_preguntas_raw": "14-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-14T12:00:00",
+    "frespuestas_raw": "15-12-2026 16:00",
+    "frespuestas_iso": "2026-12-15T16:00:00",
+    "fapertura_tecnica_raw": "18-12-2026 10:01",
+    "fapertura_tecnica_iso": "2026-12-18T10:01:00",
+    "fapertura_economica_raw": "23-12-2026 10:00",
+    "fapertura_economica_iso": "2026-12-23T10:00:00",
+    "fadjudicacion_raw": "31-12-2026 12:00",
+    "fadjudicacion_iso": "2026-12-31T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "Mejoramiento Integral Sistema Sanitario Rural de Cuya, comuna de Camarones",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "sectorial"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "707423-86-LE26",
+    "nombre": "SERVICIO DISTRIBUCION DE AGUA POTABLE JARDINES",
+    "entidad": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ - Regional Araucania",
+    "region": "La Araucanía",
+    "comuna": "Temuco",
+    "fpub": "03-12-2026",
+    "monto_raw": "$24.000.000",
+    "monto_num": 24000000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707423-86-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "16-12-2026 15:00",
+    "fcierre_iso": "2026-12-16T15:00:00",
+    "finicio_preguntas_raw": "03-12-2026 18:36",
+    "finicio_preguntas_iso": "2026-12-03T18:36:00",
+    "ffinal_preguntas_raw": "07-12-2026 10:00",
+    "ffinal_preguntas_iso": "2026-12-07T10:00:00",
+    "frespuestas_raw": "11-12-2026 18:00",
+    "frespuestas_iso": "2026-12-11T18:00:00",
+    "fapertura_tecnica_raw": "16-12-2026 15:05",
+    "fapertura_tecnica_iso": "2026-12-16T15:05:00",
+    "fapertura_economica_raw": "16-12-2026 15:05",
+    "fapertura_economica_iso": "2026-12-16T15:05:00",
+    "fadjudicacion_raw": "28-12-2026 12:00",
+    "fadjudicacion_iso": "2026-12-28T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "Fundación integra requiere contratar el “Servicio de Distribución de Agua Potable para Consumo Humano a través de Camiones Aljibes para Jardines Infantiles de la Comuna de Lonquimay y Puerto Saavedra, Región de la Araucanía”.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · Se requieren un total anual aproximado de 230 cargas de agua camión aljibe, cantidades divididas entre 3 jardines Infantiles de la comuna de Lonquimay y 1 jardin de la comuna de puerto saavedra"
+    ],
+    "fuente_financiamiento": ""
+   }
+  }
+ ]
+}
