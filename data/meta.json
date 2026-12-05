@@ -1,20 +1,18 @@
 {
  "fecha_barrido": "04-12-2026 07:44",
  "api": {
-  "fecha": "2026-12-04T07:44:20",
-  "peticiones": 75,
-  "activas": 4708,
-  "candidatas": 2,
-  "excluidas_construccion_mantencion": 37,
-  "actualizadas": 3,
-  "actas": 1,
+  "fecha": "2026-12-05T07:43:15",
+  "peticiones": 83,
+  "activas": 4829,
+  "candidatas": 8,
+  "excluidas_construccion_mantencion": 41,
+  "actualizadas": 6,
+  "actas": 0,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "4295-100-LP26 «PREVENCIÓN APOYO EQUIPAMIENTOS SSR LA SERENA»: estado Publicada → Revocada.",
-   "1019-135-LE26 «Insumos y repuestos para sondas multiparamétricas»: estado Cerrada → Adjudicada.",
-   "1019-135-LE26 «Insumos y repuestos para sondas multiparamétricas»: acta de adjudicación con 2 oferentes; adjudicada a SERVICIOS INDUSTRIALES Y TECNICA CIENTIFICA LIMITADA ($1.455.835).",
-   "1507-35-O126 «DIS. MEJ. Y AMPL. SSR LOTATO – ALTOS DEL SOL, COMUNA DE CONCEPCIÓN»: estado Publicada → Cerrada."
+   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: estado Publicada → Cerrada.",
+   "2775-141-LE26 «Estudio Extensión de alcantarillado calle Egenau y Carta Propia comuna de Rengo»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {

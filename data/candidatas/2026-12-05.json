@@ -1,0 +1,343 @@
+{
+ "generado": "2026-12-05T07:43:15",
+ "fecha_barrido": "05-12-2026 07:43",
+ "candidatas": [
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "1043046-9-LE26",
+    "nombre": "Servicio entrega de agua potable Chacay Pinto 2027",
+    "entidad": "DELEGACIÓN PRESIDENCIAL REGIONAL DE ÑUBLE - DELEGACIÓN PRESIDENCIAL REGIONAL DE ÑUBLE",
+    "region": "Ñuble",
+    "comuna": "Chillán",
+    "fpub": "04-12-2026",
+    "monto_raw": "$40.091.500",
+    "monto_num": 40091500,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1043046-9-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 15:00",
+    "fcierre_iso": "2026-12-14T15:00:00",
+    "finicio_preguntas_raw": "04-12-2026 12:00",
+    "finicio_preguntas_iso": "2026-12-04T12:00:00",
+    "ffinal_preguntas_raw": "07-12-2026 12:30",
+    "ffinal_preguntas_iso": "2026-12-07T12:30:00",
+    "frespuestas_raw": "09-12-2026 10:00",
+    "frespuestas_iso": "2026-12-09T10:00:00",
+    "fapertura_tecnica_raw": "15-12-2026 12:00",
+    "fapertura_tecnica_iso": "2026-12-15T12:00:00",
+    "fapertura_economica_raw": "15-12-2026 12:00",
+    "fapertura_economica_iso": "2026-12-15T12:00:00",
+    "fadjudicacion_raw": "17-12-2026 15:00",
+    "fadjudicacion_iso": "2026-12-17T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "CONTRATAR SERVICIOS DE ENTREGA DE AGUA POTABLE EN ALJIBES EN FAVOR DEL SISTEMA SANITARIO RURAL S.S.R. EL CHACAY DE LA COMUNA DE PINTO ENERO A JUNIO 2027.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · SERVICIOS DE ENTREGA DE AGUA POTABLE EN ALJIBES EN FAVOR DEL SISTEMA SANITARIO RURAL (S.S.R.) EL CHACAY DE LA COMUNA DE PINTO ENERO A JUNIO 2027"
+    ],
+    "fuente_financiamiento": "Subsecretaria del Interior"
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural"
+   ],
+   "registro": {
+    "id": "2446-376-LP26",
+    "nombre": "Licitación Pública N°5192026 “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES COMUNA DE COQUIMBO.” CÓDIGO BIP 50001514-0",
+    "entidad": "I MUNICIPALIDAD DE COQUIMBO - IMUNI_COQUIMBO",
+    "region": "Coquimbo",
+    "comuna": "Coquimbo",
+    "fpub": "04-12-2026",
+    "monto_raw": "$140.785.000",
+    "monto_num": 140785000,
+    "plazo": "30 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2446-376-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:30",
+    "fcierre_iso": "2026-12-28T15:30:00",
+    "finicio_preguntas_raw": "07-12-2026 09:00",
+    "finicio_preguntas_iso": "2026-12-07T09:00:00",
+    "ffinal_preguntas_raw": "11-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-11T12:00:00",
+    "frespuestas_raw": "14-12-2026 17:30",
+    "frespuestas_iso": "2026-12-14T17:30:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:31",
+    "fapertura_tecnica_iso": "2026-12-28T15:31:00",
+    "fapertura_economica_raw": "28-12-2026 15:31",
+    "fapertura_economica_iso": "2026-12-28T15:31:00",
+    "fadjudicacion_raw": "21-01-2027 17:30",
+    "fadjudicacion_iso": "2027-01-21T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "Licitación Pública N°519/2026 “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES COMUNA DE COQUIMBO.” CÓDIGO BIP 50001514-0",
+    "tipo": "LP",
+    "items": [
+     "Maquinaria para generación y distribución de energía / Transmisión de energía eléctrica, mecánica y cinética / Grupos electrógenos · Generadores diesel · TOTAL LINEA 1 - 8 PRODUCTOS, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES.",
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de mantenimiento del pozo · Servicios de mecánica de la bomba del pozo petrolero · TOTAL LINEA 2 - 8 PRODUCTOS, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES.",
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de mantenimiento del pozo · Servicios de mecánica de la bomba del pozo petrolero · TOTAL LINEA 3 - 4 PRODUCTOS, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES.",
+     "Maquinaria para minería y perforación / Equipo para perforación y exploración para petróleo / Equipo sísmico · Geófonos sísmicos · TOTAL LINEA 4 - 6 PRODUCTOS, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES.",
+     "Equipos y suministros de limpieza / Tratamiento, suministros y eliminación de agua y aguas residuales / Equipos para el tratamiento y suministro de agua · Estanques sépticos · TOTAL LINEA 5 - 2 PRODUCTOS, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES.",
+     "Maquinaria para generación y distribución de energía / Transmisión de energía eléctrica, mecánica y cinética / Grupos electrógenos · Generadores diesel · TOTAL LINEA 6 - 1 PRODUCTO, SE DEBERA OFERTAR EL TOTAL DE ACUERDO A FORMATO OFERTA Y BASES."
+    ],
+    "fuente_financiamiento": "GOBIERNO REGIONAL - FNDR "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "2546-85-LE26",
+    "nombre": "PROPUESTA PÚBLICA 121 DIST. AGUA POTABLE",
+    "entidad": "I MUNICIPALIDAD DE PADRE LAS CASAS - MUNICIPALIDAD DE PADRE LAS CASAS",
+    "region": "La Araucanía",
+    "comuna": "Padre Las Casas",
+    "fpub": "04-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "12 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2546-85-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "11-12-2026 12:00",
+    "fcierre_iso": "2026-12-11T12:00:00",
+    "finicio_preguntas_raw": "04-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-04T18:00:00",
+    "ffinal_preguntas_raw": "07-12-2026 22:00",
+    "ffinal_preguntas_iso": "2026-12-07T22:00:00",
+    "frespuestas_raw": "09-12-2026 15:00",
+    "frespuestas_iso": "2026-12-09T15:00:00",
+    "fapertura_tecnica_raw": "11-12-2026 12:00",
+    "fapertura_tecnica_iso": "2026-12-11T12:00:00",
+    "fapertura_economica_raw": "11-12-2026 12:05",
+    "fapertura_economica_iso": "2026-12-11T12:05:00",
+    "fadjudicacion_raw": "28-12-2026 12:00",
+    "fadjudicacion_iso": "2026-12-28T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE TRANSPORTE Y DISTRIBUCIÓN DE AGUA POTABLE SECTOR RURAL DE LA COMUNA DE PADRE LAS CASAS, SEGÚN BASES ADJUNTAS",
+    "tipo": "LE",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Transporte de carga por carretera · Servicios de transporte local en camión · SERVICIO DE TRANSPORTE Y DISTRIBUCIÓN DE AGUA POTABLE SECTOR RURAL DE LA COMUNA DE PADRE LAS CASAS, SEGÚN BASES ADJUNTAS"
+    ],
+    "fuente_financiamiento": "PRESUPUESTO MUNICIPAL"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "2974-108-LE26",
+    "nombre": "REUBICACION Y REPOSICIÓN DE SISTEMA DE AGUA POTABLE PARA EL C.R. MAITENCILLO.6972026",
+    "entidad": "FUERZA AEREA DE CHILE COMANDO LOGISTICO - División de Bienestar Social",
+    "region": "Valparaíso",
+    "comuna": "",
+    "fpub": "04-12-2026",
+    "monto_raw": "$27.840.114",
+    "monto_num": 27840114,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2974-108-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "15-12-2026 09:00",
+    "fcierre_iso": "2026-12-15T09:00:00",
+    "finicio_preguntas_raw": "04-12-2026 15:01",
+    "finicio_preguntas_iso": "2026-12-04T15:01:00",
+    "ffinal_preguntas_raw": "09-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-09T18:00:00",
+    "frespuestas_raw": "11-12-2026 22:00",
+    "frespuestas_iso": "2026-12-11T22:00:00",
+    "fapertura_tecnica_raw": "15-12-2026 09:01",
+    "fapertura_tecnica_iso": "2026-12-15T09:01:00",
+    "fapertura_economica_raw": "15-12-2026 09:01",
+    "fapertura_economica_iso": "2026-12-15T09:01:00",
+    "fadjudicacion_raw": "12-02-2027 15:09",
+    "fadjudicacion_iso": "2027-02-12T15:09:00"
+   },
+   "contexto": {
+    "descripcion": "REUBICACION Y REPOSICIÓN DE SISTEMA DE AGUA POTABLE PARA EL C.R. MAITENCILLO.(697/2026)",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · REUBICACIÓN Y REPOSICIÓN DE SISTEMA DE ACUMULACIÓN DE AGUA POTABLE, DE ACUERDO A BASES TECNICAS ADJUNTAS."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "3477-111-LP26",
+    "nombre": "“ABASTO DE AGUA POTABLE SECTORES VARIOS COMUNA DE",
+    "entidad": "I MUNICIPALIDAD DE VILCUN -  Area Municipal",
+    "region": "La Araucanía",
+    "comuna": "Vilcún",
+    "fpub": "04-12-2026",
+    "monto_raw": "$314.447.494",
+    "monto_num": 314447494,
+    "plazo": "210 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3477-111-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "23-12-2026 16:00",
+    "fcierre_iso": "2026-12-23T16:00:00",
+    "finicio_preguntas_raw": "04-12-2026 16:44",
+    "finicio_preguntas_iso": "2026-12-04T16:44:00",
+    "ffinal_preguntas_raw": "11-12-2026 15:44",
+    "ffinal_preguntas_iso": "2026-12-11T15:44:00",
+    "frespuestas_raw": "16-12-2026 15:44",
+    "frespuestas_iso": "2026-12-16T15:44:00",
+    "fapertura_tecnica_raw": "23-12-2026 16:01",
+    "fapertura_tecnica_iso": "2026-12-23T16:01:00",
+    "fapertura_economica_raw": "29-12-2026 18:52",
+    "fapertura_economica_iso": "2026-12-29T18:52:00",
+    "fadjudicacion_raw": "29-01-2027 18:52",
+    "fadjudicacion_iso": "2027-01-29T18:52:00"
+   },
+   "contexto": {
+    "descripcion": "“ABASTO DE AGUA POTABLE SECTORES VARIOS, COMUNA DE VILCÚN”",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · SEGUN REQUERIMIENTOS ADJUNTOS"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "3479-103-LE26",
+    "nombre": "Mejoramiento Integral SSR Daitao Bajo Calbuco",
+    "entidad": "I MUNICIPALIDAD DE CALBUCO - Municipalidad De Calbuco",
+    "region": "Los Lagos",
+    "comuna": "Calbuco",
+    "fpub": "04-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3479-103-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-12-2026 12:00",
+    "fcierre_iso": "2026-12-18T12:00:00",
+    "finicio_preguntas_raw": "04-12-2026 12:00",
+    "finicio_preguntas_iso": "2026-12-04T12:00:00",
+    "ffinal_preguntas_raw": "10-12-2026 11:00",
+    "ffinal_preguntas_iso": "2026-12-10T11:00:00",
+    "frespuestas_raw": "14-12-2026 17:00",
+    "frespuestas_iso": "2026-12-14T17:00:00",
+    "fapertura_tecnica_raw": "18-12-2026 12:01",
+    "fapertura_tecnica_iso": "2026-12-18T12:01:00",
+    "fapertura_economica_raw": "18-12-2026 16:00",
+    "fapertura_economica_iso": "2026-12-18T16:00:00",
+    "fadjudicacion_raw": "29-01-2027 17:00",
+    "fadjudicacion_iso": "2027-01-29T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "Secplan\r\nsp117",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Mejoramiento Integral SSR Daitao Bajo, Comuna de Calbuco"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "saneamiento sanitario"
+   ],
+   "registro": {
+    "id": "4118-11-LP26",
+    "nombre": "PROYECTO SANEAMIENTO SANITARIO ESCUELAS RURALES",
+    "entidad": "I MUNICIPALIDAD DE CURACAUTIN - SECPLA",
+    "region": "La Araucanía",
+    "comuna": "Curacautín",
+    "fpub": "04-12-2026",
+    "monto_raw": "$148.053.709",
+    "monto_num": 148053709,
+    "plazo": "360 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4118-11-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "17-12-2026 12:00",
+    "fcierre_iso": "2026-12-17T12:00:00",
+    "finicio_preguntas_raw": "04-12-2026 12:00",
+    "finicio_preguntas_iso": "2026-12-04T12:00:00",
+    "ffinal_preguntas_raw": "08-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-08T12:00:00",
+    "frespuestas_raw": "10-12-2026 18:00",
+    "frespuestas_iso": "2026-12-10T18:00:00",
+    "fapertura_tecnica_raw": "17-12-2026 12:00",
+    "fapertura_tecnica_iso": "2026-12-17T12:00:00",
+    "fapertura_economica_raw": "17-12-2026 12:15",
+    "fapertura_economica_iso": "2026-12-17T12:15:00",
+    "fadjudicacion_raw": "18-01-2027 19:00",
+    "fadjudicacion_iso": "2027-01-18T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "La Municipalidad de Curacautín llama a Licitación Pública para ejecutar la obra denominada: DESARROLLO PROYECTO DE SANEAMIENTO SANITARIO, ESCUELAS\r\nRURALES DE CURACAUTÍN.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Se llama a Licitación Pública para ejecutar la obra denominada: \" DESARROLLO PROYECTO\r\nDE SANEAMIENTO SANITARIO, ESCUELAS RURALES DE CURACAUTÍN\" de acuerdo a documentos adjuntos en los anexo."
+    ],
+    "fuente_financiamiento": "SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "582-17-B226",
+    "nombre": "Servicio Distribución Agua potable Provincial",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHILOÉ - Delegacion Presidencial Provincial de Chiloé",
+    "region": "Los Lagos",
+    "comuna": "Castro",
+    "fpub": "04-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=582-17-B226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "24-12-2026 09:01",
+    "fcierre_iso": "2026-12-24T09:01:00",
+    "finicio_preguntas_raw": "04-12-2026 20:01",
+    "finicio_preguntas_iso": "2026-12-04T20:01:00",
+    "ffinal_preguntas_raw": "10-12-2026 20:00",
+    "ffinal_preguntas_iso": "2026-12-10T20:00:00",
+    "frespuestas_raw": "14-12-2026 20:00",
+    "frespuestas_iso": "2026-12-14T20:00:00",
+    "fapertura_tecnica_raw": "24-12-2026 09:02",
+    "fapertura_tecnica_iso": "2026-12-24T09:02:00",
+    "fapertura_economica_raw": "24-12-2026 09:02",
+    "fapertura_economica_iso": "2026-12-24T09:02:00",
+    "fadjudicacion_raw": "31-12-2026 20:00",
+    "fadjudicacion_iso": "2026-12-31T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "“Contratación del Servicio de Distribución de Agua Potable para Consumo Humano a través de Camiones Aljibe para la Provincia de Chiloé”.",
+    "tipo": "B2",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera · Arriendo de vehículos · Línea 1: Servicio de Distribución de Agua Potable para Consumo Humano a través de 2 camiones aljibe de 10.000 litros en la comuna de Ancud.",
+     "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera · Arriendo de vehículos · Línea 5: Servicio de Distribución de Agua Potable para Consumo Humano a través de 2 camiones aljibe de 6.000 a 10.000 litros en la comuna de Chonchi.",
+     "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera · Arriendo de vehículos · Línea 6: Servicio de Distribución de Agua Potable para Consumo Humano a través de 1 camión aljibe de 10.000 litros en la comuna de Queilen.",
+     "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera · Arriendo de vehículos · Línea 7: Servicio de Distribución de Agua Potable para Consumo Humano a través de 1 camión aljibe de 6.000 a 10.000 litros en la comuna de Puqueldón.",
+     "Servicios de transporte, almacenaje y correo / Transporte de pasajeros / Transporte de pasajeros por carretera · Arriendo de vehículos · Línea 8: Servicio de Distribución de Agua Potable para Consumo Humano a través de 2 camiones aljibe de 5.000 a 6.000 litros en la comuna de Quellón."
+    ],
+    "fuente_financiamiento": ""
+   }
+  }
+ ]
+}
