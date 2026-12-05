@@ -1,0 +1,102 @@
+{
+ "fecha_barrido": "05-12-2026 07:43",
+ "nuevas": [
+  {
+   "id": "2446-376-LP26",
+   "nombre": "Licitación Pública N°5192026 “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES COMUNA DE COQUIMBO.” CÓDIGO BIP 50001514-0",
+   "entidad": "I. Municipalidad de Coquimbo",
+   "region": "Coquimbo",
+   "comuna": "Coquimbo",
+   "fpub": "04-12-2026",
+   "monto_raw": "$140.785.000",
+   "monto_num": 140785000,
+   "plazo": "30 días",
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2446-376-LP26",
+   "visita_terreno": "Verificar visita",
+   "estado_mp": "Publicada",
+   "fcierre_raw": "28-12-2026 15:30",
+   "fcierre_iso": "2026-12-28T15:30:00",
+   "finicio_preguntas_raw": "07-12-2026 09:00",
+   "finicio_preguntas_iso": "2026-12-07T09:00:00",
+   "ffinal_preguntas_raw": "11-12-2026 12:00",
+   "ffinal_preguntas_iso": "2026-12-11T12:00:00",
+   "frespuestas_raw": "14-12-2026 17:30",
+   "frespuestas_iso": "2026-12-14T17:30:00",
+   "fapertura_tecnica_raw": "28-12-2026 15:31",
+   "fapertura_tecnica_iso": "2026-12-28T15:31:00",
+   "fapertura_economica_raw": "28-12-2026 15:31",
+   "fapertura_economica_iso": "2026-12-28T15:31:00",
+   "fadjudicacion_raw": "21-01-2027 17:30",
+   "fadjudicacion_iso": "2027-01-21T17:30:00",
+   "categoria": "Equipos e Instrumentación (Welko)",
+   "interes": "Bajo",
+   "estado": "Revisar - Verificar Alcance",
+   "observaciones": "Equipamiento para SSR de la comuna de Coquimbo (FNDR), por líneas: generadores, ítems de bombas de pozo, geófonos y estanques sépticos. No se identifican equipos de medición hídrica salvo los geófonos (posible detección de fugas): verificar en las bases."
+  },
+  {
+   "id": "4118-11-LP26",
+   "nombre": "PROYECTO SANEAMIENTO SANITARIO ESCUELAS RURALES",
+   "entidad": "I. Municipalidad de Curacautín - SECPLA",
+   "region": "La Araucanía",
+   "comuna": "Curacautín",
+   "fpub": "04-12-2026",
+   "monto_raw": "$148.053.709",
+   "monto_num": 148053709,
+   "plazo": "360 días",
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4118-11-LP26",
+   "visita_terreno": "Verificar visita",
+   "estado_mp": "Publicada",
+   "fcierre_raw": "17-12-2026 12:00",
+   "fcierre_iso": "2026-12-17T12:00:00",
+   "finicio_preguntas_raw": "04-12-2026 12:00",
+   "finicio_preguntas_iso": "2026-12-04T12:00:00",
+   "ffinal_preguntas_raw": "08-12-2026 12:00",
+   "ffinal_preguntas_iso": "2026-12-08T12:00:00",
+   "frespuestas_raw": "10-12-2026 18:00",
+   "frespuestas_iso": "2026-12-10T18:00:00",
+   "fapertura_tecnica_raw": "17-12-2026 12:00",
+   "fapertura_tecnica_iso": "2026-12-17T12:00:00",
+   "fapertura_economica_raw": "17-12-2026 12:15",
+   "fapertura_economica_iso": "2026-12-17T12:15:00",
+   "fadjudicacion_raw": "18-01-2027 19:00",
+   "fadjudicacion_iso": "2027-01-18T19:00:00",
+   "categoria": "Diseños SSR/APR",
+   "interes": "Bajo-Medio",
+   "estado": "Revisar - Verificar Alcance",
+   "observaciones": "Saneamiento sanitario de escuelas rurales de Curacautín (SUBDERE). La ficha lo llama obra «Desarrollo proyecto» y clasifica el ítem como obra civil: confirmar en las bases si es diseño o ejecución."
+  }
+ ],
+ "actualizaciones": [],
+ "descartadas": [
+  {
+   "id": "1043046-9-LE26",
+   "nombre": "Servicio entrega de agua potable Chacay Pinto 2027",
+   "motivo": "Entrega de agua potable en camiones aljibe para el SSR El Chacay; suministro."
+  },
+  {
+   "id": "2546-85-LE26",
+   "nombre": "PROPUESTA PÚBLICA 121 DIST. AGUA POTABLE",
+   "motivo": "Transporte y distribución de agua potable en sector rural; suministro."
+  },
+  {
+   "id": "2974-108-LE26",
+   "nombre": "REUBICACION Y REPOSICIÓN DE SISTEMA DE AGUA POTABLE PARA EL C.R. MAITENCILLO.6972026",
+   "motivo": "Reubicación y reposición de sistema de acumulación de agua potable; obra civil."
+  },
+  {
+   "id": "3477-111-LP26",
+   "nombre": "“ABASTO DE AGUA POTABLE SECTORES VARIOS COMUNA DE",
+   "motivo": "Abasto de agua potable a sectores de Vilcún; suministro."
+  },
+  {
+   "id": "3479-103-LE26",
+   "nombre": "Mejoramiento Integral SSR Daitao Bajo Calbuco",
+   "motivo": "Mejoramiento integral del SSR Daitao Bajo; el ítem de la ficha es construcción de obras civiles."
+  },
+  {
+   "id": "582-17-B226",
+   "nombre": "Servicio Distribución Agua potable Provincial",
+   "motivo": "Distribución de agua potable en camiones aljibe en Chiloé; suministro."
+  }
+ ]
+}

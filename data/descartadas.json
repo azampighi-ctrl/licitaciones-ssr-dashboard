@@ -708,5 +708,35 @@
   "nombre": "SERVICIO DISTRIBUCION DE AGUA POTABLE JARDINES",
   "motivo": "Distribución de agua potable en camiones aljibe para jardines infantiles; suministro, no corresponde.",
   "fecha": "04-12-2026"
+ },
+ "1043046-9-LE26": {
+  "nombre": "Servicio entrega de agua potable Chacay Pinto 2027",
+  "motivo": "Entrega de agua potable en camiones aljibe para el SSR El Chacay; suministro.",
+  "fecha": "05-12-2026"
+ },
+ "2546-85-LE26": {
+  "nombre": "PROPUESTA PÚBLICA 121 DIST. AGUA POTABLE",
+  "motivo": "Transporte y distribución de agua potable en sector rural; suministro.",
+  "fecha": "05-12-2026"
+ },
+ "2974-108-LE26": {
+  "nombre": "REUBICACION Y REPOSICIÓN DE SISTEMA DE AGUA POTABLE PARA EL C.R. MAITENCILLO.6972026",
+  "motivo": "Reubicación y reposición de sistema de acumulación de agua potable; obra civil.",
+  "fecha": "05-12-2026"
+ },
+ "3477-111-LP26": {
+  "nombre": "“ABASTO DE AGUA POTABLE SECTORES VARIOS COMUNA DE",
+  "motivo": "Abasto de agua potable a sectores de Vilcún; suministro.",
+  "fecha": "05-12-2026"
+ },
+ "3479-103-LE26": {
+  "nombre": "Mejoramiento Integral SSR Daitao Bajo Calbuco",
+  "motivo": "Mejoramiento integral del SSR Daitao Bajo; el ítem de la ficha es construcción de obras civiles.",
+  "fecha": "05-12-2026"
+ },
+ "582-17-B226": {
+  "nombre": "Servicio Distribución Agua potable Provincial",
+  "motivo": "Distribución de agua potable en camiones aljibe en Chiloé; suministro.",
+  "fecha": "05-12-2026"
  }
 }
