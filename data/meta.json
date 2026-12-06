@@ -1,23 +1,20 @@
 {
- "fecha_barrido": "05-12-2026 07:43",
+ "fecha_barrido": "06-12-2026 07:42",
  "api": {
-  "fecha": "2026-12-05T07:43:15",
-  "peticiones": 83,
-  "activas": 4829,
-  "candidatas": 8,
+  "fecha": "2026-12-06T07:42:08",
+  "peticiones": 90,
+  "activas": 4843,
+  "candidatas": 0,
   "excluidas_construccion_mantencion": 41,
-  "actualizadas": 6,
+  "actualizadas": 0,
   "actas": 0,
-  "errores": 0,
+  "errores": 2,
   "postulaciones_detectadas": 0,
-  "novedades": [
-   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: estado Publicada → Cerrada.",
-   "2775-141-LE26 «Estudio Extensión de alcantarillado calle Egenau y Carta Propia comuna de Rengo»: estado Publicada → Cerrada."
-  ]
+  "novedades": []
  },
  "ultimo_resumen": {
-  "nuevas": 2,
+  "nuevas": 0,
   "actualizadas": 0,
-  "descartadas": 6
+  "descartadas": 0
  }
 }
