@@ -1,0 +1,88 @@
+{
+ "generado": "2026-12-08T07:45:28",
+ "fecha_barrido": "08-12-2026 07:45",
+ "candidatas": [
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "2322-125-LE26",
+    "nombre": "Servicio de limpieza y atención de emergencias de alcantarillado de Domeyko Cachiyuyo Incahuasi y Hda. CompañíaIncahuasi",
+    "entidad": "I MUNICIPALIDAD DE VALLENAR - I MUNICIPALIDAD DE VALLENAR",
+    "region": "Atacama",
+    "comuna": "Vallenar",
+    "fpub": "07-12-2026",
+    "monto_raw": "$13.000.000",
+    "monto_num": 13000000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2322-125-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 18:00",
+    "fcierre_iso": "2026-12-14T18:00:00",
+    "finicio_preguntas_raw": "07-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-07T18:00:00",
+    "ffinal_preguntas_raw": "10-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-10T18:00:00",
+    "frespuestas_raw": "11-12-2026 18:00",
+    "frespuestas_iso": "2026-12-11T18:00:00",
+    "fapertura_tecnica_raw": "14-12-2026 18:00",
+    "fapertura_tecnica_iso": "2026-12-14T18:00:00",
+    "fapertura_economica_raw": "14-12-2026 18:00",
+    "fapertura_economica_iso": "2026-12-14T18:00:00",
+    "fadjudicacion_raw": "17-12-2026 18:00",
+    "fadjudicacion_iso": "2026-12-17T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Servicio de limpieza y atención de emergencias de alcantarillado de Domeyko, Cachiyuyo, Incahuasi y Hda. Compañía",
+    "tipo": "LE",
+    "items": [
+     "Equipos y suministros de limpieza / Tratamiento, suministros y eliminación de agua y aguas residuales / Equipos para el tratamiento y suministro de agua · Equipo de eliminación de cieno o aguas residuales · Servicio de limpieza y atención de emergencias de alcantarillado, según Términos y Anexo 1 "
+    ],
+    "fuente_financiamiento": "MUNICIPAL"
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural"
+   ],
+   "registro": {
+    "id": "5661-80-O126",
+    "nombre": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL FOLILCO, COMUNA DE LOS L",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - XIV Región",
+    "region": "Los Ríos",
+    "comuna": "",
+    "fpub": "07-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5661-80-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "04-02-2027 10:59",
+    "fcierre_iso": "2027-02-04T10:59:00",
+    "finicio_preguntas_raw": "07-12-2026 15:01",
+    "finicio_preguntas_iso": "2026-12-07T15:01:00",
+    "ffinal_preguntas_raw": "28-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-28T12:00:00",
+    "frespuestas_raw": "14-01-2027 12:00",
+    "frespuestas_iso": "2027-01-14T12:00:00",
+    "fapertura_tecnica_raw": "04-02-2027 11:00",
+    "fapertura_tecnica_iso": "2027-02-04T11:00:00",
+    "fapertura_economica_raw": "18-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-18T11:00:00",
+    "fadjudicacion_raw": "25-02-2027 16:00",
+    "fadjudicacion_iso": "2027-02-25T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL FOLILCO, COMUNA DE LOS LAGOS, REGIÓN DE LOS RÍOS ETAPA DISEÑO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  }
+ ]
+}
