@@ -1,20 +1,16 @@
 {
  "fecha_barrido": "08-12-2026 07:45",
  "api": {
-  "fecha": "2026-12-08T07:45:28",
-  "peticiones": 71,
-  "activas": 4365,
-  "candidatas": 2,
+  "fecha": "2026-12-09T08:29:55",
+  "peticiones": 54,
+  "activas": 4378,
+  "candidatas": 1,
   "excluidas_construccion_mantencion": 40,
-  "actualizadas": 3,
+  "actualizadas": 0,
   "actas": 0,
   "errores": 0,
   "postulaciones_detectadas": 0,
-  "novedades": [
-   "4732-28-LP26 «Mejoramiento Integral SSR Miraflores Comuna De Codegua.»: estado Publicada → Cerrada.",
-   "1437-30-LE26 «Estudio Hidrogeológico y Geofísico Loncotoro»: estado Publicada → Cerrada.",
-   "4085-66-LE26 «CONSULTORIA CONSERVACIONES SSR DIVERSAS LOCALIDADE»: estado Publicada → Cerrada."
-  ]
+  "novedades": []
  },
  "ultimo_resumen": {
   "nuevas": 1,

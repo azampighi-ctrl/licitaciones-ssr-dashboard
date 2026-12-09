@@ -1,0 +1,47 @@
+{
+ "generado": "2026-12-09T08:29:55",
+ "fecha_barrido": "09-12-2026 08:29",
+ "candidatas": [
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "4023-40-LE26",
+    "nombre": "MEJORAMIENTO Y REPOSICIÓN DE RED DE DISTRIBUCIÓN DE AGUA POTABLE LOCALIDAD DE MURMUNTANI",
+    "entidad": "ILUSTRE MUNICIPALIDAD DE PUTRE - Secoplac",
+    "region": "Arica y Parinacota",
+    "comuna": "",
+    "fpub": "08-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "30 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4023-40-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:01",
+    "fcierre_iso": "2026-12-21T15:01:00",
+    "finicio_preguntas_raw": "08-12-2026 13:11",
+    "finicio_preguntas_iso": "2026-12-08T13:11:00",
+    "ffinal_preguntas_raw": "15-12-2026 23:59",
+    "ffinal_preguntas_iso": "2026-12-15T23:59:00",
+    "frespuestas_raw": "18-12-2026 23:59",
+    "frespuestas_iso": "2026-12-18T23:59:00",
+    "fapertura_tecnica_raw": "21-12-2026 15:02",
+    "fapertura_tecnica_iso": "2026-12-21T15:02:00",
+    "fapertura_economica_raw": "21-12-2026 15:02",
+    "fapertura_economica_iso": "2026-12-21T15:02:00",
+    "fadjudicacion_raw": "23-12-2026 20:00",
+    "fadjudicacion_iso": "2026-12-23T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "La presente licitación tiene por objeto la contratación de la obra denominada “MEJORAMIENTO Y REPOSICIÓN DE RED DE DISTRIBUCIÓN DE AGUA POTABLE, LOCALIDAD DE MURMUNTANI, COMUNA DE PUTRE”, cuya finalidad es mejorar las condiciones de abastecimiento y distribución de agua potable en la localidad de Murmuntani, mediante la reposición, adecuación y mejoramiento de la infraestructura existente, procurando garantizar la continuidad del suministro, la seguridad de las instalaciones y el adecuado funcionamiento de la red.",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · SERVICIO DE MEJORAMIENTO Y REPOSICIÓN DE RED DE DISTRIBUCIÓN DE AGUA POTABLE"
+    ],
+    "fuente_financiamiento": ""
+   }
+  }
+ ]
+}
