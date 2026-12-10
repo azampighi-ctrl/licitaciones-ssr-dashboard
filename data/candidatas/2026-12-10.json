@@ -1,0 +1,212 @@
+{
+ "generado": "2026-12-10T08:23:09",
+ "fecha_barrido": "10-12-2026 08:23",
+ "candidatas": [
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "2047-10-LE26",
+    "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA LINARES",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE LINARES - DELEGACIÓN PRESIDENCIAL PROVINCIAL DE LINARES",
+    "region": "Maule",
+    "comuna": "Linares",
+    "fpub": "09-12-2026",
+    "monto_raw": "$68.155.550",
+    "monto_num": 68155550,
+    "plazo": "6 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2047-10-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-12-2026 17:30",
+    "fcierre_iso": "2026-12-14T17:30:00",
+    "finicio_preguntas_raw": "09-12-2026 17:35",
+    "finicio_preguntas_iso": "2026-12-09T17:35:00",
+    "ffinal_preguntas_raw": "10-12-2026 18:30",
+    "ffinal_preguntas_iso": "2026-12-10T18:30:00",
+    "frespuestas_raw": "11-12-2026 17:30",
+    "frespuestas_iso": "2026-12-11T17:30:00",
+    "fapertura_tecnica_raw": "14-12-2026 17:35",
+    "fapertura_tecnica_iso": "2026-12-14T17:35:00",
+    "fapertura_economica_raw": "14-12-2026 17:35",
+    "fapertura_economica_iso": "2026-12-14T17:35:00",
+    "fadjudicacion_raw": "16-12-2026 17:30",
+    "fadjudicacion_iso": "2026-12-16T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA LINARES, DESDE  EL 1 DE ENERO 2027 AL 30 DE JUNIO 2027.",
+    "tipo": "LE",
+    "items": [
+     "Artículos para estructuras, obras y construcciones / Construcciones permanentes / Construcciones para servicios · Aljibes · Servicio Distribución Agua Potable consumo humano Comuna de San Javier,  período 01 enero 2027 al 30 junio 2027."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "2080-392-LP26",
+    "nombre": "SERV. MTTO RED ALCANTARILLADO DEL HDFRZ",
+    "entidad": "SERVICIO DE SALUD DEL LIBERTADOR B O'HIGGINS HOSPITAL REG RANCAGUA - Hospital Regional Rancagua - HRR",
+    "region": "O'Higgins",
+    "comuna": "Rancagua",
+    "fpub": "09-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "24 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2080-392-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:30",
+    "fcierre_iso": "2026-12-28T15:30:00",
+    "finicio_preguntas_raw": "09-12-2026 09:01",
+    "finicio_preguntas_iso": "2026-12-09T09:01:00",
+    "ffinal_preguntas_raw": "16-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-16T15:00:00",
+    "frespuestas_raw": "21-12-2026 20:00",
+    "frespuestas_iso": "2026-12-21T20:00:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:31",
+    "fapertura_tecnica_iso": "2026-12-28T15:31:00",
+    "fapertura_economica_raw": "28-12-2026 15:31",
+    "fapertura_economica_iso": "2026-12-28T15:31:00",
+    "fadjudicacion_raw": "26-02-2027 20:00",
+    "fadjudicacion_iso": "2027-02-26T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "El objeto de la licitación es contratar los servicios de mantenimiento del sistema de alcantarillado del Hospital Dr. Franco Ravera Zunino. Con el fin de garantizar el correcto funcionamiento de la red sanitaria, prevenir obstrucciones, filtraciones o colapsos, y asegurar condiciones óptimas de higiene, seguridad y operación hospitalaria, en cumplimiento con las normativas sanitarias vigentes.",
+    "tipo": "LP",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · SERV-0119\tServicio de Mantenimiento para Red de Alcantarillado por 24 meses."
+    ],
+    "fuente_financiamiento": "HOSPITAL DR. FRANCO RAVERA ZUNINO"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "3502-73-LP26",
+    "nombre": "ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO COMUNA DE TRAIGUÉN",
+    "entidad": "MUNICIPALIDAD DE TRAIGUEN - MUNICIPALIDAD DE TRAIGUEN",
+    "region": "La Araucanía",
+    "comuna": "Traiguén",
+    "fpub": "09-12-2026",
+    "monto_raw": "$110.452.290",
+    "monto_num": 110452290,
+    "plazo": "120 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3502-73-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:01",
+    "fcierre_iso": "2026-12-28T15:01:00",
+    "finicio_preguntas_raw": "09-12-2026 15:00",
+    "finicio_preguntas_iso": "2026-12-09T15:00:00",
+    "ffinal_preguntas_raw": "14-12-2026 14:00",
+    "ffinal_preguntas_iso": "2026-12-14T14:00:00",
+    "frespuestas_raw": "18-12-2026 16:00",
+    "frespuestas_iso": "2026-12-18T16:00:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:30",
+    "fapertura_tecnica_iso": "2026-12-28T15:30:00",
+    "fapertura_economica_raw": "18-01-2027 15:30",
+    "fapertura_economica_iso": "2027-01-18T15:30:00",
+    "fadjudicacion_raw": "08-02-2027 19:00",
+    "fadjudicacion_iso": "2027-02-08T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO, COMUNA DE TRAIGUÉN",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO COMUNA DE TRAIGUÉN"
+    ],
+    "fuente_financiamiento": "Subdere PMB-PCD1    "
+   }
+  },
+  {
+   "palabras": [
+    "piezómetro"
+   ],
+   "registro": {
+    "id": "889-13-LP26",
+    "nombre": "Construcción 3 Piezómetros U Esperanza y T Fuego",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección General de Aguas - XII Región",
+    "region": "Magallanes",
+    "comuna": "Punta Arenas",
+    "fpub": "09-12-2026",
+    "monto_raw": "$189.075.630",
+    "monto_num": 189075630,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889-13-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-12-2026 15:00",
+    "fcierre_iso": "2026-12-29T15:00:00",
+    "finicio_preguntas_raw": "09-12-2026 19:01",
+    "finicio_preguntas_iso": "2026-12-09T19:01:00",
+    "ffinal_preguntas_raw": "17-12-2026 19:00",
+    "ffinal_preguntas_iso": "2026-12-17T19:00:00",
+    "frespuestas_raw": "22-12-2026 19:00",
+    "frespuestas_iso": "2026-12-22T19:00:00",
+    "fapertura_tecnica_raw": "29-12-2026 15:01",
+    "fapertura_tecnica_iso": "2026-12-29T15:01:00",
+    "fapertura_economica_raw": "29-12-2026 15:01",
+    "fapertura_economica_iso": "2026-12-29T15:01:00",
+    "fadjudicacion_raw": "18-01-2027 15:00",
+    "fadjudicacion_iso": "2027-01-18T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "Construcción de 3 estaciones piezométricas de monitoreo de aguas subterráneas, las que se encuentran distribuidas entre las comunas de Torres del Paine, Natales y Primavera en la región de Magallanes y de la Antártica Chilena",
+    "tipo": "LP",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de perforación del pozo petrolero · Servicios de perforación de pozo · Construcción de 3 estaciones piezométricas de monitoreo de aguas subterráneas, las que se encuentran distribuidas entre las comunas de Torres del Paine, Natales y Primavera en la región de Magallanes y de la Antártica Chilena."
+    ],
+    "fuente_financiamiento": "Sectorial 31-02-004 40007100-0"
+   }
+  },
+  {
+   "palabras": [
+    "geofísico",
+    "piezómetro"
+   ],
+   "registro": {
+    "id": "889-14-LP26",
+    "nombre": "Estudio geofísico y Construcción 3 Piezómetros",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección General de Aguas - XII Región",
+    "region": "Magallanes",
+    "comuna": "Punta Arenas",
+    "fpub": "09-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889-14-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-12-2026 12:00",
+    "fcierre_iso": "2026-12-29T12:00:00",
+    "finicio_preguntas_raw": "09-12-2026 19:01",
+    "finicio_preguntas_iso": "2026-12-09T19:01:00",
+    "ffinal_preguntas_raw": "17-12-2026 19:00",
+    "ffinal_preguntas_iso": "2026-12-17T19:00:00",
+    "frespuestas_raw": "22-12-2026 19:00",
+    "frespuestas_iso": "2026-12-22T19:00:00",
+    "fapertura_tecnica_raw": "29-12-2026 12:01",
+    "fapertura_tecnica_iso": "2026-12-29T12:01:00",
+    "fapertura_economica_raw": "29-12-2026 12:01",
+    "fapertura_economica_iso": "2026-12-29T12:01:00",
+    "fadjudicacion_raw": "18-01-2027 15:00",
+    "fadjudicacion_iso": "2027-01-18T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "Ejecución de Estudio geofísico y la construcción de 3 estaciones piezométricas de monitoreo de aguas subterráneas, las que se encuentran distribuidas entre las comunas de Punta Arenas, San Gregorio y Cabo de Hornos",
+    "tipo": "LP",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de perforación del pozo petrolero · Servicios de perforación de pozo · Estudio geofísico y la construcción de 3 estaciones piezométricas de monitoreo de aguas subterráneas, las que se encuentran distribuidas entre las comunas de Punta Arenas, San Gregorio y Cabo de Hornos."
+    ],
+    "fuente_financiamiento": "Sectorial 31-02-002  004 40007100-0"
+   }
+  }
+ ]
+}

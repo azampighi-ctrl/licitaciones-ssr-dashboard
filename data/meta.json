@@ -1,16 +1,25 @@
 {
  "fecha_barrido": "09-12-2026 08:29",
  "api": {
-  "fecha": "2026-12-09T08:29:55",
-  "peticiones": 54,
-  "activas": 4378,
-  "candidatas": 1,
-  "excluidas_construccion_mantencion": 40,
-  "actualizadas": 0,
-  "actas": 0,
+  "fecha": "2026-12-10T08:23:09",
+  "peticiones": 67,
+  "activas": 4217,
+  "candidatas": 5,
+  "excluidas_construccion_mantencion": 42,
+  "actualizadas": 5,
+  "actas": 3,
   "errores": 0,
   "postulaciones_detectadas": 0,
-  "novedades": []
+  "novedades": [
+   "889-12-LP26 «Construcción 3 Piezómetros y estudio geofísico»: estado Cerrada → Desierta (o art. 3 ó 9 Ley 19.886).",
+   "889-12-LP26 «Construcción 3 Piezómetros y estudio geofísico»: acta de adjudicación con 1 oferentes.",
+   "889-11-LP26 «Constr. de 3 Piezómetros T Paine Natales Primavera»: estado Cerrada → Desierta (o art. 3 ó 9 Ley 19.886).",
+   "889-11-LP26 «Constr. de 3 Piezómetros T Paine Natales Primavera»: acta de adjudicación con 2 oferentes.",
+   "1155683-32-LE26 «EJECUCCION SISTEMA ALCANTARILLADO Y AGUA POTABLE PARA LA NUEVA BASE DE BRIGADA DE PREVENCIÓN Y CONTROL DE INCENDIOS FORESTALES DE NINHUE REGIÓN DE ÑUBLE.»: estado Cerrada → Adjudicada.",
+   "1155683-32-LE26 «EJECUCCION SISTEMA ALCANTARILLADO Y AGUA POTABLE PARA LA NUEVA BASE DE BRIGADA DE PREVENCIÓN Y CONTROL DE INCENDIOS FORESTALES DE NINHUE REGIÓN DE ÑUBLE.»: acta de adjudicación con 2 oferentes; adjudicada a CHAVEZ Y ARAYA LIMITADA ($55.462.185).",
+   "966131-79-LP26 «Diseño Agua Potable Rural Gamboa La Antena»: estado Publicada → Cerrada.",
+   "966131-80-LP26 «Diseño Agua Potable Rural Sectores Lingue Puyan y San Antonio Comuna de Castro»: estado Publicada → Cerrada."
+  ]
  },
  "ultimo_resumen": {
   "nuevas": 0,
