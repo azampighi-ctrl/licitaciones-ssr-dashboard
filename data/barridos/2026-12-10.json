@@ -1,0 +1,87 @@
+{
+ "fecha_barrido": "10-12-2026 08:23",
+ "nuevas": [
+  {
+   "id": "889-14-LP26",
+   "nombre": "Estudio geofísico y Construcción 3 Piezómetros",
+   "entidad": "MOP - Dirección General de Aguas, Región de Magallanes",
+   "region": "Magallanes",
+   "comuna": "Punta Arenas",
+   "fpub": "09-12-2026",
+   "monto_raw": "No informado en ficha pública",
+   "monto_num": null,
+   "plazo": "No especificado en ficha",
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889-14-LP26",
+   "visita_terreno": "Verificar visita",
+   "estado_mp": "Publicada",
+   "fcierre_raw": "29-12-2026 12:00",
+   "fcierre_iso": "2026-12-29T12:00:00",
+   "finicio_preguntas_raw": "09-12-2026 19:01",
+   "finicio_preguntas_iso": "2026-12-09T19:01:00",
+   "ffinal_preguntas_raw": "17-12-2026 19:00",
+   "ffinal_preguntas_iso": "2026-12-17T19:00:00",
+   "frespuestas_raw": "22-12-2026 19:00",
+   "frespuestas_iso": "2026-12-22T19:00:00",
+   "fapertura_tecnica_raw": "29-12-2026 12:01",
+   "fapertura_tecnica_iso": "2026-12-29T12:01:00",
+   "fapertura_economica_raw": "29-12-2026 12:01",
+   "fapertura_economica_iso": "2026-12-29T12:01:00",
+   "fadjudicacion_raw": "18-01-2027 15:00",
+   "fadjudicacion_iso": "2027-01-18T15:00:00",
+   "categoria": "Estudios Hidrogeológicos",
+   "interes": "Medio",
+   "estado": "Revisar - Verificar Alcance",
+   "observaciones": "Estudio geofísico y construcción de 3 estaciones piezométricas de monitoreo de aguas subterráneas (Punta Arenas, San Gregorio y Cabo de Hornos). Por nombre y objeto, parece nuevo llamado relacionado con 889-12-LP26 (desierta); predomina la perforación. Verificar bases, consorcio o subcontrato."
+  },
+  {
+   "id": "889-13-LP26",
+   "nombre": "Construcción 3 Piezómetros U Esperanza y T Fuego",
+   "entidad": "MOP - Dirección General de Aguas, Región de Magallanes",
+   "region": "Magallanes",
+   "comuna": "Punta Arenas",
+   "fpub": "09-12-2026",
+   "monto_raw": "$189.075.630",
+   "monto_num": 189075630,
+   "plazo": "No especificado en ficha",
+   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889-13-LP26",
+   "visita_terreno": "Verificar visita",
+   "estado_mp": "Publicada",
+   "fcierre_raw": "29-12-2026 15:00",
+   "fcierre_iso": "2026-12-29T15:00:00",
+   "finicio_preguntas_raw": "09-12-2026 19:01",
+   "finicio_preguntas_iso": "2026-12-09T19:01:00",
+   "ffinal_preguntas_raw": "17-12-2026 19:00",
+   "ffinal_preguntas_iso": "2026-12-17T19:00:00",
+   "frespuestas_raw": "22-12-2026 19:00",
+   "frespuestas_iso": "2026-12-22T19:00:00",
+   "fapertura_tecnica_raw": "29-12-2026 15:01",
+   "fapertura_tecnica_iso": "2026-12-29T15:01:00",
+   "fapertura_economica_raw": "29-12-2026 15:01",
+   "fapertura_economica_iso": "2026-12-29T15:01:00",
+   "fadjudicacion_raw": "18-01-2027 15:00",
+   "fadjudicacion_iso": "2027-01-18T15:00:00",
+   "categoria": "Estudios Hidrogeológicos",
+   "interes": "Bajo-Medio",
+   "estado": "Revisar - Verificar Alcance",
+   "observaciones": "Construcción de 3 estaciones piezométricas (Torres del Paine, Natales y Primavera). Parece nuevo llamado de 889-11-LP26 (desierta). La ficha no menciona estudio: verificar en las bases si es solo perforación."
+  }
+ ],
+ "actualizaciones": [],
+ "descartadas": [
+  {
+   "id": "2047-10-LE26",
+   "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA LINARES",
+   "motivo": "Distribución de agua potable en camiones aljibe: suministro, no es ingeniería ni estudio."
+  },
+  {
+   "id": "2080-392-LP26",
+   "nombre": "SERV. MTTO RED ALCANTARILLADO DEL HDFRZ",
+   "motivo": "Mantención de la red de alcantarillado de un hospital: operación y mantención."
+  },
+  {
+   "id": "3502-73-LP26",
+   "nombre": "ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO COMUNA DE TRAIGUÉN",
+   "motivo": "Abastecimiento de agua potable a sectores rurales: suministro, no es ingeniería ni estudio."
+  }
+ ]
+}

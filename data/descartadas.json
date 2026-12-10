@@ -748,5 +748,20 @@
   "nombre": "MEJORAMIENTO Y REPOSICIÓN DE RED DE DISTRIBUCIÓN DE AGUA POTABLE LOCALIDAD DE MURMUNTANI",
   "motivo": "Obra de construcción (reposición de red de distribución), no ingeniería ni estudio; ítem UNSPSC de construcción de obras civiles",
   "fecha": "09-12-2026"
+ },
+ "2047-10-LE26": {
+  "nombre": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE COMUNA LINARES",
+  "motivo": "Distribución de agua potable en camiones aljibe: suministro, no es ingeniería ni estudio.",
+  "fecha": "10-12-2026"
+ },
+ "2080-392-LP26": {
+  "nombre": "SERV. MTTO RED ALCANTARILLADO DEL HDFRZ",
+  "motivo": "Mantención de la red de alcantarillado de un hospital: operación y mantención.",
+  "fecha": "10-12-2026"
+ },
+ "3502-73-LP26": {
+  "nombre": "ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO COMUNA DE TRAIGUÉN",
+  "motivo": "Abastecimiento de agua potable a sectores rurales: suministro, no es ingeniería ni estudio.",
+  "fecha": "10-12-2026"
  }
 }
