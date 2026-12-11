@@ -763,5 +763,10 @@
   "nombre": "ABASTO DE AGUA POTABLE SECTOR FUNDO LA ALIANZA Y EL TESORO COMUNA DE TRAIGUÉN",
   "motivo": "Abastecimiento de agua potable a sectores rurales: suministro, no es ingeniería ni estudio.",
   "fecha": "10-12-2026"
+ },
+ "5067-223-L126": {
+  "nombre": "Ps 95003 cc 40 - Servicio de suministro e instalación de UPS de 2 kVA para el sistema de impulsión de agua e hidropack",
+  "motivo": "Suministro e instalación de una UPS para la sala de bombas de un edificio universitario; no es ingeniería, estudio ni equipo de medición.",
+  "fecha": "11-12-2026"
  }
 }

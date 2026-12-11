@@ -1,5 +1,5 @@
 {
- "fecha_barrido": "10-12-2026 08:23",
+ "fecha_barrido": "11-12-2026 08:19",
  "api": {
   "fecha": "2026-12-11T08:19:30",
   "peticiones": 76,
@@ -18,8 +18,8 @@
   ]
  },
  "ultimo_resumen": {
-  "nuevas": 2,
+  "nuevas": 4,
   "actualizadas": 0,
-  "descartadas": 3
+  "descartadas": 1
  }
 }
