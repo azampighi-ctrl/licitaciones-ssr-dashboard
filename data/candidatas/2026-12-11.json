@@ -1,0 +1,213 @@
+{
+ "generado": "2026-12-11T08:19:30",
+ "fecha_barrido": "11-12-2026 08:19",
+ "candidatas": [
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1148-42-O126",
+    "nombre": "MEJORAMIENTO SSR CABURGUA BAJO, COMUNA DE PUCÓN",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - IX Región",
+    "region": "La Araucanía",
+    "comuna": "Temuco",
+    "fpub": "10-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1148-42-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "27-01-2027 08:00",
+    "fcierre_iso": "2027-01-27T08:00:00",
+    "finicio_preguntas_raw": "10-12-2026 20:45",
+    "finicio_preguntas_iso": "2026-12-10T20:45:00",
+    "ffinal_preguntas_raw": "06-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-06T12:00:00",
+    "frespuestas_raw": "13-01-2027 19:00",
+    "frespuestas_iso": "2027-01-13T19:00:00",
+    "fapertura_tecnica_raw": "27-01-2027 11:00",
+    "fapertura_tecnica_iso": "2027-01-27T11:00:00",
+    "fapertura_economica_raw": "03-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-03T10:30:00",
+    "fadjudicacion_raw": "31-05-2027 19:00",
+    "fadjudicacion_iso": "2027-05-31T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO SSR CABURGUA BAJO, COMUNA DE PUCÓN",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  },
+  {
+   "palabras": [
+    "impulsión"
+   ],
+   "registro": {
+    "id": "5067-223-L126",
+    "nombre": "Ps 95003 cc 40 - Servicio de suministro e instalación de UPS de 2 kVA para el sistema de impulsión de agua e hidropack",
+    "entidad": "UNIVERSIDAD DE SANTIAGO DE CHILE - Universidad de Santiago de Chile",
+    "region": "Metropolitana",
+    "comuna": "Estación Central",
+    "fpub": "10-12-2026",
+    "monto_raw": "$2.400.000",
+    "monto_num": 2400000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-223-L126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-12-2026 15:00",
+    "fcierre_iso": "2026-12-18T15:00:00",
+    "finicio_preguntas_raw": "10-12-2026 18:02",
+    "finicio_preguntas_iso": "2026-12-10T18:02:00",
+    "ffinal_preguntas_raw": "15-12-2026 13:00",
+    "ffinal_preguntas_iso": "2026-12-15T13:00:00",
+    "frespuestas_raw": "16-12-2026 18:00",
+    "frespuestas_iso": "2026-12-16T18:00:00",
+    "fapertura_tecnica_raw": "18-12-2026 15:01",
+    "fapertura_tecnica_iso": "2026-12-18T15:01:00",
+    "fapertura_economica_raw": "18-12-2026 15:01",
+    "fapertura_economica_iso": "2026-12-18T15:01:00",
+    "fadjudicacion_raw": "17-01-2027 18:00",
+    "fadjudicacion_iso": "2027-01-17T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "CONTRATACIÓN DE SERVICIO DE SUMINISTRO E INSTALACIÓN DE UPS DE 2KVA UBICADA EN TABLERO DE FUERZA Y CONTROL ELECTRICO DE SALA DE BOMBAS CORRESPONDIENTE AL SISTEMA DE IMPULSIÓN DE AGUA E HIDROPACK, PERTENECIENTES AL EDIFICIO SALAS DE INNOVACIÓN DOCENTE (ESID) DE LA FACULTAD DE INGENIERÌA DE LA UNIVERSIDAD DE SANTIAGO DE CHILE.",
+    "tipo": "L1",
+    "items": [
+     "Servicios de producción y fabricación industrial / Servicios de apoyo o soporte a la fabricación / Servicios de mantenimiento y reparación de equipo de fabricación · Servicio de reparación de equipo de fabricación · Servicio de suministro e instalación de UPS de 2 kVA para el sistema de impulsión de agua e hidropack"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "707423-91-L126",
+    "nombre": "SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA",
+    "entidad": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ - Regional Araucania",
+    "region": "La Araucanía",
+    "comuna": "Vilcún",
+    "fpub": "10-12-2026",
+    "monto_raw": "$1.600.000",
+    "monto_num": 1600000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707423-91-L126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:00",
+    "fcierre_iso": "2026-12-21T15:00:00",
+    "finicio_preguntas_raw": "10-12-2026 16:01",
+    "finicio_preguntas_iso": "2026-12-10T16:01:00",
+    "ffinal_preguntas_raw": "12-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-12T18:00:00",
+    "frespuestas_raw": "13-12-2026 17:00",
+    "frespuestas_iso": "2026-12-13T17:00:00",
+    "fapertura_tecnica_raw": "22-12-2026 10:00",
+    "fapertura_tecnica_iso": "2026-12-22T10:00:00",
+    "fapertura_economica_raw": "22-12-2026 10:00",
+    "fapertura_economica_iso": "2026-12-22T10:00:00",
+    "fadjudicacion_raw": "27-12-2026 18:00",
+    "fadjudicacion_iso": "2026-12-27T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Elaboración del Proyecto Sanitario de Agua Potable y Alcantarillado Rural para el Jardín Infantil La Tortuguita. El servicio comprenderá el desarrollo técnico de las soluciones de abastecimiento de agua potable y disposición de aguas servidas, planimetría, memorias de cálculo, especificaciones técnicas, itemizado y cubicación valorizada, coordinación con arquitectura y especialidades, además de la preparación del expediente, ingreso, seguimiento, respuesta de observaciones y gestiones ante la Au",
+    "tipo": "L1",
+    "items": [
+     "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Servicios de personal temporal · Servicios temporales de ingeniería · SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL, PARA EL JARDÍN INFANTIL LA TORTUGUITA.\nDirección de despacho: OFICINA REGIONAL, CLARO SOLAR 1148, TEMUCO, REGIÓN DE LA ARAUCANÍA\n"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "aguas subterráneas",
+    "red de monitoreo"
+   ],
+   "registro": {
+    "id": "896-16-LP26",
+    "nombre": "AMPLIACION RED DE MONITOREO AGUAS SUBTERRANEAS I",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección General de Aguas - II Región ",
+    "region": "Antofagasta",
+    "comuna": "Antofagasta",
+    "fpub": "10-12-2026",
+    "monto_raw": "$257.445.000",
+    "monto_num": 257445000,
+    "plazo": "90 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=896-16-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-12-2026 19:54",
+    "fcierre_iso": "2026-12-29T19:54:00",
+    "finicio_preguntas_raw": "10-12-2026 16:31",
+    "finicio_preguntas_iso": "2026-12-10T16:31:00",
+    "ffinal_preguntas_raw": "16-12-2026 23:59",
+    "ffinal_preguntas_iso": "2026-12-16T23:59:00",
+    "frespuestas_raw": "21-12-2026 23:59",
+    "frespuestas_iso": "2026-12-21T23:59:00",
+    "fapertura_tecnica_raw": "18-01-2027 16:55",
+    "fapertura_tecnica_iso": "2027-01-18T16:55:00",
+    "fapertura_economica_raw": "18-01-2027 16:55",
+    "fapertura_economica_iso": "2027-01-18T16:55:00",
+    "fadjudicacion_raw": "08-02-2027 19:55",
+    "fadjudicacion_iso": "2027-02-08T19:55:00"
+   },
+   "contexto": {
+    "descripcion": "LA DIRECCIÓN GENERAL DE AGUAS REGIÓN DE ANTOFAGASTA REQUIERE CONTRATAR LOS SERVICIOS DE “AMPLIACIÓN RED DE MONITOREO AGUAS SUBTERRÁNEAS. DIRECCIÓN GENERAL DE AGUAS. REGIÓN DE ANTOFAGASTA I, 2027”, DE ACUERDO A LAS BASES ADMINISTRATIVAS Y TECNICAS QUE SE INDICAN EN ARCHIVO ADJUNTO.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · REQUIERE CONTRATAR LOS SERVICIOS DE “AMPLIACIÓN RED DE MONITOREO AGUAS SUBTERRÁNEAS. DIRECCIÓN GENERAL DE AGUAS. REGIÓN DE ANTOFAGASTA"
+    ],
+    "fuente_financiamiento": "LEY DE PRESUPUESTO"
+   }
+  },
+  {
+   "palabras": [
+    "red de monitoreo"
+   ],
+   "registro": {
+    "id": "896-17-LP26",
+    "nombre": "AMPLIACIÓN RED DE MONITOREO AGUAS SUBT II 2027",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección General de Aguas - II Región ",
+    "region": "Antofagasta",
+    "comuna": "Antofagasta",
+    "fpub": "10-12-2026",
+    "monto_raw": "$300.000.000",
+    "monto_num": 300000000,
+    "plazo": "90 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=896-17-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-01-2027 15:21",
+    "fcierre_iso": "2027-01-18T15:21:00",
+    "finicio_preguntas_raw": "10-12-2026 20:01",
+    "finicio_preguntas_iso": "2026-12-10T20:01:00",
+    "ffinal_preguntas_raw": "16-12-2026 23:59",
+    "ffinal_preguntas_iso": "2026-12-16T23:59:00",
+    "frespuestas_raw": "21-12-2026 23:59",
+    "frespuestas_iso": "2026-12-21T23:59:00",
+    "fapertura_tecnica_raw": "18-01-2027 15:22",
+    "fapertura_tecnica_iso": "2027-01-18T15:22:00",
+    "fapertura_economica_raw": "18-01-2027 15:22",
+    "fapertura_economica_iso": "2027-01-18T15:22:00",
+    "fadjudicacion_raw": "08-02-2027 18:22",
+    "fadjudicacion_iso": "2027-02-08T18:22:00"
+   },
+   "contexto": {
+    "descripcion": "LA DIRECCIÓN GENERAL DE AGUAS REGIÓN DE ANTOFAGASTA REQUIERE CONTRATAR LOS SERVICIOS AMPLIACIÓN RED MONITOREOS DE AGUAS SUBTERRANEAS II, 2027, DE ACUERDO A LAS BASES ADMINISTRATIVAS Y TECNICAS QUE SE ACOMPAÑAN EN ESTA LICITACIÓN.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · LA DIRECCIÓN GENERAL DE AGUAS REGIÓN DE ANTOFAGASTA REQUIERE CONTRATAR LOS SERVICIOS AMPLIACIÓN RED MONITOREOS DE AGUAS SUBTERRANEAS II, 2027, DE ACUERDO A LAS BASES ADMINISTRATIVAS Y TECNICAS QUE SE ACOMPAÑAN EN ESTA LICITACIÓN."
+    ],
+    "fuente_financiamiento": "LEY DE PRESUPUESTO"
+   }
+  }
+ ]
+}
