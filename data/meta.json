@@ -1,20 +1,18 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-11T08:19:30",
-  "peticiones": 76,
-  "activas": 4079,
+  "fecha": "2026-12-12T22:37:51",
+  "peticiones": 72,
+  "activas": 4139,
   "candidatas": 5,
-  "excluidas_construccion_mantencion": 42,
-  "actualizadas": 4,
-  "actas": 3,
+  "excluidas_construccion_mantencion": 39,
+  "actualizadas": 2,
+  "actas": 2,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
    "889-12-LP26 «Construcción 3 Piezómetros y estudio geofísico»: acta de adjudicación con 1 oferentes.",
-   "889-11-LP26 «Constr. de 3 Piezómetros T Paine Natales Primavera»: acta de adjudicación con 2 oferentes.",
-   "1392-37-LE26 «Adquisicion de datalogger  Req 62»: estado Cerrada → Adjudicada.",
-   "1392-37-LE26 «Adquisicion de datalogger  Req 62»: acta de adjudicación con 3 oferentes; adjudicada a HIDRO SERVICIOS AQUAFLOW LIMITADA ($3.562.056)."
+   "889-11-LP26 «Constr. de 3 Piezómetros T Paine Natales Primavera»: acta de adjudicación con 2 oferentes."
   ]
  },
  "ultimo_resumen": {
