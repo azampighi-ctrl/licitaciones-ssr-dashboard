@@ -1,0 +1,219 @@
+{
+ "generado": "2026-12-13T22:25:39",
+ "fecha_barrido": "13-12-2026 22:25",
+ "candidatas": [
+  {
+   "palabras": [
+    "colector + aguas lluvias"
+   ],
+   "registro": {
+    "id": "2827-119-LP26",
+    "nombre": "HABILITACION COLECTORES AGUAS LLUVIAS CONSTITUCION",
+    "entidad": "I MUNICIPALIDAD DE CONSTITUCION - MUNICIPAL",
+    "region": "Maule",
+    "comuna": "Constitución",
+    "fpub": "11-12-2026",
+    "monto_raw": "$172.982.010",
+    "monto_num": 172982010,
+    "plazo": "30 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2827-119-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 16:00",
+    "fcierre_iso": "2027-01-06T16:00:00",
+    "finicio_preguntas_raw": "14-12-2026 10:00",
+    "finicio_preguntas_iso": "2026-12-14T10:00:00",
+    "ffinal_preguntas_raw": "17-12-2026 17:00",
+    "ffinal_preguntas_iso": "2026-12-17T17:00:00",
+    "frespuestas_raw": "21-12-2026 17:30",
+    "frespuestas_iso": "2026-12-21T17:30:00",
+    "fapertura_tecnica_raw": "06-01-2027 16:00",
+    "fapertura_tecnica_iso": "2027-01-06T16:00:00",
+    "fapertura_economica_raw": "06-01-2027 16:00",
+    "fapertura_economica_iso": "2027-01-06T16:00:00",
+    "fadjudicacion_raw": "26-02-2027 18:00",
+    "fadjudicacion_iso": "2027-02-26T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Ejecutar trabajos de habilitación y mejoramiento de los colectores de aguas lluvias, con la finalidad de mejorar la capacidad de conducción y evacuación de las aguas.",
+    "tipo": "LP",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · HABILITACIÓN COLECTORES DE AGUAS LLUVIAS PRIETO, ROSAS Y PERFILAMIENTO ESTERO LAS ANIMAS. SE ADJUNTAN ARCHIVOS."
+    ],
+    "fuente_financiamiento": "MUNICIPALIDAD DE CONSTITUCION"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "369-25-B226",
+    "nombre": "CONVENIO SUMINISTRO AGUA POTABLE SALAMANCA",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHOAPA - Delegacion Presidencial Provincial de Choapa",
+    "region": "Coquimbo",
+    "comuna": "",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "6 horas",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=369-25-B226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:05",
+    "fcierre_iso": "2026-12-21T15:05:00",
+    "finicio_preguntas_raw": "11-12-2026 10:30",
+    "finicio_preguntas_iso": "2026-12-11T10:30:00",
+    "ffinal_preguntas_raw": "17-12-2026 10:35",
+    "ffinal_preguntas_iso": "2026-12-17T10:35:00",
+    "frespuestas_raw": "18-12-2026 10:35",
+    "frespuestas_iso": "2026-12-18T10:35:00",
+    "fapertura_tecnica_raw": "22-12-2026 15:05",
+    "fapertura_tecnica_iso": "2026-12-22T15:05:00",
+    "fapertura_economica_raw": "22-12-2026 15:05",
+    "fapertura_economica_iso": "2026-12-22T15:05:00",
+    "fadjudicacion_raw": "04-01-2027 15:05",
+    "fadjudicacion_iso": "2027-01-04T15:05:00"
+   },
+   "contexto": {
+    "descripcion": " “SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE EN VEHÍCULOS ALJIBES PARA LA COMUNA DE SALAMANCA, EN LA PROVINCIA DE CHOAPA DE LA REGIÓN DE COQUIMBO, DURANTE PERIODO DE ENERO, FEBRERO, MARZO, ABRIL, MAYO Y JUNIO DE 2027.”",
+    "tipo": "B2",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 1: ARB GRANDE, CUNLAGUA, EL QUEÑE, EL TEBAL, HUANQUE, CANCHA BRAVA, HUANQUE, LA HIGUERILLA, LAS JARILLAS, MANQUEHUA, LAS LAJAS, QUELEN ALTO Y BAJO, RANQUE, SAN AGUSTIN,ZAPALLAR, SEÑOR DE LA TIERRA, ESC. MANQUEHUA, POSTA JARILLA Y  ZAPALLAR",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 2: BARRACO, BATUCO, COIRÓN, CUNCUMEN, EL BOSQUE,LLIMPO, PUNTA NUEVA TENCADAN, TRANQUILLA, JORQUERA, CANCHA BRAVA COLLIGUAY ARRAYAN PALQUEAL, PELADEROS EL CONSUELO CESFAM CHILLEPÍN",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 3: CHALINGA, SALAMANCA CENTRO, EL TAMBO ORIENTE, EL TAMBO,FARO EL TAMBO CENTRO TAHUINCO PELADEROS POSTA PELADEROS JARDIN PELADEROS ESCUELA PELADEROS",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 4: CHUCHIÑI, EL CONSUELO, SANTA ROSA, CHILLEPIN"
+    ],
+    "fuente_financiamiento": "Ministerio del Interior "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "369-26-B226",
+    "nombre": "CONVENIO SUMINISTRO AGUA POTABLE PROV. CHOAPA",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHOAPA - Delegacion Presidencial Provincial de Choapa",
+    "region": "Coquimbo",
+    "comuna": "",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "6 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=369-26-B226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:32",
+    "fcierre_iso": "2026-12-21T15:32:00",
+    "finicio_preguntas_raw": "11-12-2026 11:59",
+    "finicio_preguntas_iso": "2026-12-11T11:59:00",
+    "ffinal_preguntas_raw": "14-12-2026 11:59",
+    "ffinal_preguntas_iso": "2026-12-14T11:59:00",
+    "frespuestas_raw": "15-12-2026 11:59",
+    "frespuestas_iso": "2026-12-15T11:59:00",
+    "fapertura_tecnica_raw": "21-12-2026 15:33",
+    "fapertura_tecnica_iso": "2026-12-21T15:33:00",
+    "fapertura_economica_raw": "21-12-2026 15:33",
+    "fapertura_economica_iso": "2026-12-21T15:33:00",
+    "fadjudicacion_raw": "28-12-2026 15:33",
+    "fadjudicacion_iso": "2026-12-28T15:33:00"
+   },
+   "contexto": {
+    "descripcion": "\"CONVENIO DE SUMINISTRO DE AGUA POTABLE PARA ABASTECER CAMIONES ALJIBES CONTRATADOS POR LA DELEGACION PRESIDENCIAL PROVINCIAL DE CHOAPA QUE TRASLADA Y ENTREGAN EL SUMINISTRO EN LAS LOCALIDADES DE LAS COMUNAS DE CANELA, LOS VILOS, ILLAPEL Y SALAMANCA, PROVINCIA DE CHOAPA DURANTE PERIODO ENERO, FEBRERO, MARZO, ABRIL, MAYO Y JUNIO DE 2027\".",
+    "tipo": "B2",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 1: CASCABELES CHIGUALOCO CONCHALI EL AJIAL INFIERNILLO QUILIMARI ESCUELA INFIERNILLO",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 2: EL ARRAYAN EL LLANO EL NARANJO EL SANDIAL LO CLAUDIO LO MUÑOZ LOS CONDORES LOS VILOS MATAGORDA MUNDO NUEVO ESCUELA MAIMALICAN",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 3: BAHÍA AZUL CULIMO EL QUELÓN EL NARANJO LA PALMA PANGALILLO PICHIDANGUI RINCONADA ESCUELA EL QUELÓN ESCUELA EL NARANJO ESCUELA CULIMO",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 4: MINA LAS VACAS CAIMANES VEGA CAIMANES CAVILOLEN ESTACIÓN LAS VACAS EL RINCÓN LA HIGUERA PUPIO EL QUILLAY ESCUELA ESTACIÓN LAS VACAS ESCUELA EL ROMERO ESCUELA MINA LAS VACAS",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · ILLAPEL RUTA 1: ALCAPARROSA ASIENTO VIEJO AUCO FARELLON SANCHEZ LA COLONIA LA YESERA LO GALLARDO MATANCILLA RINCON DEL ROMERO ESCUELA MATANCILLA ESCUELA EL RINCON DEL ROMERO POSTA MATANCILLA POSTA EL ROMERO POSTA LA YESERA",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · ILLAPEL RUTA 2: CANELILLO CAÑAS UNO CHOAPA VIEJO ESPINOS DE SOCAVON LAS CAÑAS SUR SOCAVON SOCAVON ALTO SOCAVON CENTRO SOCAVON LIBERTAD SOCAVON LOS ESPINOS ESCUELA CANELILLO ESCUELA ESPINOS DE SOCAVON (El MEMBRILLO) POSTA LOS ESPINOS DE SOC"
+    ],
+    "fuente_financiamiento": "Ministerio del Interior "
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "3889-57-LP26",
+    "nombre": "HAB. ESTANQUE ELEVADO METÁLICO 25M3 SSR SAN JOSÉ DE PEÑUELAS”.",
+    "entidad": "I MUNICIPALIDAD DE PLACILLA - I MUNICIPALIDAD DE PLACILLA",
+    "region": "O'Higgins",
+    "comuna": "Placilla",
+    "fpub": "11-12-2026",
+    "monto_raw": "$134.225.055",
+    "monto_num": 134225055,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3889-57-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "04-01-2027 15:30",
+    "fcierre_iso": "2027-01-04T15:30:00",
+    "finicio_preguntas_raw": "11-12-2026 16:30",
+    "finicio_preguntas_iso": "2026-12-11T16:30:00",
+    "ffinal_preguntas_raw": "18-12-2026 14:00",
+    "ffinal_preguntas_iso": "2026-12-18T14:00:00",
+    "frespuestas_raw": "23-12-2026 17:30",
+    "frespuestas_iso": "2026-12-23T17:30:00",
+    "fapertura_tecnica_raw": "04-01-2027 15:31",
+    "fapertura_tecnica_iso": "2027-01-04T15:31:00",
+    "fapertura_economica_raw": "05-01-2027 10:00",
+    "fapertura_economica_iso": "2027-01-05T10:00:00",
+    "fadjudicacion_raw": "15-01-2027 16:30",
+    "fadjudicacion_iso": "2027-01-15T16:30:00"
+   },
+   "contexto": {
+    "descripcion": "Contratación de la ejecución de proyecto “HABILITACIÓN ESTANQUE ELEVADO METÁLICO 25M3 SSR SAN JOSÉ DE PEÑUELAS”.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · \"HABILITACIÓN ESTANQUE ELEVADO METÁLICO 25 M3 SSR SAN JOSÉ DE PEÑUELAS"
+    ],
+    "fuente_financiamiento": "PMB - SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "975-71-O126",
+    "nombre": "Actualización Diseño Planos Tipo Estanques SSR",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - MOP",
+    "region": "Metropolitana",
+    "comuna": "Santiago",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=975-71-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "20-01-2027 10:55",
+    "fcierre_iso": "2027-01-20T10:55:00",
+    "finicio_preguntas_raw": "11-12-2026 10:30",
+    "finicio_preguntas_iso": "2026-12-11T10:30:00",
+    "ffinal_preguntas_raw": "23-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-23T15:00:00",
+    "frespuestas_raw": "06-01-2027 15:00",
+    "frespuestas_iso": "2027-01-06T15:00:00",
+    "fapertura_tecnica_raw": "20-01-2027 11:00",
+    "fapertura_tecnica_iso": "2027-01-20T11:00:00",
+    "fapertura_economica_raw": "27-01-2027 11:00",
+    "fapertura_economica_iso": "2027-01-27T11:00:00",
+    "fadjudicacion_raw": "30-03-2027 18:00",
+    "fadjudicacion_iso": "2027-03-30T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Consultoría especializada para la revisión, actualización y validación técnica de los diseños y planos tipo de estanques, asegurando el cumplimiento íntegro de la normativa NCh vigente y criterios técnicos exigidos",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  }
+ ]
+}
