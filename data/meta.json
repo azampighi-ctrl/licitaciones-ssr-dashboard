@@ -1,19 +1,19 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-16T16:41:57",
-  "peticiones": 79,
-  "activas": 3848,
-  "candidatas": 16,
-  "excluidas_construccion_mantencion": 33,
-  "actualizadas": 8,
-  "actas": 2,
+  "fecha": "2026-12-17T13:07:47",
+  "peticiones": 77,
+  "activas": 3981,
+  "candidatas": 22,
+  "excluidas_construccion_mantencion": 31,
+  "actualizadas": 2,
+  "actas": 1,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "889-12-LP26 «Construcción 3 Piezómetros y estudio geofísico»: acta de adjudicación con 1 oferentes.",
-   "889-11-LP26 «Constr. de 3 Piezómetros T Paine Natales Primavera»: acta de adjudicación con 2 oferentes.",
-   "703036-19-LP26 «ADQ. EQUIPAMIENTO PARA SSR COMUNA DE CANELA»: estado Publicada → Cerrada."
+   "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: estado Cerrada → Desierta (o art. 3 ó 9 Ley 19.886).",
+   "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes.",
+   "4118-11-LP26 «PROYECTO SANEAMIENTO SANITARIO ESCUELAS RURALES»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {
