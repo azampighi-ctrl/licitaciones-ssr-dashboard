@@ -1,19 +1,18 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-17T13:07:47",
-  "peticiones": 77,
-  "activas": 3981,
-  "candidatas": 22,
-  "excluidas_construccion_mantencion": 31,
-  "actualizadas": 2,
+  "fecha": "2026-12-18T12:58:06",
+  "peticiones": 95,
+  "activas": 4046,
+  "candidatas": 28,
+  "excluidas_construccion_mantencion": 32,
+  "actualizadas": 3,
   "actas": 1,
   "errores": 0,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: estado Cerrada → Desierta (o art. 3 ó 9 Ley 19.886).",
    "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes.",
-   "4118-11-LP26 «PROYECTO SANEAMIENTO SANITARIO ESCUELAS RURALES»: estado Publicada → Cerrada."
+   "1966-16-O126 «Mejoramiento Integral Sistema Sanitario Rural de Cuya, comuna de Camarones»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {
