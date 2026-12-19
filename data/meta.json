@@ -1,18 +1,18 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-18T12:58:06",
-  "peticiones": 95,
-  "activas": 4046,
-  "candidatas": 28,
-  "excluidas_construccion_mantencion": 32,
-  "actualizadas": 3,
+  "fecha": "2026-12-19T12:13:42",
+  "peticiones": 113,
+  "activas": 4108,
+  "candidatas": 33,
+  "excluidas_construccion_mantencion": 31,
+  "actualizadas": 2,
   "actas": 1,
-  "errores": 0,
+  "errores": 1,
   "postulaciones_detectadas": 0,
   "novedades": [
    "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes.",
-   "1966-16-O126 «Mejoramiento Integral Sistema Sanitario Rural de Cuya, comuna de Camarones»: estado Publicada → Cerrada."
+   "4377-73-LE26 «ESTUDIO DE CARACTERIZACIÓN HIDROGEOLÓGICA PARA TERRENO VILLA SAN ROSENDO LOCALIDAD RURAL CASABLANCA»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {

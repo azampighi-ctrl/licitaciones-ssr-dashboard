@@ -1,0 +1,1376 @@
+{
+ "generado": "2026-12-19T12:13:42",
+ "fecha_barrido": "19-12-2026 12:13",
+ "candidatas": [
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "1052836-11-LP26",
+    "nombre": "SERV. DISTRIB. AGUA POTABLE SAN NICOLÁS 2027",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE PUNILLA - GOBERNACION PROVINCIAL DE PUNILLA",
+    "region": "Ñuble",
+    "comuna": "Santiago",
+    "fpub": "18-12-2026",
+    "monto_raw": "$84.000.000",
+    "monto_num": 84000000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1052836-11-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-12-2026 12:00",
+    "fcierre_iso": "2026-12-29T12:00:00",
+    "finicio_preguntas_raw": "19-12-2026 17:00",
+    "finicio_preguntas_iso": "2026-12-19T17:00:00",
+    "ffinal_preguntas_raw": "22-12-2026 17:00",
+    "ffinal_preguntas_iso": "2026-12-22T17:00:00",
+    "frespuestas_raw": "24-12-2026 12:00",
+    "frespuestas_iso": "2026-12-24T12:00:00",
+    "fapertura_tecnica_raw": "30-12-2026 15:00",
+    "fapertura_tecnica_iso": "2026-12-30T15:00:00",
+    "fapertura_economica_raw": "30-12-2026 15:00",
+    "fapertura_economica_iso": "2026-12-30T15:00:00",
+    "fadjudicacion_raw": "07-01-2027 18:48",
+    "fadjudicacion_iso": "2027-01-07T18:48:00"
+   },
+   "contexto": {
+    "descripcion": "Contratar el servicio de distribución de agua potable mediante camiones aljibe para consumo humano, destinado a la población afectada por déficit hídrico de la comuna de San Nicolás, sector SSR Coipin, provincia de Punilla, Región de Ñuble, durante el primer semestre de 2027, conforme a las condiciones establecidas en las bases administrativas, técnicas y sus respectivos anexos.",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Contratación del servicio de distribución de agua potable mediante camiones aljibe para consumo humano en la comuna de San Nicolás, provincia de Punilla, Región de Ñuble, durante el primer semestre de 2027, conforme a las bases administrativas, técnicas y"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "saneamiento sanitario"
+   ],
+   "registro": {
+    "id": "1171317-118-LR26",
+    "nombre": "AMPLIACIÓN SANEAMIENTO SANITARIO SECTOR MONTERRICO CHILLÁN 2° LLAMADO",
+    "entidad": "I MUNICIPALIDAD DE CHILLAN - SECPLA",
+    "region": "Ñuble",
+    "comuna": "Chillán",
+    "fpub": "18-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1171317-118-LR26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "22-01-2027 12:00",
+    "fcierre_iso": "2027-01-22T12:00:00",
+    "finicio_preguntas_raw": "18-12-2026 17:00",
+    "finicio_preguntas_iso": "2026-12-18T17:00:00",
+    "ffinal_preguntas_raw": "24-12-2026 12:00",
+    "ffinal_preguntas_iso": "2026-12-24T12:00:00",
+    "frespuestas_raw": "31-12-2026 18:30",
+    "frespuestas_iso": "2026-12-31T18:30:00",
+    "fapertura_tecnica_raw": "22-01-2027 12:05",
+    "fapertura_tecnica_iso": "2027-01-22T12:05:00",
+    "fapertura_economica_raw": "22-01-2027 12:05",
+    "fapertura_economica_iso": "2027-01-22T12:05:00",
+    "fadjudicacion_raw": "01-04-2027 17:00",
+    "fadjudicacion_iso": "2027-04-01T17:00:00"
+   },
+   "contexto": {
+    "descripcion": " extensión de redes de agua potable y alcantarillado, junto con la instalación de uniones domiciliarias, medidores de agua potable y cámaras. Los trabajos comprenden la instalación de 3.978 metros lineales de colector de aguas servidas, 3.324 metros lineales de colector de agua potable, además de 93 uniones domiciliarias y 76 arranques de agua potable.",
+    "tipo": "LR",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · AMPLIACIÓN SANEAMIENTO SANITARIO SECTOR MONTERRICO, CHILLÁN"
+    ],
+    "fuente_financiamiento": "Gobierno Regional de Ñuble"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1502-12-O126",
+    "nombre": "DISEÑO SSR PERALES VIEJOS, COMUNA DE VALLENAR",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - III Región",
+    "region": "Atacama",
+    "comuna": "Copiapó",
+    "fpub": "16-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1502-12-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "19-01-2027 09:00",
+    "fcierre_iso": "2027-01-19T09:00:00",
+    "finicio_preguntas_raw": "16-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-16T18:00:00",
+    "ffinal_preguntas_raw": "28-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-28T16:00:00",
+    "frespuestas_raw": "06-01-2027 18:00",
+    "frespuestas_iso": "2027-01-06T18:00:00",
+    "fapertura_tecnica_raw": "19-01-2027 10:00",
+    "fapertura_tecnica_iso": "2027-01-19T10:00:00",
+    "fapertura_economica_raw": "26-01-2027 10:00",
+    "fapertura_economica_iso": "2027-01-26T10:00:00",
+    "fadjudicacion_raw": "11-02-2027 13:00",
+    "fadjudicacion_iso": "2027-02-11T13:00:00"
+   },
+   "contexto": {
+    "descripcion": "La red de distribución existente, cuyo estado o vida útil está agotada y fuera de la norma, presentando una multiplicidad de filtraciones, que provoca un alto costo operacional del sistema y discontinuidad del servicio a los socios del comité de APR. incluir nuevos sectores y ampliar la cobertura del sistema y contemplar un sondaje como fuente de abastecimiento",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1507-38-O126",
+    "nombre": "Mejoramiento SSR Villa Mercedes 2 llamado",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - VIII Región",
+    "region": "Biobío",
+    "comuna": "Concepción",
+    "fpub": "16-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1507-38-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "23-12-2026 15:00",
+    "fcierre_iso": "2026-12-23T15:00:00",
+    "finicio_preguntas_raw": "16-12-2026 17:10",
+    "finicio_preguntas_iso": "2026-12-16T17:10:00",
+    "ffinal_preguntas_raw": "18-12-2026 13:00",
+    "ffinal_preguntas_iso": "2026-12-18T13:00:00",
+    "frespuestas_raw": "22-12-2026 12:00",
+    "frespuestas_iso": "2026-12-22T12:00:00",
+    "fapertura_tecnica_raw": "23-12-2026 15:30",
+    "fapertura_tecnica_iso": "2026-12-23T15:30:00",
+    "fapertura_economica_raw": "23-12-2026 15:30",
+    "fapertura_economica_iso": "2026-12-23T15:30:00",
+    "fadjudicacion_raw": "31-12-2026 18:00",
+    "fadjudicacion_iso": "2026-12-31T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO SERVICIO SANITARIO RURAL VILLA MERCEDES, COMUNA DE QUILLECO, SEGUNDO LLAMADO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Fondos sectoriales"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1507-39-O126",
+    "nombre": "Mejoramiento y Ampliación del SSR de Millantú, Comuna de Los Ángeles",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - VIII Región",
+    "region": "Biobío",
+    "comuna": "Concepción",
+    "fpub": "18-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1507-39-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "26-01-2027 10:00",
+    "fcierre_iso": "2027-01-26T10:00:00",
+    "finicio_preguntas_raw": "18-12-2026 15:10",
+    "finicio_preguntas_iso": "2026-12-18T15:10:00",
+    "ffinal_preguntas_raw": "07-01-2027 11:00",
+    "ffinal_preguntas_iso": "2027-01-07T11:00:00",
+    "frespuestas_raw": "18-01-2027 16:00",
+    "frespuestas_iso": "2027-01-18T16:00:00",
+    "fapertura_tecnica_raw": "26-01-2027 10:03",
+    "fapertura_tecnica_iso": "2027-01-26T10:03:00",
+    "fapertura_economica_raw": "10-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-10T11:00:00",
+    "fadjudicacion_raw": "26-03-2027 18:00",
+    "fadjudicacion_iso": "2027-03-26T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Mejoramiento y Ampliación del Servicio Sanitario Rural de Millantú, Comuna de Los Ángeles, Región del Biobío",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Fondos sectoriales"
+   }
+  },
+  {
+   "palabras": [
+    "prefactibilidad"
+   ],
+   "registro": {
+    "id": "1782-26-LE26",
+    "nombre": "ESTUDIO PREFACTIBILIDAD MACROURBANIZACION LA NEGRA",
+    "entidad": "GOBIERNO REGIONAL DE ANTOFAGASTA - GORE ANTOFAGASTA PROGRAMA 02 FNDR",
+    "region": "Antofagasta",
+    "comuna": "Antofagasta",
+    "fpub": "16-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "6 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1782-26-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "15-01-2027 15:00",
+    "fcierre_iso": "2027-01-15T15:00:00",
+    "finicio_preguntas_raw": "16-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-16T13:00:00",
+    "ffinal_preguntas_raw": "26-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-26T16:00:00",
+    "frespuestas_raw": "04-01-2027 16:00",
+    "frespuestas_iso": "2027-01-04T16:00:00",
+    "fapertura_tecnica_raw": "15-01-2027 16:15",
+    "fapertura_tecnica_iso": "2027-01-15T16:15:00",
+    "fapertura_economica_raw": "15-01-2027 16:15",
+    "fapertura_economica_iso": "2027-01-15T16:15:00",
+    "fadjudicacion_raw": "08-02-2027 15:00",
+    "fadjudicacion_iso": "2027-02-08T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "El Gobierno Regional de Antofagasta, requiere contratar el “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, para cuyos efectos invita a personas naturales, jurídicas y uniones temporales de proveedores a formular ofertas conforme a lo dispuesto en las presentes Bases Administrativas y Técnicas.",
+    "tipo": "LE",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios profesionales de ingeniería / Ingeniería civil · Ingeniería arquitectónica · ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO\r\nURBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "2713-228-LR26",
+    "nombre": "Ampliación Alcantarillado Costanera Condell",
+    "entidad": "I MUNICIPALIDAD DE AYSEN - I.MUNICIPALIDAD AYSEN-ADQUISICIONES",
+    "region": "Aysén",
+    "comuna": "Aysén",
+    "fpub": "16-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "510 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2713-228-LR26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "26-01-2027 15:00",
+    "fcierre_iso": "2027-01-26T15:00:00",
+    "finicio_preguntas_raw": "16-12-2026 20:13",
+    "finicio_preguntas_iso": "2026-12-16T20:13:00",
+    "ffinal_preguntas_raw": "31-12-2026 15:30",
+    "ffinal_preguntas_iso": "2026-12-31T15:30:00",
+    "frespuestas_raw": "11-01-2027 18:00",
+    "frespuestas_iso": "2027-01-11T18:00:00",
+    "fapertura_tecnica_raw": "26-01-2027 15:30",
+    "fapertura_tecnica_iso": "2027-01-26T15:30:00",
+    "fapertura_economica_raw": "26-01-2027 15:30",
+    "fapertura_economica_iso": "2027-01-26T15:30:00",
+    "fadjudicacion_raw": "31-05-2027 17:30",
+    "fadjudicacion_iso": "2027-05-31T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "La Ilustre Municipalidad de Aysén, en adelante el Municipio, con el propósito de cumplir con las funciones que le encomienda la Ley Orgánica Constitucional de Municipalidades requiere contratar la ejecución de las obras del proyecto Ampliación Alcantarillado de Aguas Servidas Costaneras Condell, Puerto Aysén. Tomando en consideración la obligatoriedad que pesa sobre el Municipio, de someter sus procesos de compras a la Ley 19.886, la Ley 21.634 que moderniza de Ley de compra públicas y su respectivo Reglamento del año 2024, en concordancia con el artículo 66 de la Ley Orgánica de Municipalidades y sin perjuicio de lo dispuesto en los incisos 4°,5° y 6° del artículo 8 de la Ley Orgánica de Municipalidades, surge la necesidad de redactar las presentes bases para efectos de regular el proceso de licitación y contratación que provea el requerimiento pretendido.",
+    "tipo": "LR",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Ampliación Alcantarillado de Aguas Servidas Costaneras Condell, Puerto Aysén"
+    ],
+    "fuente_financiamiento": "Gobierno Regional"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "2817-90-LP26",
+    "nombre": "EXTENSIÓN COLECTOR Y MATRIZ DE AGUA POTABLE",
+    "entidad": "I MUNICIPALIDAD DE SAN FERNANDO - I MUNICIPALIDAD DE SAN FERNANDO",
+    "region": "O'Higgins",
+    "comuna": "San Fernando",
+    "fpub": "17-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2817-90-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-01-2027 19:53",
+    "fcierre_iso": "2027-01-18T19:53:00",
+    "finicio_preguntas_raw": "17-12-2026 15:21",
+    "finicio_preguntas_iso": "2026-12-17T15:21:00",
+    "ffinal_preguntas_raw": "04-01-2027 15:21",
+    "ffinal_preguntas_iso": "2027-01-04T15:21:00",
+    "frespuestas_raw": "11-01-2027 15:21",
+    "frespuestas_iso": "2027-01-11T15:21:00",
+    "fapertura_tecnica_raw": "18-01-2027 19:54",
+    "fapertura_tecnica_iso": "2027-01-18T19:54:00",
+    "fapertura_economica_raw": "18-01-2027 19:54",
+    "fapertura_economica_iso": "2027-01-18T19:54:00",
+    "fadjudicacion_raw": "23-03-2027 20:00",
+    "fadjudicacion_iso": "2027-03-23T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "Se requiere el servicio de extensión de colector y matriz de agua potable en la calle Rancagua Norte, comuna de San Fernando, según documentos adjuntos.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios de mantenimiento, construcción y perforación de pozos / Servicios de tubería adujada o en espiral · Servicios de intervención en la tubería · Se requiere el servicio de extensión de colector y matriz de agua potable, según documentos adjuntos."
+    ],
+    "fuente_financiamiento": "Presupuesto Municipal"
+   }
+  },
+  {
+   "palabras": [
+    "colector + aguas lluvias"
+   ],
+   "registro": {
+    "id": "2827-119-LP26",
+    "nombre": "HABILITACION COLECTORES AGUAS LLUVIAS CONSTITUCION",
+    "entidad": "I MUNICIPALIDAD DE CONSTITUCION - MUNICIPAL",
+    "region": "Maule",
+    "comuna": "Constitución",
+    "fpub": "11-12-2026",
+    "monto_raw": "$172.982.010",
+    "monto_num": 172982010,
+    "plazo": "30 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2827-119-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 16:00",
+    "fcierre_iso": "2027-01-06T16:00:00",
+    "finicio_preguntas_raw": "14-12-2026 10:00",
+    "finicio_preguntas_iso": "2026-12-14T10:00:00",
+    "ffinal_preguntas_raw": "17-12-2026 17:00",
+    "ffinal_preguntas_iso": "2026-12-17T17:00:00",
+    "frespuestas_raw": "21-12-2026 17:30",
+    "frespuestas_iso": "2026-12-21T17:30:00",
+    "fapertura_tecnica_raw": "06-01-2027 16:00",
+    "fapertura_tecnica_iso": "2027-01-06T16:00:00",
+    "fapertura_economica_raw": "06-01-2027 16:00",
+    "fapertura_economica_iso": "2027-01-06T16:00:00",
+    "fadjudicacion_raw": "26-02-2027 18:00",
+    "fadjudicacion_iso": "2027-02-26T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Ejecutar trabajos de habilitación y mejoramiento de los colectores de aguas lluvias, con la finalidad de mejorar la capacidad de conducción y evacuación de las aguas.",
+    "tipo": "LP",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · HABILITACIÓN COLECTORES DE AGUAS LLUVIAS PRIETO, ROSAS Y PERFILAMIENTO ESTERO LAS ANIMAS. SE ADJUNTAN ARCHIVOS."
+    ],
+    "fuente_financiamiento": "MUNICIPALIDAD DE CONSTITUCION"
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "3020-22-LP26",
+    "nombre": "EXTENSION RED DE ALCANTARILLADO AGUAS SERVIDAS CAMPAMENTO ESCUELA VIEJA LOTA",
+    "entidad": "I MUNICIPALIDAD DE LOTA - Departamento SECPLAN",
+    "region": "Biobío",
+    "comuna": "Lota",
+    "fpub": "17-12-2026",
+    "monto_raw": "$275.132.198",
+    "monto_num": 275132198,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3020-22-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 11:45",
+    "fcierre_iso": "2027-01-06T11:45:00",
+    "finicio_preguntas_raw": "18-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-18T18:00:00",
+    "ffinal_preguntas_raw": "22-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-22T15:00:00",
+    "frespuestas_raw": "28-12-2026 16:00",
+    "frespuestas_iso": "2026-12-28T16:00:00",
+    "fapertura_tecnica_raw": "06-01-2027 12:00",
+    "fapertura_tecnica_iso": "2027-01-06T12:00:00",
+    "fapertura_economica_raw": "06-01-2027 12:00",
+    "fapertura_economica_iso": "2027-01-06T12:00:00",
+    "fadjudicacion_raw": "26-02-2027 16:30",
+    "fadjudicacion_iso": "2027-02-26T16:30:00"
+   },
+   "contexto": {
+    "descripcion": "El proyecto consiste en efectuar la construcción de un colector público que permita la conexión de 91 viviendas del sector Escuela Vieja Colcura.  Son 786 m. lineales de tubería y 91 uniones domiciliarias",
+    "tipo": "LP",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · El proyecto consiste en efectuar la construcción de un colector público que permita la conexión de 91 viviendas del sector Escuela Vieja Colcura.  Son 786 m. lineales de tubería y 91 uniones domiciliarias."
+    ],
+    "fuente_financiamiento": "SUBDERE - PMB"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "369-25-B226",
+    "nombre": "CONVENIO SUMINISTRO AGUA POTABLE SALAMANCA",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHOAPA - Delegacion Presidencial Provincial de Choapa",
+    "region": "Coquimbo",
+    "comuna": "",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "6 horas",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=369-25-B226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:05",
+    "fcierre_iso": "2026-12-21T15:05:00",
+    "finicio_preguntas_raw": "11-12-2026 10:30",
+    "finicio_preguntas_iso": "2026-12-11T10:30:00",
+    "ffinal_preguntas_raw": "17-12-2026 10:35",
+    "ffinal_preguntas_iso": "2026-12-17T10:35:00",
+    "frespuestas_raw": "18-12-2026 10:35",
+    "frespuestas_iso": "2026-12-18T10:35:00",
+    "fapertura_tecnica_raw": "22-12-2026 15:05",
+    "fapertura_tecnica_iso": "2026-12-22T15:05:00",
+    "fapertura_economica_raw": "22-12-2026 15:05",
+    "fapertura_economica_iso": "2026-12-22T15:05:00",
+    "fadjudicacion_raw": "04-01-2027 15:05",
+    "fadjudicacion_iso": "2027-01-04T15:05:00"
+   },
+   "contexto": {
+    "descripcion": " “SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE EN VEHÍCULOS ALJIBES PARA LA COMUNA DE SALAMANCA, EN LA PROVINCIA DE CHOAPA DE LA REGIÓN DE COQUIMBO, DURANTE PERIODO DE ENERO, FEBRERO, MARZO, ABRIL, MAYO Y JUNIO DE 2027.”",
+    "tipo": "B2",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 1: ARB GRANDE, CUNLAGUA, EL QUEÑE, EL TEBAL, HUANQUE, CANCHA BRAVA, HUANQUE, LA HIGUERILLA, LAS JARILLAS, MANQUEHUA, LAS LAJAS, QUELEN ALTO Y BAJO, RANQUE, SAN AGUSTIN,ZAPALLAR, SEÑOR DE LA TIERRA, ESC. MANQUEHUA, POSTA JARILLA Y  ZAPALLAR",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 2: BARRACO, BATUCO, COIRÓN, CUNCUMEN, EL BOSQUE,LLIMPO, PUNTA NUEVA TENCADAN, TRANQUILLA, JORQUERA, CANCHA BRAVA COLLIGUAY ARRAYAN PALQUEAL, PELADEROS EL CONSUELO CESFAM CHILLEPÍN",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 3: CHALINGA, SALAMANCA CENTRO, EL TAMBO ORIENTE, EL TAMBO,FARO EL TAMBO CENTRO TAHUINCO PELADEROS POSTA PELADEROS JARDIN PELADEROS ESCUELA PELADEROS",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · SALAMANCA RUTA 4: CHUCHIÑI, EL CONSUELO, SANTA ROSA, CHILLEPIN"
+    ],
+    "fuente_financiamiento": "Ministerio del Interior "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "369-26-B226",
+    "nombre": "CONVENIO SUMINISTRO AGUA POTABLE PROV. CHOAPA",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHOAPA - Delegacion Presidencial Provincial de Choapa",
+    "region": "Coquimbo",
+    "comuna": "",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "6 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=369-26-B226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-12-2026 15:32",
+    "fcierre_iso": "2026-12-21T15:32:00",
+    "finicio_preguntas_raw": "11-12-2026 11:59",
+    "finicio_preguntas_iso": "2026-12-11T11:59:00",
+    "ffinal_preguntas_raw": "14-12-2026 11:59",
+    "ffinal_preguntas_iso": "2026-12-14T11:59:00",
+    "frespuestas_raw": "15-12-2026 11:59",
+    "frespuestas_iso": "2026-12-15T11:59:00",
+    "fapertura_tecnica_raw": "21-12-2026 15:33",
+    "fapertura_tecnica_iso": "2026-12-21T15:33:00",
+    "fapertura_economica_raw": "21-12-2026 15:33",
+    "fapertura_economica_iso": "2026-12-21T15:33:00",
+    "fadjudicacion_raw": "28-12-2026 15:33",
+    "fadjudicacion_iso": "2026-12-28T15:33:00"
+   },
+   "contexto": {
+    "descripcion": "\"CONVENIO DE SUMINISTRO DE AGUA POTABLE PARA ABASTECER CAMIONES ALJIBES CONTRATADOS POR LA DELEGACION PRESIDENCIAL PROVINCIAL DE CHOAPA QUE TRASLADA Y ENTREGAN EL SUMINISTRO EN LAS LOCALIDADES DE LAS COMUNAS DE CANELA, LOS VILOS, ILLAPEL Y SALAMANCA, PROVINCIA DE CHOAPA DURANTE PERIODO ENERO, FEBRERO, MARZO, ABRIL, MAYO Y JUNIO DE 2027\".",
+    "tipo": "B2",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 1: CASCABELES CHIGUALOCO CONCHALI EL AJIAL INFIERNILLO QUILIMARI ESCUELA INFIERNILLO",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 2: EL ARRAYAN EL LLANO EL NARANJO EL SANDIAL LO CLAUDIO LO MUÑOZ LOS CONDORES LOS VILOS MATAGORDA MUNDO NUEVO ESCUELA MAIMALICAN",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 3: BAHÍA AZUL CULIMO EL QUELÓN EL NARANJO LA PALMA PANGALILLO PICHIDANGUI RINCONADA ESCUELA EL QUELÓN ESCUELA EL NARANJO ESCUELA CULIMO",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · LOS VILOS RUTA 4: MINA LAS VACAS CAIMANES VEGA CAIMANES CAVILOLEN ESTACIÓN LAS VACAS EL RINCÓN LA HIGUERA PUPIO EL QUILLAY ESCUELA ESTACIÓN LAS VACAS ESCUELA EL ROMERO ESCUELA MINA LAS VACAS",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · ILLAPEL RUTA 1: ALCAPARROSA ASIENTO VIEJO AUCO FARELLON SANCHEZ LA COLONIA LA YESERA LO GALLARDO MATANCILLA RINCON DEL ROMERO ESCUELA MATANCILLA ESCUELA EL RINCON DEL ROMERO POSTA MATANCILLA POSTA EL ROMERO POSTA LA YESERA",
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · ILLAPEL RUTA 2: CANELILLO CAÑAS UNO CHOAPA VIEJO ESPINOS DE SOCAVON LAS CAÑAS SUR SOCAVON SOCAVON ALTO SOCAVON CENTRO SOCAVON LIBERTAD SOCAVON LOS ESPINOS ESCUELA CANELILLO ESCUELA ESPINOS DE SOCAVON (El MEMBRILLO) POSTA LOS ESPINOS DE SOC"
+    ],
+    "fuente_financiamiento": "Ministerio del Interior "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "369-27-LE26",
+    "nombre": "CONVENIO DISTRIBUCION AGUA POTABLE CANELA RUTA 2",
+    "entidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHOAPA - Delegacion Presidencial Provincial de Choapa",
+    "region": "Coquimbo",
+    "comuna": "Illapel",
+    "fpub": "17-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=369-27-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "22-12-2026 16:31",
+    "fcierre_iso": "2026-12-22T16:31:00",
+    "finicio_preguntas_raw": "17-12-2026 16:30",
+    "finicio_preguntas_iso": "2026-12-17T16:30:00",
+    "ffinal_preguntas_raw": "20-12-2026 16:30",
+    "ffinal_preguntas_iso": "2026-12-20T16:30:00",
+    "frespuestas_raw": "21-12-2026 16:30",
+    "frespuestas_iso": "2026-12-21T16:30:00",
+    "fapertura_tecnica_raw": "23-12-2026 16:31",
+    "fapertura_tecnica_iso": "2026-12-23T16:31:00",
+    "fapertura_economica_raw": "23-12-2026 16:31",
+    "fapertura_economica_iso": "2026-12-23T16:31:00",
+    "fadjudicacion_raw": "04-01-2027 16:31",
+    "fadjudicacion_iso": "2027-01-04T16:31:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE DISTRIBUCIÓN DE AGUA POTABLE EN VEHÍCULOS ALJIBES EN RUTA 2 DE LA COMUNA DE CANELA, PROVINCIA DE CHOAPA DE LA REGIÓN DE COQUIMBO, DURANTE PERIODO DE ENERO, FEBRERO, MARZO, ABRIL, MAYO Y JUNIO DE 2027",
+    "tipo": "LE",
+    "items": [
+     "Servicios de transporte, almacenaje y correo / Transporte de correo y carga / Servicios de trasporte por tuberías · Transporte de agua · CANELA, RUTA 2:\r\nLOS TOMES, ANGOSTURA LAS TAZAS - EL CHIÑE\r\nAGUA FRIA ALTA AGUA FRIA BAJA, LA CAPILLA ESCUELA LOS TOMES POSTA AGUA FRIA EMR ATELCURA ESCUELA LAS TAZAS"
+    ],
+    "fuente_financiamiento": "Ministerio del Interior "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "3762-42-LE26",
+    "nombre": "CONTRATO DE SUMINISTRO DE AGUA POTABLE EN CAMIONES",
+    "entidad": "I MUNICIPALIDAD DE PAILLACO - I MUNICIPALIDAD DE PAILLACO",
+    "region": "Los Ríos",
+    "comuna": "Paillaco",
+    "fpub": "18-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3762-42-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:15",
+    "fcierre_iso": "2026-12-28T15:15:00",
+    "finicio_preguntas_raw": "18-12-2026 15:00",
+    "finicio_preguntas_iso": "2026-12-18T15:00:00",
+    "ffinal_preguntas_raw": "21-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-21T15:00:00",
+    "frespuestas_raw": "23-12-2026 15:00",
+    "frespuestas_iso": "2026-12-23T15:00:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:30",
+    "fapertura_tecnica_iso": "2026-12-28T15:30:00",
+    "fapertura_economica_raw": "28-12-2026 15:30",
+    "fapertura_economica_iso": "2026-12-28T15:30:00",
+    "fadjudicacion_raw": "30-12-2026 12:00",
+    "fadjudicacion_iso": "2026-12-30T12:00:00"
+   },
+   "contexto": {
+    "descripcion": "Contratar el suministro de agua potable apta para consumo humano NCh 4091, medida en m3 y entregada en el punto de carga del proveedor a los camiones aljibes municipales y de la DPR, para abastecer a familias de la comuna de Paillaco sin servicio o sin factibilidad de agua potable. Volumen referencial de 1.500 m3 mensuales, vigencia de 12 meses y pago mensual por m3 entregados.",
+    "tipo": "LE",
+    "items": [
+     "Maquinarias, equipos y suministros para la industria de servicios / Equipos para servicios de alimentación institucional / Distribuidores automáticos de comida y bebida · Fuentes de agua potable · Contrato de Sumisnitro de Agua Potable para camiones aljibes municipales y DPR"
+    ],
+    "fuente_financiamiento": "Presupuesto Municipal"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "3801-38-LP26",
+    "nombre": "SOLUCIÓN  AGUA POTABLE CERRO EL PADRE PONIENTE",
+    "entidad": "I MUNICIPALIDAD DE QUILACO - Secplan",
+    "region": "Biobío",
+    "comuna": "Quilaco",
+    "fpub": "17-12-2026",
+    "monto_raw": "$140.045.775",
+    "monto_num": 140045775,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3801-38-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "08-01-2027 15:00",
+    "fcierre_iso": "2027-01-08T15:00:00",
+    "finicio_preguntas_raw": "17-12-2026 16:01",
+    "finicio_preguntas_iso": "2026-12-17T16:01:00",
+    "ffinal_preguntas_raw": "25-12-2026 14:00",
+    "ffinal_preguntas_iso": "2026-12-25T14:00:00",
+    "frespuestas_raw": "30-12-2026 20:00",
+    "frespuestas_iso": "2026-12-30T20:00:00",
+    "fapertura_tecnica_raw": "08-01-2027 15:01",
+    "fapertura_tecnica_iso": "2027-01-08T15:01:00",
+    "fapertura_economica_raw": "08-01-2027 15:01",
+    "fapertura_economica_iso": "2027-01-08T15:01:00",
+    "fadjudicacion_raw": "02-02-2027 20:00",
+    "fadjudicacion_iso": "2027-02-02T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "Se requiere de la construcción de 10 soluciones individuales de agua potable en el sector Cerro el Padre Poniente en la Comuna de Quilaco.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de perforación de minería, petróleo y gas / Servicios de minería / Servicios mineros de perforación y voladura · Profundización o excavación de pozos"
+    ],
+    "fuente_financiamiento": "SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "hidrogeológico"
+   ],
+   "registro": {
+    "id": "3840-15-LE26",
+    "nombre": "Estudio Hidrogeológico Abasto Agua Potable Gorbea",
+    "entidad": "Municipalidad de Gorbea - Municipalidad de Gorbea",
+    "region": "La Araucanía",
+    "comuna": "Gorbea",
+    "fpub": "16-12-2026",
+    "monto_raw": "$52.100.840",
+    "monto_num": 52100840,
+    "plazo": "72 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3840-15-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "23-12-2026 15:30",
+    "fcierre_iso": "2026-12-23T15:30:00",
+    "finicio_preguntas_raw": "16-12-2026 14:08",
+    "finicio_preguntas_iso": "2026-12-16T14:08:00",
+    "ffinal_preguntas_raw": "18-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-18T18:00:00",
+    "frespuestas_raw": "21-12-2026 19:00",
+    "frespuestas_iso": "2026-12-21T19:00:00",
+    "fapertura_tecnica_raw": "23-12-2026 15:31",
+    "fapertura_tecnica_iso": "2026-12-23T15:31:00",
+    "fapertura_economica_raw": "23-12-2026 15:32",
+    "fapertura_economica_iso": "2026-12-23T15:32:00",
+    "fadjudicacion_raw": "20-01-2027 19:00",
+    "fadjudicacion_iso": "2027-01-20T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "1.-\tEl acceso al agua potable en los sectores rurales de la Comuna de Gorbea es una problemática crítica que impacta la calidad de vida de la población, la cobertura apenas alcanza el 50%, siendo menor en zonas rurales dispersas. aunque ha habido avances en localidades como Lastarria y Quitratúe, aún persisten sectores sin soluciones sanitarias básicas.  Se propone un estudio hidrogeológico para identificar napas freáticas y determinar caudales disponibles, evaluando la prefactibilidad técnica de nuevas fuentes de abastecimiento. el estudio incluirá ensayos geofísicos, análisis de resistividad y propuestas de diseño para sistemas de agua potable rural.",
+    "tipo": "LE",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios profesionales de ingeniería / Ingeniería civil · Ingeniería de pozos · Licitación Pública Estudio Hidrogeológico con Prospección Geofísica en Futuros Proyectos de Abasto de Agua Potable Diversos Sectores de la Comuna de Gorbea"
+    ],
+    "fuente_financiamiento": "Subdere "
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "3842-45-LE26",
+    "nombre": "EQUIPAMIENTOS SSR 2026 COMUNA DE PUNITAQUI",
+    "entidad": "I MUNICIPALIDAD DE PUNITAQUI - Oficina de Proyectos",
+    "region": "Coquimbo",
+    "comuna": "Punitaqui",
+    "fpub": "15-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3842-45-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "24-12-2026 11:58",
+    "fcierre_iso": "2026-12-24T11:58:00",
+    "finicio_preguntas_raw": "15-12-2026 10:31",
+    "finicio_preguntas_iso": "2026-12-15T10:31:00",
+    "ffinal_preguntas_raw": "18-12-2026 21:30",
+    "ffinal_preguntas_iso": "2026-12-18T21:30:00",
+    "frespuestas_raw": "21-12-2026 21:30",
+    "frespuestas_iso": "2026-12-21T21:30:00",
+    "fapertura_tecnica_raw": "24-12-2026 11:59",
+    "fapertura_tecnica_iso": "2026-12-24T11:59:00",
+    "fapertura_economica_raw": "24-12-2026 11:59",
+    "fapertura_economica_iso": "2026-12-24T11:59:00",
+    "fadjudicacion_raw": "25-02-2027 11:12",
+    "fadjudicacion_iso": "2027-02-25T11:12:00"
+   },
+   "contexto": {
+    "descripcion": "El proyecto “PREVENCIÓN APOYO EQUIPAMIENTOS SERVICIOS SANITARIOS RURALES 2026, COMUNA DE PUNITAQUI”, Código BIP 50002032-0, consiste en fortalecer la operatividad de seis 6 Servicios Sanitarios Rurales SSR de la comuna Granjita Morro Alegre, La Higuera, Graneros, El Hinojo, La Silleta Las Turquezas y Las Ramadas.",
+    "tipo": "LE",
+    "items": [
+     "Maquinaria para generación y distribución de energía / Transmisión de energía eléctrica, mecánica y cinética / Grupos electrógenos · Generadores diesel · LINEA 1: EQUIPAMIENTOS.",
+     "Equipamiento para laboratorios / Instrumentos de medida y experimentación / Instrumentos hidrológicos · Instrumentos de registrar pozos de agua · LINEA 2:INSTRUMENTOS:",
+     "Servicios de perforación de minería, petróleo y gas / Servicios de administración de proyectos de pozos de gas y petróleo / Servicios de operación del lugar de la perforación · Servicios de componente de válvula o válvula del lugar del pozo · LINEA 3: MATERIALES Y/O HERRAMIENTAS:"
+    ],
+    "fuente_financiamiento": "GORE"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "3889-57-LP26",
+    "nombre": "HAB. ESTANQUE ELEVADO METÁLICO 25M3 SSR SAN JOSÉ DE PEÑUELAS”.",
+    "entidad": "I MUNICIPALIDAD DE PLACILLA - I MUNICIPALIDAD DE PLACILLA",
+    "region": "O'Higgins",
+    "comuna": "Placilla",
+    "fpub": "11-12-2026",
+    "monto_raw": "$134.225.055",
+    "monto_num": 134225055,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3889-57-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "04-01-2027 15:30",
+    "fcierre_iso": "2027-01-04T15:30:00",
+    "finicio_preguntas_raw": "11-12-2026 16:30",
+    "finicio_preguntas_iso": "2026-12-11T16:30:00",
+    "ffinal_preguntas_raw": "18-12-2026 14:00",
+    "ffinal_preguntas_iso": "2026-12-18T14:00:00",
+    "frespuestas_raw": "23-12-2026 17:30",
+    "frespuestas_iso": "2026-12-23T17:30:00",
+    "fapertura_tecnica_raw": "04-01-2027 15:31",
+    "fapertura_tecnica_iso": "2027-01-04T15:31:00",
+    "fapertura_economica_raw": "05-01-2027 10:00",
+    "fapertura_economica_iso": "2027-01-05T10:00:00",
+    "fadjudicacion_raw": "15-01-2027 16:30",
+    "fadjudicacion_iso": "2027-01-15T16:30:00"
+   },
+   "contexto": {
+    "descripcion": "Contratación de la ejecución de proyecto “HABILITACIÓN ESTANQUE ELEVADO METÁLICO 25M3 SSR SAN JOSÉ DE PEÑUELAS”.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · \"HABILITACIÓN ESTANQUE ELEVADO METÁLICO 25 M3 SSR SAN JOSÉ DE PEÑUELAS"
+    ],
+    "fuente_financiamiento": "PMB - SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "3902-49-LE26",
+    "nombre": "Sum. Agua Potable Granel Consumo Humano Bulnes",
+    "entidad": "I MUNICIPALIDAD DE BULNES - I MUNICIPALIDAD DE BULNES",
+    "region": "Ñuble",
+    "comuna": "Bulnes",
+    "fpub": "17-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "12 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3902-49-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:27",
+    "fcierre_iso": "2026-12-28T15:27:00",
+    "finicio_preguntas_raw": "17-12-2026 18:17",
+    "finicio_preguntas_iso": "2026-12-17T18:17:00",
+    "ffinal_preguntas_raw": "20-12-2026 18:17",
+    "ffinal_preguntas_iso": "2026-12-20T18:17:00",
+    "frespuestas_raw": "21-12-2026 18:17",
+    "frespuestas_iso": "2026-12-21T18:17:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:28",
+    "fapertura_tecnica_iso": "2026-12-28T15:28:00",
+    "fapertura_economica_raw": "28-12-2026 15:28",
+    "fapertura_economica_iso": "2026-12-28T15:28:00",
+    "fadjudicacion_raw": "30-12-2026 17:28",
+    "fadjudicacion_iso": "2026-12-30T17:28:00"
+   },
+   "contexto": {
+    "descripcion": "La Ilustre Municipalidad de Bulnes, ha dispuesto la Licitación Pública para la contratación de la ejecución del proyecto “SUMINISTRO DE AGUA POTABLE A GRANEL PARA CONSUMO HUMANO MEDIANTE SISTEMA AUTOMATIZADO DE EXTRACCIÓN CON TARJETA, COMUNA DE BULNES, AÑO 2027”.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · La Ilustre Municipalidad de Bulnes, ha dispuesto la Licitación Pública para la contratación de la ejecución del proyecto “SUMINISTRO DE AGUA POTABLE A GRANEL PARA CONSUMO HUMANO MEDIANTE SISTEMA AUTOMATIZADO DE EXTRACCIÓN CON TARJETA, COMUNA DE BULNES, AÑ"
+    ],
+    "fuente_financiamiento": "PRESUPUESTO MUNICIPAL AÑO 2026-2027"
+   }
+  },
+  {
+   "palabras": [
+    "pozo profundo"
+   ],
+   "registro": {
+    "id": "4037-99-E226",
+    "nombre": "CONTRATACION SERVICIO PROFESIONALES PARA DISEÑO DE PROYECTO ELECTRICO Y TRAMITACION DE EMPALME POZO PROFUNDO SECTOR LAS CUYAS.",
+    "entidad": "I MUNICIPALIDAD DE FRESIA - Departamento de adquisiciones y abastecimiento",
+    "region": "Los Lagos",
+    "comuna": "Fresia",
+    "fpub": "16-12-2026",
+    "monto_raw": "$700.000",
+    "monto_num": 700000,
+    "plazo": "40 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4037-99-E226",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "24-12-2026 10:00",
+    "fcierre_iso": "2026-12-24T10:00:00",
+    "finicio_preguntas_raw": "16-12-2026 10:59",
+    "finicio_preguntas_iso": "2026-12-16T10:59:00",
+    "ffinal_preguntas_raw": "20-12-2026 14:34",
+    "ffinal_preguntas_iso": "2026-12-20T14:34:00",
+    "frespuestas_raw": "21-12-2026 14:34",
+    "frespuestas_iso": "2026-12-21T14:34:00",
+    "fapertura_tecnica_raw": "24-12-2026 10:01",
+    "fapertura_tecnica_iso": "2026-12-24T10:01:00",
+    "fapertura_economica_raw": "24-12-2026 10:01",
+    "fapertura_economica_iso": "2026-12-24T10:01:00",
+    "fadjudicacion_raw": "12-01-2027 12:35",
+    "fadjudicacion_iso": "2027-01-12T12:35:00"
+   },
+   "contexto": {
+    "descripcion": "CONTRATACION SERVICIO PROFESIONALES PARA DISEÑO DE PROYECTO ELECTRICO Y TRAMITACION DE EMPALME, POZO PROFUNDO SECTOR LAS CUYAS, SEGUN BASES ADJUNTAS, DECRETO ALCALDICIO N° 2357",
+    "tipo": "E2",
+    "items": [
+     "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal · Profesionales · CONTRATACION SERVICIO PROFESIONALES PARA DISEÑO DE PROYECTO ELECTRICO Y TRAMITACION DE EMPALME, POZO PROFUNDO SECTOR LAS CUYAS, SEGUN BASES ADJUNTAS, DECRETO ALCALDICIO N° 2357"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "4116-25-LE26",
+    "nombre": "SISTEMA FILTRACIÓN Y DOSIFICACION SSR RARI RUCA",
+    "entidad": "I MUNICIPALIDAD DE CURACAUTIN - OBRAS",
+    "region": "La Araucanía",
+    "comuna": "Curacautín",
+    "fpub": "15-12-2026",
+    "monto_raw": "$58.773.624",
+    "monto_num": 58773624,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4116-25-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "30-12-2026 10:06",
+    "fcierre_iso": "2026-12-30T10:06:00",
+    "finicio_preguntas_raw": "15-12-2026 16:06",
+    "finicio_preguntas_iso": "2026-12-15T16:06:00",
+    "ffinal_preguntas_raw": "22-12-2026 19:22",
+    "ffinal_preguntas_iso": "2026-12-22T19:22:00",
+    "frespuestas_raw": "23-12-2026 17:22",
+    "frespuestas_iso": "2026-12-23T17:22:00",
+    "fapertura_tecnica_raw": "30-12-2026 10:07",
+    "fapertura_tecnica_iso": "2026-12-30T10:07:00",
+    "fapertura_economica_raw": "04-01-2027 10:07",
+    "fapertura_economica_iso": "2027-01-04T10:07:00",
+    "fadjudicacion_raw": "25-01-2027 19:07",
+    "fadjudicacion_iso": "2027-01-25T19:07:00"
+   },
+   "contexto": {
+    "descripcion": "La necesidad de contratar el SUMINISTRO, OBRA CIVIL, MONTAJE, INSTALACIÓN Y PUESTA EN MARCHA DE SISTEMA DE FILTRACIÓN Y DOSIFICACIÓN PARA EL SSR RARI RUCA, para establecer la calidad del agua potable en Rari Ruca",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Suministros, obras civiles, montaje, instalación y puesta en marcha de sistema de filtración y dosificacion SSR Rari Ruca"
+    ],
+    "fuente_financiamiento": "GORE"
+   }
+  },
+  {
+   "palabras": [
+    "humedal"
+   ],
+   "registro": {
+    "id": "4301-84-LE26",
+    "nombre": "Señalética Borde Humedal Urbano La Laguna y Estero",
+    "entidad": "I MUNICIPALIDAD DE ZAPALLAR - IMUNI_ ZAPALLAR",
+    "region": "Valparaíso",
+    "comuna": "Zapallar",
+    "fpub": "15-12-2026",
+    "monto_raw": "$17.284.679",
+    "monto_num": 17284679,
+    "plazo": "34 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4301-84-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:30",
+    "fcierre_iso": "2026-12-28T15:30:00",
+    "finicio_preguntas_raw": "15-12-2026 13:05",
+    "finicio_preguntas_iso": "2026-12-15T13:05:00",
+    "ffinal_preguntas_raw": "18-12-2026 09:00",
+    "ffinal_preguntas_iso": "2026-12-18T09:00:00",
+    "frespuestas_raw": "21-12-2026 16:00",
+    "frespuestas_iso": "2026-12-21T16:00:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:31",
+    "fapertura_tecnica_iso": "2026-12-28T15:31:00",
+    "fapertura_economica_raw": "28-12-2026 15:31",
+    "fapertura_economica_iso": "2026-12-28T15:31:00",
+    "fadjudicacion_raw": "12-01-2027 17:00",
+    "fadjudicacion_iso": "2027-01-12T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar",
+    "tipo": "LE",
+    "items": [
+     "Productos impresos y publicaciones / Etiquetado y accesorios / Etiquetado · Letreros · Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar"
+    ],
+    "fuente_financiamiento": "Fondos Municipales"
+   }
+  },
+  {
+   "palabras": [
+    "factibilidad",
+    "diseño + aguas lluvias",
+    "estudio + aguas lluvias",
+    "factibilidad + aguas lluvias"
+   ],
+   "registro": {
+    "id": "4988-38-LE26",
+    "nombre": "ESTUDIO DE FACTIBILIDAD Y DISEÑO AGUAS LLUVIAS",
+    "entidad": "I MUNICIPALIDAD DE CONCEPCION - SECPLAN MUNICIPALIDAD DE CONCEPCION",
+    "region": "Biobío",
+    "comuna": "Concepción",
+    "fpub": "14-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4988-38-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-12-2026 13:00",
+    "fcierre_iso": "2026-12-29T13:00:00",
+    "finicio_preguntas_raw": "14-12-2026 17:30",
+    "finicio_preguntas_iso": "2026-12-14T17:30:00",
+    "ffinal_preguntas_raw": "17-12-2026 13:00",
+    "ffinal_preguntas_iso": "2026-12-17T13:00:00",
+    "frespuestas_raw": "23-12-2026 15:00",
+    "frespuestas_iso": "2026-12-23T15:00:00",
+    "fapertura_tecnica_raw": "29-12-2026 15:00",
+    "fapertura_tecnica_iso": "2026-12-29T15:00:00",
+    "fapertura_economica_raw": "29-12-2026 15:00",
+    "fapertura_economica_iso": "2026-12-29T15:00:00",
+    "fadjudicacion_raw": "29-01-2027 13:00",
+    "fadjudicacion_iso": "2027-01-29T13:00:00"
+   },
+   "contexto": {
+    "descripcion": "Desarrollar a nivel de factibilidad y diseño definitivo de ingeniero, los sistemas de recolección, evacuación y disposición de aguas lluvias poro el sector de Angol Bojo de lo comuna de Concepción, garantizando lo seguridad de la población, la protección de la infraestructura pública y privada, y la integración urbana con los nuevos desarrollos habitacionales e infraestructurales, cumpliendo con lo normativa vigente.",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Desarrollar a nivel de factibilidad y diseño definitivo de \r\ningeniero, los sistemas de recolección, evacuación y disposición de aguas lluvias poro el sector de Angol Bojo de lo comuna de Concepción, garantizando lo seguridad de la población, la protecció"
+    ],
+    "fuente_financiamiento": "MUNICIPAL"
+   }
+  },
+  {
+   "palabras": [
+    "flujómetro"
+   ],
+   "registro": {
+    "id": "5153-34-LE26",
+    "nombre": "ADQUISICION DE MEZCLADORES DE AIRE OXIGENO CON DOBLE FLUJOMETRO INTEGRADO",
+    "entidad": "UNIVERSIDAD DE CHILE - Hospital Clínico Univ. de Chile-Insumos Generales",
+    "region": "Metropolitana",
+    "comuna": "Independencia",
+    "fpub": "15-12-2026",
+    "monto_raw": "$25.500.000",
+    "monto_num": 25500000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5153-34-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "04-01-2027 17:00",
+    "fcierre_iso": "2027-01-04T17:00:00",
+    "finicio_preguntas_raw": "15-12-2026 12:01",
+    "finicio_preguntas_iso": "2026-12-15T12:01:00",
+    "ffinal_preguntas_raw": "22-12-2026 17:00",
+    "ffinal_preguntas_iso": "2026-12-22T17:00:00",
+    "frespuestas_raw": "28-12-2026 17:00",
+    "frespuestas_iso": "2026-12-28T17:00:00",
+    "fapertura_tecnica_raw": "04-01-2027 17:01",
+    "fapertura_tecnica_iso": "2027-01-04T17:01:00",
+    "fapertura_economica_raw": "04-01-2027 17:01",
+    "fapertura_economica_iso": "2027-01-04T17:01:00",
+    "fadjudicacion_raw": "14-06-2027 17:00",
+    "fadjudicacion_iso": "2027-06-14T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "El Hospital Clínico Universidad de Chile (HCUCH), en su calidad de prestador docente-asistencial de alta complejidad de atención cerrada, requiere contratar la adquisición de MEZCLADORES DE AIRE/OXIGENO CON DOBLE FLUJOMETRO INTEGRADO para el normal funcionamiento de la Unidad de Neonatología.",
+    "tipo": "LE",
+    "items": [
+     "Equipamiento y suministros médicos / Productos de resucitación, anestesia y respiratorios / Sistemas y dispositivos de terapia de entrega de oxígeno · Mezcladores de aire oxígeno · MEZCLADORES DE AIRE/OXIGENO CON DOBLE FLUJOMETRO INTEGRADO"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "impulsión"
+   ],
+   "registro": {
+    "id": "5702-22-LP26",
+    "nombre": "SISTEMA DE IMPULSION DE AGUA POTABLE DEL C.P.A.",
+    "entidad": "DIRECCION GENERAL DE GENDARMERIA DE CHIL - Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
+    "comuna": "Arica",
+    "fpub": "18-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "365 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5702-22-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "08-01-2027 16:00",
+    "fcierre_iso": "2027-01-08T16:00:00",
+    "finicio_preguntas_raw": "22-12-2026 08:30",
+    "finicio_preguntas_iso": "2026-12-22T08:30:00",
+    "ffinal_preguntas_raw": "28-12-2026 16:00",
+    "ffinal_preguntas_iso": "2026-12-28T16:00:00",
+    "frespuestas_raw": "31-12-2026 23:00",
+    "frespuestas_iso": "2026-12-31T23:00:00",
+    "fapertura_tecnica_raw": "08-01-2027 16:05",
+    "fapertura_tecnica_iso": "2027-01-08T16:05:00",
+    "fapertura_economica_raw": "11-01-2027 17:00",
+    "fapertura_economica_iso": "2027-01-11T17:00:00",
+    "fadjudicacion_raw": "22-01-2027 18:00",
+    "fadjudicacion_iso": "2027-01-22T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE MANTENCION, OPERACION Y FUNCIONALIDAD DE SISTEMAS DE IMPULSION DE AGUA POTABLE DEL COMPLEJO PENITENCIARIO ARICA.",
+    "tipo": "LP",
+    "items": [
+     "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos / Bombas y compresores industriales / Bombas · Bombas de agua · SERVICIO DE MANTENCION, OPERACION Y FUNCIONALIDAD DE SISTEMAS DE IMPULSION DE AGUA POTABLE DEL COMPLEJO PENITENCIARIO ARICA.\r\nSE ADJUNTAN BASES DE LICITACION."
+    ],
+    "fuente_financiamiento": "GENDARMERIA DE CHILE "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "730913-1-L126",
+    "nombre": "SUMINISTRO DE BIDONES DE AGUA PURIFICADA ENTREGA DE DISPENSADORES EN COMODATO Y ARRIENDO MENSUAL DE DISPENSADOR CONECTADO A LA RED DE AGUA POTABLE PARA EL JUZGADO DE FAMILIA DE PUENTE ALTO",
+    "entidad": "CORP ADMINISTRATIVA DEL PODER JUDICIAL - Jdo de Familia de Puente Alto",
+    "region": "Metropolitana",
+    "comuna": "Puente Alto",
+    "fpub": "14-12-2026",
+    "monto_raw": "$45",
+    "monto_num": 45.46,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=730913-1-L126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "11-01-2027 16:00",
+    "fcierre_iso": "2027-01-11T16:00:00",
+    "finicio_preguntas_raw": "14-12-2026 13:32",
+    "finicio_preguntas_iso": "2026-12-14T13:32:00",
+    "ffinal_preguntas_raw": "20-12-2026 23:59",
+    "ffinal_preguntas_iso": "2026-12-20T23:59:00",
+    "frespuestas_raw": "28-12-2026 17:00",
+    "frespuestas_iso": "2026-12-28T17:00:00",
+    "fapertura_tecnica_raw": "24-01-2027 16:01",
+    "fapertura_tecnica_iso": "2027-01-24T16:01:00",
+    "fapertura_economica_raw": "24-01-2027 16:01",
+    "fapertura_economica_iso": "2027-01-24T16:01:00",
+    "fadjudicacion_raw": "15-02-2027 17:00",
+    "fadjudicacion_iso": "2027-02-15T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "El Juzgado Familia de Puente Alto requiere la contratación del Servicio de Suministro de Agua Purificada en Bidones de 20 litros, entrega de dispensadores en comodato y arriendo mensual de dispensador conectado a la red de agua potable",
+    "tipo": "L1",
+    "items": [
+     "Alimentos, bebidas y tabaco / Bebidas / Bebidas no alcohólicas · Agua · Suministro de bidones de agua purificada",
+     "Alimentos, bebidas y tabaco / Bebidas / Bebidas no alcohólicas · Agua · Entrega de  5 dispensadores en comodato y arriendo mensual de disdpensador conectado a red de agua potable"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "pozo profundo"
+   ],
+   "registro": {
+    "id": "739231-23-LP26",
+    "nombre": "HABILITACIÓN POZO PROFUNDO VILLA EL LAGO",
+    "entidad": "I MUNICIPALIDAD PUERTO OCTAY - SECPLAN",
+    "region": "Los Lagos",
+    "comuna": "Puerto Octay",
+    "fpub": "15-12-2026",
+    "monto_raw": "$131.337.430",
+    "monto_num": 131337430,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=739231-23-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "30-12-2026 14:00",
+    "fcierre_iso": "2026-12-30T14:00:00",
+    "finicio_preguntas_raw": "15-12-2026 17:31",
+    "finicio_preguntas_iso": "2026-12-15T17:31:00",
+    "ffinal_preguntas_raw": "24-12-2026 17:30",
+    "ffinal_preguntas_iso": "2026-12-24T17:30:00",
+    "frespuestas_raw": "28-12-2026 17:30",
+    "frespuestas_iso": "2026-12-28T17:30:00",
+    "fapertura_tecnica_raw": "05-01-2027 09:00",
+    "fapertura_tecnica_iso": "2027-01-05T09:00:00",
+    "fapertura_economica_raw": "05-01-2027 09:00",
+    "fapertura_economica_iso": "2027-01-05T09:00:00",
+    "fadjudicacion_raw": "25-01-2027 17:30",
+    "fadjudicacion_iso": "2027-01-25T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "HABILITACIÓN POZO PROFUNDO VILLA EL LAGO, PUERTO OCTAY.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · HABILITACIÓN POZO PROFUNDO VILLA EL LAGO, PUERTO OCTAY."
+    ],
+    "fuente_financiamiento": "Subdere"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "739231-25-LP26",
+    "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VALPARAISO – PÉREZ ROSALES COMUNA DE PUERTO OCTAY",
+    "entidad": "I MUNICIPALIDAD PUERTO OCTAY - SECPLAN",
+    "region": "Los Lagos",
+    "comuna": "Puerto Octay",
+    "fpub": "16-12-2026",
+    "monto_raw": "$302.365.904",
+    "monto_num": 302365904,
+    "plazo": "5 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=739231-25-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 09:00",
+    "fcierre_iso": "2027-01-06T09:00:00",
+    "finicio_preguntas_raw": "16-12-2026 20:00",
+    "finicio_preguntas_iso": "2026-12-16T20:00:00",
+    "ffinal_preguntas_raw": "25-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-25T18:00:00",
+    "frespuestas_raw": "29-12-2026 20:00",
+    "frespuestas_iso": "2026-12-29T20:00:00",
+    "fapertura_tecnica_raw": "06-01-2027 09:01",
+    "fapertura_tecnica_iso": "2027-01-06T09:01:00",
+    "fapertura_economica_raw": "06-01-2027 09:01",
+    "fapertura_economica_iso": "2027-01-06T09:01:00",
+    "fadjudicacion_raw": "22-01-2027 19:00",
+    "fadjudicacion_iso": "2027-01-22T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VALPARAISO – PÉREZ ROSALES, COMUNA DE PUERTO OCTAY",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · REPOSICIÓN RED DE AGUA POTABLE SECTOR VALPARAÍSO – PÉREZ ROSALES, COMUNA DE PUERTO OCTAY"
+    ],
+    "fuente_financiamiento": "Subdere"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "739231-26-LP26",
+    "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VILLA O´HIGGINS COMUNA DE PUERTO OCTAY",
+    "entidad": "I MUNICIPALIDAD PUERTO OCTAY - SECPLAN",
+    "region": "Los Lagos",
+    "comuna": "Puerto Octay",
+    "fpub": "16-12-2026",
+    "monto_raw": "$270.140.426",
+    "monto_num": 270140426,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=739231-26-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 09:00",
+    "fcierre_iso": "2027-01-06T09:00:00",
+    "finicio_preguntas_raw": "16-12-2026 22:00",
+    "finicio_preguntas_iso": "2026-12-16T22:00:00",
+    "ffinal_preguntas_raw": "25-12-2026 18:00",
+    "ffinal_preguntas_iso": "2026-12-25T18:00:00",
+    "frespuestas_raw": "29-12-2026 20:00",
+    "frespuestas_iso": "2026-12-29T20:00:00",
+    "fapertura_tecnica_raw": "06-01-2027 09:01",
+    "fapertura_tecnica_iso": "2027-01-06T09:01:00",
+    "fapertura_economica_raw": "06-01-2027 09:01",
+    "fapertura_economica_iso": "2027-01-06T09:01:00",
+    "fadjudicacion_raw": "29-01-2027 20:00",
+    "fadjudicacion_iso": "2027-01-29T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VILLA O´HIGGINS, COMUNA DE PUERTO OCTAY",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · REPOSICIÓN DE RED DE AGUA POTABLE SECTOR VILLA O’HIGGINS, COMUNA DE PUERTO OCTAY"
+    ],
+    "fuente_financiamiento": "Subdere"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "739231-27-LP26",
+    "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR CRUCE CENTINELA – CALLE GERMAN WULF",
+    "entidad": "I MUNICIPALIDAD PUERTO OCTAY - SECPLAN",
+    "region": "Los Lagos",
+    "comuna": "Puerto Octay",
+    "fpub": "16-12-2026",
+    "monto_raw": "$246.944.323",
+    "monto_num": 246944323,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=739231-27-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "06-01-2027 09:00",
+    "fcierre_iso": "2027-01-06T09:00:00",
+    "finicio_preguntas_raw": "16-12-2026 23:59",
+    "finicio_preguntas_iso": "2026-12-16T23:59:00",
+    "ffinal_preguntas_raw": "25-12-2026 20:00",
+    "ffinal_preguntas_iso": "2026-12-25T20:00:00",
+    "frespuestas_raw": "29-12-2026 20:00",
+    "frespuestas_iso": "2026-12-29T20:00:00",
+    "fapertura_tecnica_raw": "06-01-2027 09:01",
+    "fapertura_tecnica_iso": "2027-01-06T09:01:00",
+    "fapertura_economica_raw": "06-01-2027 09:01",
+    "fapertura_economica_iso": "2027-01-06T09:01:00",
+    "fadjudicacion_raw": "29-01-2027 20:00",
+    "fadjudicacion_iso": "2027-01-29T20:00:00"
+   },
+   "contexto": {
+    "descripcion": "REPOSICIÓN RED DE AGUA POTABLE SECTOR CRUCE CENTINELA – CALLE GERMAN WULF",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · REPOSICIÓN DE RED DE AGUA POTABLE SECTOR CRUCE CENTINELA - CALLE GERMAN WULF"
+    ],
+    "fuente_financiamiento": "Subdere"
+   }
+  },
+  {
+   "palabras": [
+    "diseño + aguas lluvias"
+   ],
+   "registro": {
+    "id": "839186-17-LE26",
+    "nombre": "2 LLAMADO - DISEÑO PAVIMENTACION Y AGUAS LLUVIAS",
+    "entidad": "I MUNICIPALIDAD DE HUALANE - Secretaria Comunal de Planificación",
+    "region": "Maule",
+    "comuna": "Hualañé",
+    "fpub": "18-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=839186-17-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "30-12-2026 14:30",
+    "fcierre_iso": "2026-12-30T14:30:00",
+    "finicio_preguntas_raw": "18-12-2026 09:00",
+    "finicio_preguntas_iso": "2026-12-18T09:00:00",
+    "ffinal_preguntas_raw": "22-12-2026 15:30",
+    "ffinal_preguntas_iso": "2026-12-22T15:30:00",
+    "frespuestas_raw": "24-12-2026 12:30",
+    "frespuestas_iso": "2026-12-24T12:30:00",
+    "fapertura_tecnica_raw": "30-12-2026 15:00",
+    "fapertura_tecnica_iso": "2026-12-30T15:00:00",
+    "fapertura_economica_raw": "30-12-2026 15:00",
+    "fapertura_economica_iso": "2026-12-30T15:00:00",
+    "fadjudicacion_raw": "20-01-2027 17:30",
+    "fadjudicacion_iso": "2027-01-20T17:30:00"
+   },
+   "contexto": {
+    "descripcion": "CORRESPONDE  A LA CONTRATACIÓN DE UNA CONSULTORÍA PARA LLEVAR A CABO EL DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS DE LA VILLA LOS JARDINES, COMUNA DE HUALAÑÉ.",
+    "tipo": "LE",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios profesionales de ingeniería / Ingeniería civil · Ingeniería arquitectónica · CORRESPONDE A LA CONTRATACIÓN DE UNA CONSULTORÍA PARA EL DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS, VILLA LOS JARDINES, COMUNA DE HUALAÑÉ."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "953-25-LE26",
+    "nombre": "Serv. Distr. Agua Potable en camión Aljibe",
+    "entidad": "DELEGACIÓN PRESIDENCIAL REGIONAL DE COQUIMBO - Ministerio del Interior - Delegación Reg  Coquimbo",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "18-12-2026",
+    "monto_raw": "$34.879.488",
+    "monto_num": 34879488,
+    "plazo": "3 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=953-25-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-12-2026 15:04",
+    "fcierre_iso": "2026-12-28T15:04:00",
+    "finicio_preguntas_raw": "18-12-2026 14:01",
+    "finicio_preguntas_iso": "2026-12-18T14:01:00",
+    "ffinal_preguntas_raw": "21-12-2026 15:07",
+    "ffinal_preguntas_iso": "2026-12-21T15:07:00",
+    "frespuestas_raw": "22-12-2026 15:07",
+    "frespuestas_iso": "2026-12-22T15:07:00",
+    "fapertura_tecnica_raw": "28-12-2026 15:05",
+    "fapertura_tecnica_iso": "2026-12-28T15:05:00",
+    "fapertura_economica_raw": "28-12-2026 15:05",
+    "fapertura_economica_iso": "2026-12-28T15:05:00",
+    "fadjudicacion_raw": "30-12-2026 18:00",
+    "fadjudicacion_iso": "2026-12-30T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Servicio de distribución de agua potable en vehículos aljibes  para localidades de las comunas de Paihuano Ruta 01 y Coquimbo Ruta 04, de la Provincia de Elqui, periodo comprendido entre el 01 de enero al 31 de marzo de 2027.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Paihuano (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 4 comuna de Coquimbo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación)."
+    ],
+    "fuente_financiamiento": "Recursos de Emergencia Hídrica"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "975-71-O126",
+    "nombre": "Actualización Diseño Planos Tipo Estanques SSR",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - MOP",
+    "region": "Metropolitana",
+    "comuna": "Santiago",
+    "fpub": "11-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=975-71-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "20-01-2027 10:55",
+    "fcierre_iso": "2027-01-20T10:55:00",
+    "finicio_preguntas_raw": "11-12-2026 10:30",
+    "finicio_preguntas_iso": "2026-12-11T10:30:00",
+    "ffinal_preguntas_raw": "23-12-2026 15:00",
+    "ffinal_preguntas_iso": "2026-12-23T15:00:00",
+    "frespuestas_raw": "06-01-2027 15:00",
+    "frespuestas_iso": "2027-01-06T15:00:00",
+    "fapertura_tecnica_raw": "20-01-2027 11:00",
+    "fapertura_tecnica_iso": "2027-01-20T11:00:00",
+    "fapertura_economica_raw": "27-01-2027 11:00",
+    "fapertura_economica_iso": "2027-01-27T11:00:00",
+    "fadjudicacion_raw": "30-03-2027 18:00",
+    "fadjudicacion_iso": "2027-03-30T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "Consultoría especializada para la revisión, actualización y validación técnica de los diseños y planos tipo de estanques, asegurando el cumplimiento íntegro de la normativa NCh vigente y criterios técnicos exigidos",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  }
+ ]
+}
