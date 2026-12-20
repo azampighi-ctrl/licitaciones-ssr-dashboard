@@ -1,18 +1,17 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-19T12:13:42",
-  "peticiones": 113,
-  "activas": 4108,
+  "fecha": "2026-12-20T12:28:12",
+  "peticiones": 120,
+  "activas": 4110,
   "candidatas": 33,
-  "excluidas_construccion_mantencion": 31,
-  "actualizadas": 2,
+  "excluidas_construccion_mantencion": 32,
+  "actualizadas": 1,
   "actas": 1,
   "errores": 1,
   "postulaciones_detectadas": 0,
   "novedades": [
-   "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes.",
-   "4377-73-LE26 «ESTUDIO DE CARACTERIZACIÓN HIDROGEOLÓGICA PARA TERRENO VILLA SAN ROSENDO LOCALIDAD RURAL CASABLANCA»: estado Publicada → Cerrada."
+   "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes."
   ]
  },
  "ultimo_resumen": {
