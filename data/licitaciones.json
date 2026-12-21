@@ -1597,7 +1597,7 @@
   "fapertura_economica_iso": "2026-10-15T11:00:00",
   "fadjudicacion_raw": "16-12-2026 12:00",
   "fadjudicacion_iso": "2026-12-16T12:00:00",
-  "categoria_display": "Resultados",
+  "categoria_display": "Pasadas",
   "n_grupo": 5,
   "visita_terreno": "No exige",
   "oferentes": [
@@ -3117,7 +3117,7 @@
   "fapertura_economica_iso": "2026-11-10T09:00:00",
   "fadjudicacion_raw": "15-12-2026 15:30",
   "fadjudicacion_iso": "2026-12-15T15:30:00",
-  "categoria_display": "Resultados",
+  "categoria_display": "Pasadas",
   "n_grupo": 1
  },
  {
@@ -3438,7 +3438,7 @@
   "fapertura_economica_iso": "2026-11-10T12:10:00",
   "fadjudicacion_raw": "15-12-2026 18:48",
   "fadjudicacion_iso": "2026-12-15T18:48:00",
-  "categoria_display": "Resultados",
+  "categoria_display": "Pasadas",
   "n_grupo": 1,
   "visita_terreno": "No exige",
   "oferentes": [],
@@ -4294,17 +4294,72 @@
   "ffinal_preguntas_iso": "2026-11-28T23:59:00",
   "frespuestas_raw": "30-11-2026 18:00",
   "frespuestas_iso": "2026-11-30T18:00:00",
-  "estado_mp": "Cerrada",
+  "estado_mp": "Adjudicada",
   "fapertura_tecnica_raw": "07-12-2026 15:01",
   "fapertura_tecnica_iso": "2026-12-07T15:01:00",
   "fapertura_economica_raw": "07-12-2026 15:01",
   "fapertura_economica_iso": "2026-12-07T15:01:00",
-  "fadjudicacion_raw": "06-01-2027 17:00",
-  "fadjudicacion_iso": "2027-01-06T17:00:00",
+  "fadjudicacion_raw": "21-12-2026 13:36",
+  "fadjudicacion_iso": "2026-12-21T13:36:00",
   "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
-  "oferentes": [],
+  "oferentes": [
+   {
+    "nombre": "DISTRIBUIDORA NACIONAL LIMITADA",
+    "monto": 7259613,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "REKOSOL INGENERÍA SPA",
+    "monto": 6421595,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "PROAQUA LIMITADA",
+    "monto": 6880000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "CONSTRUCTORA FORCE OF WATER SPA",
+    "monto": 5873950,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "INGEMAB INGENIERIA Y CONSULTORIA SPA",
+    "monto": 6385838,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "SOCIEDAD DE PROFESIONALES ALARCÓN Y DAZA GEÓLOGOS Y GEOFÍSICOS LIMITAD",
+    "monto": 7641698,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "INGENIERÍA GEOCOM SPA",
+    "monto": 6050420,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "INGENIERÍA ESTRUCTURAL Y GEOTÉCNICA LIMITADA",
+    "monto": 5350000,
+    "adjudicado": true,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "RAKILAB SPA",
+    "monto": 4600000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   }
+  ],
   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1437-30-LE26",
   "id": "1437-30-LE26",
   "nombre": "Estudio Hidrogeológico y Geofísico Loncotoro",
@@ -4474,14 +4529,14 @@
   "ffinal_preguntas_iso": "2026-12-07T16:00:00",
   "frespuestas_raw": "11-12-2026 17:00",
   "frespuestas_iso": "2026-12-11T17:00:00",
-  "estado_mp": "Publicada",
+  "estado_mp": "Cerrada",
   "fapertura_tecnica_raw": "21-12-2026 16:01",
   "fapertura_tecnica_iso": "2026-12-21T16:01:00",
   "fapertura_economica_raw": "21-12-2026 16:01",
   "fapertura_economica_iso": "2026-12-21T16:01:00",
   "fadjudicacion_raw": "26-02-2027 17:30",
   "fadjudicacion_iso": "2027-02-26T17:30:00",
-  "categoria_display": "Diseños SSR/APR",
+  "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
   "oferentes": [],
@@ -4832,8 +4887,8 @@
   "finicio_preguntas_iso": "2026-12-10T16:31:00",
   "ffinal_preguntas_raw": "16-12-2026 23:59",
   "ffinal_preguntas_iso": "2026-12-16T23:59:00",
-  "frespuestas_raw": "21-12-2026 23:59",
-  "frespuestas_iso": "2026-12-21T23:59:00",
+  "frespuestas_raw": "24-12-2026 23:59",
+  "frespuestas_iso": "2026-12-24T23:59:00",
   "estado_mp": "Publicada",
   "fapertura_tecnica_raw": "18-01-2027 16:55",
   "fapertura_tecnica_iso": "2027-01-18T16:55:00",
@@ -4868,8 +4923,8 @@
   "finicio_preguntas_iso": "2026-12-10T20:01:00",
   "ffinal_preguntas_raw": "16-12-2026 23:59",
   "ffinal_preguntas_iso": "2026-12-16T23:59:00",
-  "frespuestas_raw": "21-12-2026 23:59",
-  "frespuestas_iso": "2026-12-21T23:59:00",
+  "frespuestas_raw": "24-12-2026 23:59",
+  "frespuestas_iso": "2026-12-24T23:59:00",
   "estado_mp": "Publicada",
   "fapertura_tecnica_raw": "18-01-2027 15:22",
   "fapertura_tecnica_iso": "2027-01-18T15:22:00",
