@@ -1,20 +1,22 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-21T16:34:23",
-  "peticiones": 105,
-  "activas": 3755,
-  "candidatas": 35,
-  "excluidas_construccion_mantencion": 29,
+  "fecha": "2026-12-22T14:17:03",
+  "peticiones": 108,
+  "activas": 3764,
+  "candidatas": 36,
+  "excluidas_construccion_mantencion": 30,
   "actualizadas": 5,
   "actas": 2,
-  "errores": 1,
+  "errores": 2,
   "postulaciones_detectadas": 0,
   "novedades": [
    "839186-15-LE26 «DISEÑO DE PAVIMENTACIÓN Y SISTEMA DE AGUAS LLUVIAS»: acta de adjudicación con 2 oferentes.",
-   "1437-30-LE26 «Estudio Hidrogeológico y Geofísico Loncotoro»: estado Cerrada → Adjudicada.",
-   "1437-30-LE26 «Estudio Hidrogeológico y Geofísico Loncotoro»: acta de adjudicación con 9 oferentes; adjudicada a INGENIERÍA ESTRUCTURAL Y GEOTÉCNICA LIMITADA ($5.350.000).",
-   "5908-42-LP26 «DISEÑO “CONSTRUCCIÓN SISTEMA DE ALCANTARILLADO Y AGUAS SERVIDAS DE LA LOCALIDAD DE PISAGUA”»: estado Publicada → Cerrada."
+   "1114-16-LP26 «RESTITUCIÓN ESTACIÓN FLUVIOMÉTRICA RÍO MAPOCHO»: estado Publicada → Desierta (o art. 3 ó 9 Ley 19.886).",
+   "4353-31-LE26 «ENSAYES DE LABORATORIO PARA EXPLORACION DE SUELOS ESTUDIOS GEOTECNICO ESTUDIO GEOFISICO ReMi DE PROYECTO: LOTEO 80 VIVIENDAS SOCIALES VICUÑA MACKENNA ALTO ORIENTE COMUNA DE FREIRINA»: estado Cerrada → Adjudicada.",
+   "4353-31-LE26 «ENSAYES DE LABORATORIO PARA EXPLORACION DE SUELOS ESTUDIOS GEOTECNICO ESTUDIO GEOFISICO ReMi DE PROYECTO: LOTEO 80 VIVIENDAS SOCIALES VICUÑA MACKENNA ALTO ORIENTE COMUNA DE FREIRINA»: acta de adjudicación con 7 oferentes; adjudicada a GLACIAR INGENIERÍA LIMITADA ($7.900.000).",
+   "552578-71-LE26 «ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL»: estado Publicada → Cerrada.",
+   "1469-426-LP26 «PERFORACIÓN DE POZO PROFUNDO PARA SSR EN ANGOL»: estado Publicada → Cerrada."
   ]
  },
  "ultimo_resumen": {
