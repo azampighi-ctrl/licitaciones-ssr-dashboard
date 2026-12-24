@@ -1,16 +1,18 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-23T13:54:56",
-  "peticiones": 117,
-  "activas": 3846,
-  "candidatas": 44,
-  "excluidas_construccion_mantencion": 30,
-  "actualizadas": 3,
+  "fecha": "2026-12-24T10:34:08",
+  "peticiones": 100,
+  "activas": 3800,
+  "candidatas": 47,
+  "excluidas_construccion_mantencion": 32,
+  "actualizadas": 1,
   "actas": 0,
   "errores": 2,
   "postulaciones_detectadas": 0,
-  "novedades": []
+  "novedades": [
+   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: estado Publicada → Cerrada."
+  ]
  },
  "ultimo_resumen": {
   "nuevas": 4,
