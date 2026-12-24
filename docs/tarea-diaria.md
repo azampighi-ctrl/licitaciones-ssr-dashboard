@@ -9,8 +9,10 @@ El barrido corre completo en la nube, en dos partes:
 
 Ninguna de las dos necesita un computador encendido. GitHub programa en hora UTC, por lo que
 la Action tiene dos disparos (10:00 y 11:00 UTC) y corre solo en el que cae a las 07:00 de
-Chile, en horario de verano y de invierno. GitHub puede retrasar la Action entre 15 y 60
-minutos en horas de alta demanda; la tarea de Claude lo tolera (ver paso 2).
+Chile, en horario de verano y de invierno. GitHub no garantiza la hora de los disparos
+programados: entre el 12 y el 23-12-2026 llegaron con 5 a 15 horas de atraso y ningún día se
+clasificó. Por eso, si a las 07:30 falta el archivo del día, la tarea de Claude lanza la Action
+(paso 2). Un disparo atrasado que llegue después no repite el barrido.
 
 ## Parte 1 — GitHub Action (automática)
 
@@ -45,8 +47,13 @@ GitHub → Actions → «Barrido Mercado Público» → Run workflow.
 
 1. **Preparar.** Clonar el repo y leer `config/criterios.md`.
 2. **Esperar la Action si hace falta.** El archivo del día es `data/candidatas/AAAA-MM-DD.json`
-   (fecha de Chile). Si no existe, esperar y hacer `git pull` cada 10 minutos, hasta 60 minutos.
-   Si no aparece, revisar `data/meta.json` → `api` y avisar en el resumen; terminar sin commit.
+   (fecha de Chile). Si no existe, lanzar la Action una sola vez, salvo que ya haya una
+   ejecución en curso:
+   `gh api -X POST repos/azampighi-ctrl/licitaciones-ssr-dashboard/actions/workflows/barrido-api.yml/dispatches -f ref=main`
+   Tarda unos 6 minutos. Hacer `git pull` cada 2 minutos, hasta 30 minutos.
+   Si no aparece, clasificar el archivo más reciente de `data/candidatas/` si trae candidatas que
+   no estén en `data/licitaciones.json` ni en `data/descartadas.json` (el barrido lleva la fecha
+   de ese archivo) y avisar del problema en el resumen, con el resultado de la ejecución.
    **Si el archivo trae cero candidatas, no hay nada que clasificar:** no escribir barrido ni
    hacer commit; pasar directo al resumen (paso 7).
 3. **Clasificar cada candidata** según `config/criterios.md`, usando nombre, organismo y
@@ -79,7 +86,9 @@ GitHub → Actions → «Barrido Mercado Público» → Run workflow.
    «M actualizadas» es `data/meta.json` → `api.actualizadas`.
 7. **Resumen** para el equipo: nuevas incluidas (nombre, organismo, región, cierre), las
    `novedades` de `data/meta.json` → `api` (cambios de estado, adjudicaciones y postulaciones
-   de Hidrogestión detectadas o resueltas), cuántas se descartaron y cualquier problema. Si no
+   de Hidrogestión detectadas o resueltas), cuántas se descartaron y cualquier problema,
+   incluidas las licitaciones de `api.detalle_errores` (la API no entregó su ficha y hay que
+   revisarlas a mano). Si no
    hubo candidatas ni novedades, decirlo en una línea.
 
 ## Qué no hace la tarea

@@ -268,7 +268,11 @@ async function main() {
       if (!d) continue;
       if (ARGS.has("--diagnostico") && !informe.muestra) informe.muestra = estructura(d);
       candidatas.push({ palabras: hits, registro: registro(d), contexto: contexto(d) });
-    } catch (e) { informe.errores.push(`${id}: ${e.message}`); }
+    } catch (e) {
+      // Sin detalle no se puede clasificar: se avisa con nombre y cierre para revisarla a mano.
+      const cierre = fecha(campo(l, "FechaCierre")).raw || "no informado";
+      informe.errores.push(`${id} «${campo(l, "Nombre")}» (candidata sin detalle, cierre ${cierre}): ${e.message}`);
+    }
   }
   informe.candidatas = candidatas.length;
   // fecha_barrido ya en el formato del dashboard (DD-MM-AAAA HH:MM, hora de Chile): la tarea
@@ -326,7 +330,7 @@ async function main() {
   }
   meta.api = { fecha: informe.fecha, peticiones, activas: informe.activas, candidatas: informe.candidatas,
     excluidas_construccion_mantencion: informe.excluidas,
-    actualizadas: informe.actualizadas, actas: informe.actas, errores: informe.errores.length,
+    actualizadas: informe.actualizadas, actas: informe.actas, errores: informe.errores.length, detalle_errores: informe.errores.slice(0, 20),
     postulaciones_detectadas: detectadas.length, novedades: novedades.slice(0, 40) };
   escribir("data/meta.json", meta);
   if (ARGS.has("--diagnostico")) escribir("data/diagnostico/api.json", { ...informe, peticiones });
