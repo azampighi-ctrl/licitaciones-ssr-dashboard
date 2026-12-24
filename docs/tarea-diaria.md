@@ -66,6 +66,8 @@ GitHub → Actions → «Barrido Mercado Público» → Run workflow.
    - **Descartar** construcción de obra, AIF, suministro, operación, mantención, servicios
      bancarios o lo que no corresponda, con un `motivo` breve.
    - En caso de duda razonable, incluir con `estado` «Revisar - Verificar Alcance».
+   - Aplicar el «Filtro de construcción e instalación» de los criterios. Si la duda es si se
+     trata de una obra, agregar además el campo `alerta` con el motivo en una frase breve.
 4. **Escribir el barrido** en `data/barridos/AAAA-MM-DD.json`:
    ```json
    {

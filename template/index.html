@@ -154,6 +154,7 @@
   .badge-avoid{ background:var(--red-bg); color:var(--red); margin-top:3px; }
   /* Welko SpA: naranja corporativo #FF6C0E */
   .badge-welko{ background:#FFE9DB; color:#B84400; font-size:10px; padding:1px 7px; }
+  .badge-obra{ background:var(--orange-bg); color:var(--orange); font-size:10px; padding:1px 7px; cursor:help; }
   .nav-item[data-tab="Equipos e Instrumentación (Welko)"] .nav-ico{ color:#FF6C0E; }
   .category-block[data-cat="Equipos e Instrumentación (Welko)"] .category-header h3 svg,
   .seccion-titulo.welko svg{ color:#FF6C0E; }
@@ -412,7 +413,7 @@ const COLUMNS = [
     key: "tender", label: "Licitación", cls: "c-nombre", sortable: true, filterable: true,
     sortVal: t => (t.nombre || "").toLowerCase(),
     filterVal: t => `${t.nombre} ${t.entidad} ${t.id}`.toLowerCase(),
-    render: t => `<a class="tender-name" href="${t.link}" target="_blank" rel="noopener" title="Abrir ficha en Mercado Público">${t.nombre}</a><div class="tender-meta">${t.entidad}</div><div class="tender-id">${t.id}${t.fdeteccion ? " · Detectada: " + t.fdeteccion : ""}${t.categoria === WELKO ? ` <span class="badge badge-welko">Welko</span>` : ""}</div>`
+    render: t => `<a class="tender-name" href="${t.link}" target="_blank" rel="noopener" title="Abrir ficha en Mercado Público">${t.nombre}</a><div class="tender-meta">${t.entidad}</div><div class="tender-id">${t.id}${t.fdeteccion ? " · Detectada: " + t.fdeteccion : ""}${t.categoria === WELKO ? ` <span class="badge badge-welko">Welko</span>` : ""}${t.alerta ? ` <span class="badge badge-obra" title="${String(t.alerta).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")}">⚠ Posible obra</span>` : ""}</div>`
   },
   {
     key: "region", label: "Región", cls: "c-angosta", sortable: true, filterable: true,
@@ -735,7 +736,7 @@ function renderMeta(){
   document.getElementById("sb-foot").textContent = `Último barrido: ${ULTIMO_BARRIDO}`;
   renderStats();
   document.getElementById("footer").innerHTML = `
-    <p>Generado automáticamente por el monitoreo diario de licitaciones de ingeniería SSR/APR y de gestión hídrica en Mercado Público. No incluye licitaciones de construcción de obra ni de Asesoría a la Inspección Fiscal (AIF).</p>
+    <p>Generado automáticamente por el monitoreo diario de licitaciones de ingeniería SSR/APR y de gestión hídrica en Mercado Público. No incluye licitaciones de construcción de obra ni de Asesoría a la Inspección Fiscal (AIF). La etiqueta «⚠ Posible obra» marca las que podrían incluir construcción: conviene verificar el alcance en las bases.</p>
     <p>Las filas resaltadas en rojo corresponden a licitaciones de la Dirección de Obras Hidráulicas (DOH) en regiones fuera del foco prioritario de Hidrogestión (Biobío, Coquimbo) — se mantienen en el listado por trazabilidad, no se excluyen automáticamente. Las de otros mandantes en esas regiones se muestran sin advertencia. La advertencia no aplica a las licitaciones de Welko.</p>
     <p>El nivel de interés/prioridad de cada licitación es un criterio del equipo y no se incluye en este dashboard.</p>
   `;

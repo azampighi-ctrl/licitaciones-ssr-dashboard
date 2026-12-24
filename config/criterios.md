@@ -170,9 +170,28 @@ o «Diseño construcción servicio APR»):
 - factibilidad
 - prefactibilidad
 
+## Filtro de construcción e instalación
+
+Hidrogestión y Welko **no construyen obras ni instalan sistemas grandes**. Antes de incluir una
+candidata, Claude revisa la descripción y los ítems de la ficha, no solo el nombre:
+
+1. **Se descarta** si es construcción, ejecución de obra o instalación de un sistema de gran
+   escala (redes, estanques, plantas, impulsiones, pozos, SSR completos). En las fichas de la
+   DOH lo indica el ítem: «Licitación Pública de **Obra**» es construcción y «Licitación Pública
+   de **Consultoria**» es diseño o estudio. Ese ítem manda aunque el rubro diga «Consultoria /
+   Planificación y Factibilidad» o el nombre solo diga «Mejoramiento SSR…».
+2. **Se incluye sin alerta** si el objeto es claramente un diseño, estudio o consultoría, aunque
+   el rubro de la ficha diga «Construcción de obras civiles», o si es compra, calibración o
+   instalación menor de equipos de medición.
+3. **Si hay duda, se incluye con alerta:** `estado` «Revisar - Verificar Alcance» y el campo
+   `alerta` con el motivo en una frase breve. El dashboard muestra «⚠ Posible obra» junto al
+   nombre. Casos típicos: habilitación de pozos con equipamiento, piezómetros o redes de
+   monitoreo con rubro de obras civiles, estudio y construcción en una misma licitación.
+
 ## Qué se descarta
 
-- Construcción o ejecución de obras, aunque mencionen SSR/APR (excepto pozos o piezómetros
+- Construcción, ejecución de obras o instalación de sistemas grandes, aunque mencionen SSR/APR
+  (ver «Filtro de construcción e instalación»; excepto pozos o piezómetros
   que formen parte de un estudio hidrogeológico). La mayoría ya se excluye automáticamente por
   nombre (sección anterior); Claude descarta las que el nombre no delata, como «Mejoramiento
   sistema APR…» cuando la descripción muestra que es obra.

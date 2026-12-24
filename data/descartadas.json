@@ -958,5 +958,25 @@
   "nombre": "SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD",
   "motivo": "Distribución de agua potable; suministro. La API no entregó la ficha; descartada por el nombre.",
   "fecha": "24-12-2026"
+ },
+ "1966-16-O126": {
+  "nombre": "Mejoramiento Integral Sistema Sanitario Rural de Cuya, comuna de Camarones",
+  "motivo": "Licitación pública de obra de la DOH según el ítem de la ficha; construcción, no diseño.",
+  "fecha": "24-12-2026"
+ },
+ "1148-42-O126": {
+  "nombre": "MEJORAMIENTO SSR CABURGUA BAJO, COMUNA DE PUCÓN",
+  "motivo": "Licitación pública de obra de la DOH según el ítem de la ficha; construcción, no diseño.",
+  "fecha": "24-12-2026"
+ },
+ "1506-53-O126": {
+  "nombre": "Mejoramiento Sistema Agua Potable Rural SSR Mariposas, San Clemente",
+  "motivo": "Licitación pública de obra de la DOH según el ítem de la ficha; construcción, no diseño.",
+  "fecha": "24-12-2026"
+ },
+ "1507-39-O126": {
+  "nombre": "Mejoramiento y Ampliación del SSR de Millantú, Comuna de Los Ángeles",
+  "motivo": "Licitación pública de obra de la DOH según el ítem de la ficha; construcción, no diseño.",
+  "fecha": "24-12-2026"
  }
 }

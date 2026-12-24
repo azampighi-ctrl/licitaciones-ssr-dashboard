@@ -63,6 +63,17 @@ function main() {
     const g = c.fecha_barrido || String(c.generado || "").replace(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}).*$/, "$3-$2-$1 $4:$5");
     if (/^\d{2}-\d{2}-\d{4} \d{2}:\d{2}$/.test(g)) b.fecha_barrido = g;
   }
+  // Respaldo del filtro de construcción: si la ficha trae indicios de obra, el nombre no indica
+  // diseño ni estudio y la tarea no anotó «alerta», se agrega una para que el equipo lo verifique.
+  if (cand && fs.existsSync(cand)) {
+    const ctx = new Map((JSON.parse(fs.readFileSync(cand, "utf8")).candidatas || []).map((c) => [c.registro.id, c.contexto || {}]));
+    for (const r of b.nuevas || []) {
+      const items = ((ctx.get(r.id) || {}).items || []).join(" ");
+      if (r.alerta || !/Licitaci[oó]n P[uú]blica de Obra|obras civiles/i.test(items) || /dise[ñn]o|estudio|consultor[ií]a/i.test(r.nombre)) continue;
+      r.alerta = "La ficha trae indicios de obra: verificar el alcance en las bases.";
+      console.warn(`  ${r.id}: indicios de obra sin alerta, se agrega`);
+    }
+  }
   const datos = JSON.parse(fs.readFileSync(ARCH, "utf8"));
   const porId = new Map(datos.map((t) => [t.id, t]));
   const hoy = (b.fecha_barrido || "").slice(0, 10);
