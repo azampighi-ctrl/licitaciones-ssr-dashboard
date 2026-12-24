@@ -1,18 +1,20 @@
 {
  "fecha_barrido": "11-12-2026 08:19",
  "api": {
-  "fecha": "2026-12-24T10:34:08",
-  "peticiones": 100,
-  "activas": 3800,
+  "fecha": "2026-12-24T10:40:57",
+  "peticiones": 54,
+  "activas": 3803,
   "candidatas": 47,
   "excluidas_construccion_mantencion": 32,
-  "actualizadas": 1,
+  "actualizadas": 0,
   "actas": 0,
   "errores": 2,
+  "detalle_errores": [
+   "1051425-71-LE26 «SERV. LIMPIEZAS DE FOSAS CÁMARAS Y ALCANTARILLADO» (candidata sin detalle, cierre 06-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
+   "582-18-LE26 «SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD» (candidata sin detalle, cierre 28-12-2026 15:01): API 500: String or binary data would be truncated.\r\nThe statement has been terminated."
+  ],
   "postulaciones_detectadas": 0,
-  "novedades": [
-   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: estado Publicada → Cerrada."
-  ]
+  "novedades": []
  },
  "ultimo_resumen": {
   "nuevas": 4,

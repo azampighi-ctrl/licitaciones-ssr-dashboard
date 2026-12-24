@@ -1,11 +1,14 @@
 {
- "fecha": "2026-11-24T17:26:30",
- "activas": 4736,
- "candidatas": 2,
- "excluidas": 25,
- "actualizadas": 1,
+ "fecha": "2026-12-24T10:40:57",
+ "activas": 3803,
+ "candidatas": 47,
+ "excluidas": 32,
+ "actualizadas": 0,
  "actas": 0,
- "errores": [],
+ "errores": [
+  "1051425-71-LE26 «SERV. LIMPIEZAS DE FOSAS CÁMARAS Y ALCANTARILLADO» (candidata sin detalle, cierre 06-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
+  "582-18-LE26 «SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD» (candidata sin detalle, cierre 28-12-2026 15:01): API 500: String or binary data would be truncated.\r\nThe statement has been terminated."
+ ],
  "muestra": {
   "CodigoExterno": "string",
   "Nombre": "string",
@@ -59,14 +62,14 @@
    "FechaVisitaTerreno": "null",
    "FechaEntregaAntecedentes": "null"
   },
-  "UnidadTiempoEvaluacion": "null",
+  "UnidadTiempoEvaluacion": "number",
   "DireccionVisita": "string",
   "DireccionEntrega": "string",
-  "Estimacion": "number",
+  "Estimacion": "null",
   "FuenteFinanciamiento": "string",
   "VisibilidadMonto": "number",
-  "MontoEstimado": "number",
-  "Tiempo": "string",
+  "MontoEstimado": "null",
+  "Tiempo": "null",
   "UnidadTiempo": "string",
   "Modalidad": "number",
   "TipoPago": "string",
@@ -107,5 +110,5 @@
    ]
   }
  },
- "peticiones": 68
+ "peticiones": 54
 }
