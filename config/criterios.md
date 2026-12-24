@@ -16,7 +16,7 @@ asigna según el objeto principal de la licitación:
 | Estudios Hidrogeológicos | Estudios hidrogeológicos y geofísicos, prospección de aguas subterráneas, construcción de pozos o piezómetros asociada a un estudio, redes de monitoreo |
 | Gestión Hídrica | Planes y estrategias de gestión hídrica, estudios de cuencas, balances hídricos, modelación hidrológica e hidráulica |
 | Aguas Lluvias | Diseños, estudios, ingeniería y planes maestros de evacuación y drenaje de aguas lluvias: colectores, redes urbanas, diseños de pavimentación con sistema de aguas lluvias. No incluye obras ni mantención |
-| Equipos e Instrumentación (Welko) | Compra, arriendo, instalación, calibración o servicio de **equipos de medición e instrumentación hídrica y ambiental**: caudalímetros, medidores y transmisores de nivel y presión, sondas multiparamétricas y sensores de calidad de agua (pH, oxígeno disuelto, turbidez, conductividad, cloro), sensores y redes hidrométricas, estaciones meteorológicas o fluviométricas, telemetría y automatización (incluida la de APR/SSR), dataloggers, pluviómetros, **monitoreo de extracciones efectivas (DGA)** y habilitación de pozos con equipamiento. Oportunidades para Welko SpA (welko.cl) |
+| Equipos e Instrumentación (Welko) | Compra, arriendo, instalación, calibración o servicio de **equipos de medición e instrumentación hídrica y ambiental**: caudalímetros, medidores y transmisores de nivel y presión, sondas multiparamétricas y sensores de calidad de agua (pH, oxígeno disuelto, turbidez, conductividad, cloro), sensores y redes hidrométricas, estaciones meteorológicas o fluviométricas, telemetría y automatización (incluida la de APR/SSR), dataloggers, pluviómetros, **monitoreo de extracciones efectivas (DGA)** y habilitación de pozos solo si la ficha menciona equipos de medición. Oportunidades para Welko SpA (welko.cl) |
 
 ## Palabras clave de búsqueda
 
@@ -183,10 +183,13 @@ candidata, Claude revisa la descripción y los ítems de la ficha, no solo el no
 2. **Se incluye sin alerta** si el objeto es claramente un diseño, estudio o consultoría, aunque
    el rubro de la ficha diga «Construcción de obras civiles», o si es compra, calibración o
    instalación menor de equipos de medición.
-3. **Si hay duda, se incluye con alerta:** `estado` «Revisar - Verificar Alcance» y el campo
+3. **Pozos, sondajes y piezómetros:** su construcción, perforación o habilitación solo interesa
+   si la ficha menciona un estudio asociado (hidrogeológico, geofísico u otro). Si no lo menciona,
+   se descarta directamente, sin alerta. Se exceptúa para Welko la que incluya equipos de medición.
+4. **Si hay duda, se incluye con alerta:** `estado` «Revisar - Verificar Alcance» y el campo
    `alerta` con el motivo en una frase breve. El dashboard muestra «⚠ Posible obra» junto al
-   nombre. Casos típicos: habilitación de pozos con equipamiento, piezómetros o redes de
-   monitoreo con rubro de obras civiles, estudio y construcción en una misma licitación.
+   nombre. Casos típicos: redes de monitoreo con rubro de obras civiles cuya
+   ficha no aclara el alcance, estudio y construcción en una misma licitación.
 
 ## Qué se descarta
 

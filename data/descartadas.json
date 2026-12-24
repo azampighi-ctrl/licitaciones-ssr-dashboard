@@ -978,5 +978,20 @@
   "nombre": "Mejoramiento y Ampliación del SSR de Millantú, Comuna de Los Ángeles",
   "motivo": "Licitación pública de obra de la DOH según el ítem de la ficha; construcción, no diseño.",
   "fecha": "24-12-2026"
+ },
+ "1469-426-LP26": {
+  "nombre": "PERFORACIÓN DE POZO PROFUNDO PARA SSR EN ANGOL",
+  "motivo": "Perforación y habilitación de pozo profundo sin estudio asociado; obra.",
+  "fecha": "24-12-2026"
+ },
+ "889-13-LP26": {
+  "nombre": "Construcción 3 Piezómetros U Esperanza y T Fuego",
+  "motivo": "Construcción de piezómetros sin estudio asociado; obra.",
+  "fecha": "24-12-2026"
+ },
+ "739231-23-LP26": {
+  "nombre": "HABILITACIÓN POZO PROFUNDO VILLA EL LAGO",
+  "motivo": "Habilitación de pozo profundo sin estudio asociado ni equipos de medición en la ficha; obra.",
+  "fecha": "24-12-2026"
  }
 }
