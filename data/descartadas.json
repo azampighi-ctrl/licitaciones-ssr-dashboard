@@ -768,5 +768,195 @@
   "nombre": "Ps 95003 cc 40 - Servicio de suministro e instalación de UPS de 2 kVA para el sistema de impulsión de agua e hidropack",
   "motivo": "Suministro e instalación de una UPS para la sala de bombas de un edificio universitario; no es ingeniería, estudio ni equipo de medición.",
   "fecha": "11-12-2026"
+ },
+ "1043046-10-LR26": {
+  "nombre": "SERVICIO ENTREGA AGUA POTABLE PROV. DIGUILLIN",
+  "motivo": "Entrega de agua potable en camiones aljibe; suministro.",
+  "fecha": "24-12-2026"
+ },
+ "1052836-11-LP26": {
+  "nombre": "SERV. DISTRIB. AGUA POTABLE SAN NICOLÁS 2027",
+  "motivo": "Distribución de agua potable en camiones aljibe; suministro.",
+  "fecha": "24-12-2026"
+ },
+ "1171317-118-LR26": {
+  "nombre": "AMPLIACIÓN SANEAMIENTO SANITARIO SECTOR MONTERRICO CHILLÁN 2° LLAMADO",
+  "motivo": "Obra de extensión de redes de agua potable y alcantarillado.",
+  "fecha": "24-12-2026"
+ },
+ "1437-36-CO26": {
+  "nombre": "Mejoramiento Sistemas de APR comuna de Llanquihue",
+  "motivo": "Ejecución de obras: grupo electrógeno y estanques de petróleo para APR.",
+  "fecha": "24-12-2026"
+ },
+ "1437-37-CO26": {
+  "nombre": "Soluciones Alcantarillado Línea Solar",
+  "motivo": "Construcción de soluciones individuales de alcantarillado; obra.",
+  "fecha": "24-12-2026"
+ },
+ "1507-37-O126": {
+  "nombre": "MEJ. Y AMPL. SSR VILLUCURA, SANTA BÁRBARA",
+  "motivo": "Construcción de las obras del SSR Villucura según la descripción; obra.",
+  "fecha": "24-12-2026"
+ },
+ "1782-26-LE26": {
+  "nombre": "ESTUDIO PREFACTIBILIDAD MACROURBANIZACION LA NEGRA",
+  "motivo": "Prefactibilidad de una macrourbanización; la ficha no menciona agua, saneamiento ni aguas lluvias.",
+  "fecha": "24-12-2026"
+ },
+ "2405-182-LP26": {
+  "nombre": "CONEXIONADO A SISTEMA DE ALCANTARILLADO CALETA CHANAVAYITA CÓDIGO 1101250701-B",
+  "motivo": "Conexionado al sistema de alcantarillado de Caleta Chanavayita; obra.",
+  "fecha": "24-12-2026"
+ },
+ "2490-126-LE26": {
+  "nombre": "“HABILITACIÓN Y PUESTA EN MARCHA DEL SISTEMA DE CAPTACIÓN E IMPULSIÓN DE AGUA PARA RIEGO EN BOCATOMA VITACURA”",
+  "motivo": "Obras de reparación y puesta en marcha de captación e impulsión para riego.",
+  "fecha": "24-12-2026"
+ },
+ "2713-228-LR26": {
+  "nombre": "Ampliación Alcantarillado Costanera Condell",
+  "motivo": "Ejecución de obras de ampliación de alcantarillado.",
+  "fecha": "24-12-2026"
+ },
+ "2770-196-LR26": {
+  "nombre": "RENOVACIÓN REDES AGUA POTABLE PLAN DE DESARROLLO SMAPA",
+  "motivo": "Obras de renovación de redes de agua potable.",
+  "fecha": "24-12-2026"
+ },
+ "2817-90-LP26": {
+  "nombre": "EXTENSIÓN COLECTOR Y MATRIZ DE AGUA POTABLE",
+  "motivo": "Extensión de colector y matriz de agua potable; obra.",
+  "fecha": "24-12-2026"
+ },
+ "2827-119-LP26": {
+  "nombre": "HABILITACION COLECTORES AGUAS LLUVIAS CONSTITUCION",
+  "motivo": "Trabajos de habilitación de colectores de aguas lluvias; obra.",
+  "fecha": "24-12-2026"
+ },
+ "3020-22-LP26": {
+  "nombre": "EXTENSION RED DE ALCANTARILLADO AGUAS SERVIDAS CAMPAMENTO ESCUELA VIEJA LOTA",
+  "motivo": "Construcción de colector y uniones domiciliarias; obra.",
+  "fecha": "24-12-2026"
+ },
+ "3442-10-LE26": {
+  "nombre": "SUMINISTRO DE AGUA POTABLE COMUNA DE VICHUQUÉN",
+  "motivo": "Suministro de agua potable para distribución en camiones aljibe.",
+  "fecha": "24-12-2026"
+ },
+ "3477-115-LP26": {
+  "nombre": "“ADQUISICIÓN DE GRUPOS ELECTRÓGENOS PARA APRS DE L",
+  "motivo": "Compra de grupos electrógenos para APR; no es equipo de medición.",
+  "fecha": "24-12-2026"
+ },
+ "3762-42-LE26": {
+  "nombre": "CONTRATO DE SUMINISTRO DE AGUA POTABLE EN CAMIONES",
+  "motivo": "Suministro de agua potable para camiones aljibe municipales.",
+  "fecha": "24-12-2026"
+ },
+ "3801-38-LP26": {
+  "nombre": "SOLUCIÓN  AGUA POTABLE CERRO EL PADRE PONIENTE",
+  "motivo": "Construcción de soluciones individuales de agua potable; obra.",
+  "fecha": "24-12-2026"
+ },
+ "3880-89-LE26": {
+  "nombre": "ADQUISICION DE AGUA POTABLE ZONAS REZAGADAS",
+  "motivo": "Compra de agua potable; suministro.",
+  "fecha": "24-12-2026"
+ },
+ "3889-57-LP26": {
+  "nombre": "HAB. ESTANQUE ELEVADO METÁLICO 25M3 SSR SAN JOSÉ DE PEÑUELAS”.",
+  "motivo": "Ejecución de estanque elevado para SSR; obra.",
+  "fecha": "24-12-2026"
+ },
+ "3902-49-LE26": {
+  "nombre": "Sum. Agua Potable Granel Consumo Humano Bulnes",
+  "motivo": "Suministro de agua potable a granel mediante extracción con tarjeta; suministro.",
+  "fecha": "24-12-2026"
+ },
+ "4116-25-LE26": {
+  "nombre": "SISTEMA FILTRACIÓN Y DOSIFICACION SSR RARI RUCA",
+  "motivo": "Suministro, obra civil y montaje de sistema de filtración y dosificación; no es equipo de medición.",
+  "fecha": "24-12-2026"
+ },
+ "4301-84-LE26": {
+  "nombre": "Señalética Borde Humedal Urbano La Laguna y Estero",
+  "motivo": "Señalética para el borde de un humedal.",
+  "fecha": "24-12-2026"
+ },
+ "4575-22-LP26": {
+  "nombre": "ABASTOS INDIVIDUALES DE AGUA POTABLE PINTO",
+  "motivo": "Construcción de 12 pozos para abastos individuales, sin estudio asociado; obra.",
+  "fecha": "24-12-2026"
+ },
+ "4575-23-LP26": {
+  "nombre": "Abastos Agua Potable Las Vegas II - El Ciruelito",
+  "motivo": "Construcción de 13 pozos para abastos individuales, sin estudio asociado; obra.",
+  "fecha": "24-12-2026"
+ },
+ "5153-34-LE26": {
+  "nombre": "ADQUISICION DE MEZCLADORES DE AIRE OXIGENO CON DOBLE FLUJOMETRO INTEGRADO",
+  "motivo": "Equipamiento médico (mezcladores de aire y oxígeno).",
+  "fecha": "24-12-2026"
+ },
+ "5586-207-LE26": {
+  "nombre": "PROVISIÓN E INSTALACIÓN DE SISTEMA DE BOMBEO AGUA POTABLE - MEHUIN",
+  "motivo": "Provisión e instalación de sistema de bombeo; no es equipo de medición.",
+  "fecha": "24-12-2026"
+ },
+ "5702-22-LP26": {
+  "nombre": "SISTEMA DE IMPULSION DE AGUA POTABLE DEL C.P.A.",
+  "motivo": "Mantención y operación de sistemas de impulsión de un recinto penitenciario.",
+  "fecha": "24-12-2026"
+ },
+ "730913-1-L126": {
+  "nombre": "SUMINISTRO DE BIDONES DE AGUA PURIFICADA ENTREGA DE DISPENSADORES EN COMODATO Y ARRIENDO MENSUAL DE DISPENSADOR CONECTADO A LA RED DE AGUA POTABLE PARA EL JUZGADO DE FAMILIA DE PUENTE ALTO",
+  "motivo": "Suministro de bidones de agua y dispensadores.",
+  "fecha": "24-12-2026"
+ },
+ "739231-25-LP26": {
+  "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VALPARAISO – PÉREZ ROSALES COMUNA DE PUERTO OCTAY",
+  "motivo": "Reposición de red de agua potable; obra.",
+  "fecha": "24-12-2026"
+ },
+ "739231-26-LP26": {
+  "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR VILLA O´HIGGINS COMUNA DE PUERTO OCTAY",
+  "motivo": "Reposición de red de agua potable; obra.",
+  "fecha": "24-12-2026"
+ },
+ "739231-27-LP26": {
+  "nombre": "REPOSICIÓN RED DE AGUA POTABLE SECTOR CRUCE CENTINELA – CALLE GERMAN WULF",
+  "motivo": "Reposición de red de agua potable; obra.",
+  "fecha": "24-12-2026"
+ },
+ "938614-58-LP26": {
+  "nombre": "ZBRM SER. REEP. Y MANT. SISTEMA IMPULSION DE AGUA",
+  "motivo": "Mantención y reparación de sistemas de impulsión de agua.",
+  "fecha": "24-12-2026"
+ },
+ "953-25-LE26": {
+  "nombre": "Serv. Distr. Agua Potable en camión Aljibe",
+  "motivo": "Distribución de agua potable en camiones aljibe; suministro.",
+  "fecha": "24-12-2026"
+ },
+ "966131-94-LP26": {
+  "nombre": "MEJORAMIENTO SISTEMA DE ALCANTARILLADO Y AGUAS SUPERFICIALES PESCADERÍA FERIA YUMBEL",
+  "motivo": "Mejoramiento de alcantarillado y aguas superficiales de una feria; obra.",
+  "fecha": "24-12-2026"
+ },
+ "998-50-LE26": {
+  "nombre": "SERVICIO LIMPIEZA ESTANQUES Y SUM. AGUA POTABLE",
+  "motivo": "Limpieza de estanques y suministro de agua potable para plazas de pesaje.",
+  "fecha": "24-12-2026"
+ },
+ "1051425-71-LE26": {
+  "nombre": "SERV. LIMPIEZAS DE FOSAS CÁMARAS Y ALCANTARILLADO",
+  "motivo": "Servicio de limpieza de fosas y alcantarillado. La API no entregó la ficha; descartada por el nombre.",
+  "fecha": "24-12-2026"
+ },
+ "582-18-LE26": {
+  "nombre": "SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD",
+  "motivo": "Distribución de agua potable; suministro. La API no entregó la ficha; descartada por el nombre.",
+  "fecha": "24-12-2026"
  }
 }
