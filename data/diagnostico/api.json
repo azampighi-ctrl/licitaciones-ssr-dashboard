@@ -1,14 +1,11 @@
 {
- "fecha": "2026-12-24T10:40:57",
- "activas": 3803,
- "candidatas": 47,
+ "fecha": "2026-12-24T10:49:56",
+ "activas": 3811,
+ "candidatas": 0,
  "excluidas": 32,
  "actualizadas": 0,
  "actas": 0,
- "errores": [
-  "1051425-71-LE26 «SERV. LIMPIEZAS DE FOSAS CÁMARAS Y ALCANTARILLADO» (candidata sin detalle, cierre 06-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
-  "582-18-LE26 «SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD» (candidata sin detalle, cierre 28-12-2026 15:01): API 500: String or binary data would be truncated.\r\nThe statement has been terminated."
- ],
+ "errores": [],
  "muestra": {
   "CodigoExterno": "string",
   "Nombre": "string",
@@ -110,5 +107,5 @@
    ]
   }
  },
- "peticiones": 54
+ "peticiones": 56
 }
