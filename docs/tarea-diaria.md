@@ -10,7 +10,7 @@ El barrido corre completo en la nube, en dos partes:
 Ninguna de las dos necesita un computador encendido. GitHub programa en hora UTC, por lo que
 la Action tiene dos disparos (10:00 y 11:00 UTC) y corre solo en el que cae a las 07:00 de
 Chile, en horario de verano y de invierno. GitHub no garantiza la hora de los disparos
-programados: entre el 12 y el 23-12-2026 llegaron con 5 a 15 horas de atraso y ningún día se
+programados: entre el 12 y el 23-12-2026 llegaron con 5 a 21 horas de atraso y ningún día se
 clasificó. Por eso, si a las 07:30 falta el archivo del día, la tarea de Claude lanza la Action
 (paso 2). Un disparo atrasado que llegue después no repite el barrido.
 
