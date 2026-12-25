@@ -1,0 +1,49 @@
+{
+ "generado": "2026-12-25T07:32:33",
+ "fecha_barrido": "25-12-2026 07:32",
+ "candidatas": [
+  {
+   "palabras": [
+    "SSR",
+    "factibilidad",
+    "prefactibilidad"
+   ],
+   "registro": {
+    "id": "4023-42-LE26",
+    "nombre": "ESTUDIO PREFACTIBILIDAD Y FACTIBILIDAD SSR SAXAMAR",
+    "entidad": "ILUSTRE MUNICIPALIDAD DE PUTRE - Secoplac",
+    "region": "Arica y Parinacota",
+    "comuna": "Putre",
+    "fpub": "24-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4023-42-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-01-2027 18:41",
+    "fcierre_iso": "2027-01-14T18:41:00",
+    "finicio_preguntas_raw": "24-12-2026 18:31",
+    "finicio_preguntas_iso": "2026-12-24T18:31:00",
+    "ffinal_preguntas_raw": "05-01-2027 23:59",
+    "ffinal_preguntas_iso": "2027-01-05T23:59:00",
+    "frespuestas_raw": "07-01-2027 23:59",
+    "frespuestas_iso": "2027-01-07T23:59:00",
+    "fapertura_tecnica_raw": "14-01-2027 18:42",
+    "fapertura_tecnica_iso": "2027-01-14T18:42:00",
+    "fapertura_economica_raw": "14-01-2027 18:42",
+    "fapertura_economica_iso": "2027-01-14T18:42:00",
+    "fadjudicacion_raw": "28-01-2027 18:42",
+    "fadjudicacion_iso": "2027-01-28T18:42:00"
+   },
+   "contexto": {
+    "descripcion": "Contratar una consultoría especializada para desarrollar los estudios de prefactibilidad y factibilidad del Servicio Sanitario Rural de Saxamar, comuna de Putre, considerando los estudios técnicos, económicos, sociales, legales y ambientales necesarios para determinar la alternativa de solución de abastecimiento de agua potable más conveniente y consolidar el expediente requerido para la postulación a la etapa de diseño ante el Sistema Nacional de Inversiones SNI, conforme a los Requisitos de Información Sectorial RIS y la metodología vigente de formulación y evaluación de proyectos de Agua Potable Rural.",
+    "tipo": "LE",
+    "items": [
+     "Servicios profesionales, administrativos y consultorías de gestión empresarial / Consultorías o asesorías en gestión empresarial / Gestión de proyectos · Estudios de factibilidad · 1 Servicio según TTR"
+    ],
+    "fuente_financiamiento": "FNDR"
+   }
+  }
+ ]
+}

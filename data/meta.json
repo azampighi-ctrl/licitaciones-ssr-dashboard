@@ -1,17 +1,20 @@
 {
  "fecha_barrido": "24-12-2026 10:54",
  "api": {
-  "fecha": "2026-12-24T10:54:43",
-  "peticiones": 50,
-  "activas": 3814,
-  "candidatas": 0,
-  "excluidas_construccion_mantencion": 32,
-  "actualizadas": 0,
+  "fecha": "2026-12-25T07:32:33",
+  "peticiones": 54,
+  "activas": 3783,
+  "candidatas": 1,
+  "excluidas_construccion_mantencion": 30,
+  "actualizadas": 2,
   "actas": 0,
   "errores": 0,
   "detalle_errores": [],
   "postulaciones_detectadas": 0,
-  "novedades": []
+  "novedades": [
+   "889-14-LP26 «Estudio geofísico y Construcción 3 Piezómetros»: estado Publicada → Revocada.",
+   "3842-45-LE26 «EQUIPAMIENTOS SSR 2026 COMUNA DE PUNITAQUI»: estado Publicada → Cerrada."
+  ]
  },
  "ultimo_resumen": {
   "nuevas": 0,
