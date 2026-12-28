@@ -1,0 +1,30 @@
+name: Consulta puntual Mercado Público
+# Consulta de una sola vez; no toca data/ ni el barrido diario. Deja el resultado en la rama consulta-puntual.
+on:
+  workflow_dispatch:
+    inputs:
+      organismo: { description: "Nombre del organismo", default: "municipalidad de providencia" }
+      desde: { description: "Desde (AAAA-MM-DD)", default: "2026-10-28" }
+      hasta: { description: "Hasta (AAAA-MM-DD)", default: "2026-12-28" }
+      texto: { description: "Texto a buscar (alternativas con |)", default: "aviaci|bicentenario|fuente" }
+permissions:
+  contents: write
+concurrency:
+  group: consulta-puntual
+jobs:
+  consulta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Consultar
+        env:
+          MP_TICKET: ${{ secrets.MP_TICKET }}
+        run: node scripts/consulta_puntual.js --organismo "${{ inputs.organismo }}" --desde "${{ inputs.desde }}" --hasta "${{ inputs.hasta }}" --texto "${{ inputs.texto }}" --salida consultas/resultado.json
+      - name: Guardar en rama aparte
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b consulta-puntual; git add -f consultas/resultado.json
+          git commit -m "Consulta puntual $(date -u +%F)"; git push -f origin consulta-puntual
