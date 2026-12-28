@@ -1,8 +1,8 @@
 {
- "fecha_barrido": "27-12-2026 07:32",
+ "fecha_barrido": "28-12-2026 07:32",
  "api": {
-  "fecha": "2026-12-27T07:32:33",
-  "peticiones": 64,
+  "fecha": "2026-12-28T07:32:29",
+  "peticiones": 62,
   "activas": 3792,
   "candidatas": 0,
   "excluidas_construccion_mantencion": 30,
