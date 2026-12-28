@@ -1,0 +1,37 @@
+name: Base de licitaciones activas
+# Después de cada barrido, guarda TODAS las licitaciones activas en una base SQLite (un archivo
+# adjunto a la Release «base-licitaciones»). Es independiente del barrido y del dashboard:
+# no modifica data/ ni el repositorio.
+on:
+  workflow_run:
+    workflows: ["Barrido Mercado Público"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: base-activas
+  cancel-in-progress: false
+jobs:
+  base:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MP_TICKET: ${{ secrets.MP_TICKET }}
+      TAG: base-licitaciones
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar la base actual (si existe)
+        run: |
+          gh release download "$TAG" --pattern licitaciones.db --dir . || echo "Aún no hay base, se crea una nueva"
+      - name: Actualizar la base con el listado de activas
+        run: python3 scripts/base_activas.py --db licitaciones.db
+      - name: Publicar la base
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Base de licitaciones activas" --target main \
+              --notes "Base SQLite (licitaciones.db) con todas las licitaciones activas de Mercado Público. Se actualiza en cada corrida del barrido."
+          fi
+          gh release upload "$TAG" licitaciones.db --clobber
