@@ -993,5 +993,25 @@
   "nombre": "HABILITACIÓN POZO PROFUNDO VILLA EL LAGO",
   "motivo": "Habilitación de pozo profundo sin estudio asociado ni equipos de medición en la ficha; obra.",
   "fecha": "24-12-2026"
+ },
+ "3085-100-L126": {
+  "nombre": "CAMBIO REVESTIMIENTO, CAÑERÍA DE ALCANTARILLADO Y REMODELACIÓN DE BAÑO EN VIVIENDA FISCAL.",
+  "motivo": "Remodelación de baño y cambio de cañería en vivienda fiscal: obra menor de edificación, fuera de foco.",
+  "fecha": "29-12-2026"
+ },
+ "4575-24-LP26": {
+  "nombre": "POZOS DE AGUA POTABLE LA MONTAÑA-LOS PEDERNALES",
+  "motivo": "Construcción de 13 pozos profundos para familias, sin estudio asociado: obra.",
+  "fecha": "29-12-2026"
+ },
+ "4920-19-LE26": {
+  "nombre": "EXTENSIÓN RED DE ALCANTARILLADO PASAJE 23 DE NOVIEMBRE COMUNA DE ROMERAL",
+  "motivo": "Construcción de extensión de red de alcantarillado (rubro obras civiles): obra.",
+  "fecha": "29-12-2026"
+ },
+ "4988-45-LE26": {
+  "nombre": "RED DE ALCANTARILLADO Y AGUA POTABLE PASAJE SIN NOMBRE",
+  "motivo": "Obra de alcantarillado y agua potable de 100 m (rubro construcción de obras civiles): obra.",
+  "fecha": "29-12-2026"
  }
 }
