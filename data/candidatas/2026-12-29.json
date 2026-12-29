@@ -1,0 +1,253 @@
+{
+ "generado": "2026-12-29T07:32:33",
+ "fecha_barrido": "29-12-2026 07:32",
+ "candidatas": [
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "3085-100-L126",
+    "nombre": "CAMBIO REVESTIMIENTO, CAÑERÍA DE ALCANTARILLADO Y REMODELACIÓN DE BAÑO EN VIVIENDA FISCAL.",
+    "entidad": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA - DEPTO. DE BIENESTAR SOCIAL (T)",
+    "region": "Biobío",
+    "comuna": "Talcahuano",
+    "fpub": "28-12-2026",
+    "monto_raw": "$5.800.000",
+    "monto_num": 5800000,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3085-100-L126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "04-01-2027 15:01",
+    "fcierre_iso": "2027-01-04T15:01:00",
+    "finicio_preguntas_raw": "28-12-2026 09:25",
+    "finicio_preguntas_iso": "2026-12-28T09:25:00",
+    "ffinal_preguntas_raw": "30-12-2026 17:57",
+    "ffinal_preguntas_iso": "2026-12-30T17:57:00",
+    "frespuestas_raw": "31-12-2026 17:58",
+    "frespuestas_iso": "2026-12-31T17:58:00",
+    "fapertura_tecnica_raw": "04-01-2027 15:57",
+    "fapertura_tecnica_iso": "2027-01-04T15:57:00",
+    "fapertura_economica_raw": "04-01-2027 15:57",
+    "fapertura_economica_iso": "2027-01-04T15:57:00",
+    "fadjudicacion_raw": "03-02-2027 12:57",
+    "fadjudicacion_iso": "2027-02-03T12:57:00"
+   },
+   "contexto": {
+    "descripcion": "CAMBIO REVESTIMIENTO, CAÑERÍA DE ALCANTARILLADO Y REMODELACIÓN DE BAÑO EN VIVIENDA FISCAL.",
+    "tipo": "L1",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · CAMBIO REVESTIMIENTO, CAÑERÍA DE ALCANTARILLADO Y REMODELACIÓN DE BAÑO EN VIVIENDA FISCAL."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "4575-24-LP26",
+    "nombre": "POZOS DE AGUA POTABLE LA MONTAÑA-LOS PEDERNALES",
+    "entidad": "I MUNICIPALIDAD DE PINTO - SECPLAN",
+    "region": "Ñuble",
+    "comuna": "Pinto",
+    "fpub": "28-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4575-24-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-01-2027 12:00",
+    "fcierre_iso": "2027-01-29T12:00:00",
+    "finicio_preguntas_raw": "28-12-2026 18:01",
+    "finicio_preguntas_iso": "2026-12-28T18:01:00",
+    "ffinal_preguntas_raw": "08-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-08T12:00:00",
+    "frespuestas_raw": "13-01-2027 16:00",
+    "frespuestas_iso": "2027-01-13T16:00:00",
+    "fapertura_tecnica_raw": "29-01-2027 12:01",
+    "fapertura_tecnica_iso": "2027-01-29T12:01:00",
+    "fapertura_economica_raw": "29-01-2027 12:01",
+    "fapertura_economica_iso": "2027-01-29T12:01:00",
+    "fadjudicacion_raw": "17-02-2027 16:00",
+    "fadjudicacion_iso": "2027-02-17T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "Dotar de agua potable a 13 familias de los sectores La Montaña y Los Pedernales.",
+    "tipo": "LP",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · El proyecto contempla la construcción de 13 pozos profundos para las familias de los sectores La Montaña – Los Pedernales."
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "4920-19-LE26",
+    "nombre": "EXTENSIÓN RED DE ALCANTARILLADO PASAJE 23 DE NOVIEMBRE COMUNA DE ROMERAL",
+    "entidad": "I.MUNICIPALIDAD DE ROMERAL - Direccion de Obras Municipales",
+    "region": "Maule",
+    "comuna": "Romeral",
+    "fpub": "28-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4920-19-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "25-01-2027 15:10",
+    "fcierre_iso": "2027-01-25T15:10:00",
+    "finicio_preguntas_raw": "28-12-2026 10:01",
+    "finicio_preguntas_iso": "2026-12-28T10:01:00",
+    "ffinal_preguntas_raw": "11-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-11T12:00:00",
+    "frespuestas_raw": "18-01-2027 18:00",
+    "frespuestas_iso": "2027-01-18T18:00:00",
+    "fapertura_tecnica_raw": "25-01-2027 15:11",
+    "fapertura_tecnica_iso": "2027-01-25T15:11:00",
+    "fapertura_economica_raw": "28-01-2027 18:00",
+    "fapertura_economica_iso": "2027-01-28T18:00:00",
+    "fadjudicacion_raw": "05-03-2027 16:00",
+    "fadjudicacion_iso": "2027-03-05T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "EXTENSIÓN RED DE ALCANTARILLADO PASAJE 23 DE NOVIEMBRE, COMUNA DE ROMERAL",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · EXTENSIÓN RED DE ALCANTARILLADO PASAJE 23 DE NOVIEMBRE, COMUNA DE ROMERAL"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "4988-45-LE26",
+    "nombre": "RED DE ALCANTARILLADO Y AGUA POTABLE PASAJE SIN NOMBRE",
+    "entidad": "I MUNICIPALIDAD DE CONCEPCION - SECPLAN MUNICIPALIDAD DE CONCEPCION",
+    "region": "Biobío",
+    "comuna": "Concepción",
+    "fpub": "28-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4988-45-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "14-01-2027 12:00",
+    "fcierre_iso": "2027-01-14T12:00:00",
+    "finicio_preguntas_raw": "28-12-2026 16:00",
+    "finicio_preguntas_iso": "2026-12-28T16:00:00",
+    "ffinal_preguntas_raw": "31-12-2026 13:00",
+    "ffinal_preguntas_iso": "2026-12-31T13:00:00",
+    "frespuestas_raw": "06-01-2027 17:00",
+    "frespuestas_iso": "2027-01-06T17:00:00",
+    "fapertura_tecnica_raw": "14-01-2027 12:01",
+    "fapertura_tecnica_iso": "2027-01-14T12:01:00",
+    "fapertura_economica_raw": "14-01-2027 12:01",
+    "fapertura_economica_iso": "2027-01-14T12:01:00",
+    "fadjudicacion_raw": "08-03-2027 13:00",
+    "fadjudicacion_iso": "2027-03-08T13:00:00"
+   },
+   "contexto": {
+    "descripcion": "El proyecto de conexión sanitaria en pasaje sin nombre con troncal en calle Pedro León Gallo del sector Cerro Chepe consiste en una obra de alcantarillado y agua potable con una extensión de 100 mts aproximado y la entrega de la última cámara al interior del sitio y agua potable al medidor al interior del sitio.\r\n\r\nen acuerdo a EE.TT y Planos adjuntos en la licitación",
+    "tipo": "LE",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Construcción Alcantarillado en Pasaje del sector Cerro Chepe"
+    ],
+    "fuente_financiamiento": "Municipalidad de Concepción"
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural"
+   ],
+   "registro": {
+    "id": "5661-81-O126",
+    "nombre": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL DE AMARGOS SAN CARLOS",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - XIV Región",
+    "region": "Los Ríos",
+    "comuna": "",
+    "fpub": "28-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5661-81-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "17-02-2027 10:59",
+    "fcierre_iso": "2027-02-17T10:59:00",
+    "finicio_preguntas_raw": "28-12-2026 22:01",
+    "finicio_preguntas_iso": "2026-12-28T22:01:00",
+    "ffinal_preguntas_raw": "13-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-13T12:00:00",
+    "frespuestas_raw": "03-02-2027 16:00",
+    "frespuestas_iso": "2027-02-03T16:00:00",
+    "fapertura_tecnica_raw": "17-02-2027 11:00",
+    "fapertura_tecnica_iso": "2027-02-17T11:00:00",
+    "fapertura_economica_raw": "03-03-2027 11:00",
+    "fapertura_economica_iso": "2027-03-03T11:00:00",
+    "fadjudicacion_raw": "16-05-2027 16:00",
+    "fadjudicacion_iso": "2027-05-16T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL DE AMARGOS SAN CARLOS, COMUNA DE CORRAL, REGION DE LOS RIOS (ETAPA DISEÑO)",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural"
+   ],
+   "registro": {
+    "id": "5661-82-O126",
+    "nombre": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL NIEBLA-LOS MOLINOS",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas - XIV Región",
+    "region": "Los Ríos",
+    "comuna": "",
+    "fpub": "28-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5661-82-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "24-02-2027 10:59",
+    "fcierre_iso": "2027-02-24T10:59:00",
+    "finicio_preguntas_raw": "28-12-2026 14:01",
+    "finicio_preguntas_iso": "2026-12-28T14:01:00",
+    "ffinal_preguntas_raw": "13-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-13T12:00:00",
+    "frespuestas_raw": "10-02-2027 16:00",
+    "frespuestas_iso": "2027-02-10T16:00:00",
+    "fapertura_tecnica_raw": "24-02-2027 11:00",
+    "fapertura_tecnica_iso": "2027-02-24T11:00:00",
+    "fapertura_economica_raw": "10-03-2027 11:00",
+    "fapertura_economica_iso": "2027-03-10T11:00:00",
+    "fadjudicacion_raw": "19-05-2027 11:00",
+    "fadjudicacion_iso": "2027-05-19T11:00:00"
+   },
+   "contexto": {
+    "descripcion": "AMPLIACION Y MEJORAMIENTO SERVICIO SANITARIO RURAL NIEBLA-LOS MOLINOS, COMUNA DE VALDIVIA, REGION DE LOS RIOS ETAPA DISEÑO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  }
+ ]
+}
