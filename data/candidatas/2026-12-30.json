@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-30T07:32:28",
+ "fecha_barrido": "30-12-2026 07:32",
+ "candidatas": [
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1063487-56-O126",
+    "nombre": "MEJORAMIENTO Y AMPLIACIÓN SSR TRABUNCURA, COMUNA DE SAN FABIÁN",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas Región del Ñuble",
+    "region": "Ñuble",
+    "comuna": "Chillán",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1063487-56-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "16-02-2027 10:00",
+    "fcierre_iso": "2027-02-16T10:00:00",
+    "finicio_preguntas_raw": "29-12-2026 20:00",
+    "finicio_preguntas_iso": "2026-12-29T20:00:00",
+    "ffinal_preguntas_raw": "11-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-11T12:00:00",
+    "frespuestas_raw": "18-01-2027 23:59",
+    "frespuestas_iso": "2027-01-18T23:59:00",
+    "fapertura_tecnica_raw": "16-02-2027 11:00",
+    "fapertura_tecnica_iso": "2027-02-16T11:00:00",
+    "fapertura_economica_raw": "26-02-2027 09:00",
+    "fapertura_economica_iso": "2027-02-26T09:00:00",
+    "fadjudicacion_raw": "31-03-2027 23:59",
+    "fadjudicacion_iso": "2027-03-31T23:59:00"
+   },
+   "contexto": {
+    "descripcion": "Obras de mejoramiento y ampliación de sistema existente, mejora de la calidad del servicio y condiciones actuales.",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  },
+  {
+   "palabras": [
+    "servicio sanitario rural"
+   ],
+   "registro": {
+    "id": "1063487-59-O126",
+    "nombre": "MEJORAMIENTO SERVICIO SANITARIO RURAL QUINCHAMALÍ, COMUNA DE CHILLÁN",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas Región del Ñuble",
+    "region": "Ñuble",
+    "comuna": "Chillán",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1063487-59-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "16-02-2027 08:00",
+    "fcierre_iso": "2027-02-16T08:00:00",
+    "finicio_preguntas_raw": "29-12-2026 20:00",
+    "finicio_preguntas_iso": "2026-12-29T20:00:00",
+    "ffinal_preguntas_raw": "11-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-11T12:00:00",
+    "frespuestas_raw": "18-01-2027 23:59",
+    "frespuestas_iso": "2027-01-18T23:59:00",
+    "fapertura_tecnica_raw": "16-02-2027 09:00",
+    "fapertura_tecnica_iso": "2027-02-16T09:00:00",
+    "fapertura_economica_raw": "25-02-2027 10:00",
+    "fapertura_economica_iso": "2027-02-25T10:00:00",
+    "fadjudicacion_raw": "31-03-2027 18:00",
+    "fadjudicacion_iso": "2027-03-31T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO SERVICIO SANITARIO RURAL QUINCHAMALÍ, COMUNA DE CHILLÁN",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1502-13-O126",
+    "nombre": "MEJORAMIENTO SSR DOMEYKO ETAPA 1, COMUNA  DE VALLENAR, REGION DE ATACAMA",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - III Región",
+    "region": "Atacama",
+    "comuna": "Copiapó",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1502-13-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "26-01-2027 10:00",
+    "fcierre_iso": "2027-01-26T10:00:00",
+    "finicio_preguntas_raw": "29-12-2026 17:12",
+    "finicio_preguntas_iso": "2026-12-29T17:12:00",
+    "ffinal_preguntas_raw": "08-01-2027 16:12",
+    "ffinal_preguntas_iso": "2027-01-08T16:12:00",
+    "frespuestas_raw": "15-01-2027 17:12",
+    "frespuestas_iso": "2027-01-15T17:12:00",
+    "fapertura_tecnica_raw": "26-01-2027 11:00",
+    "fapertura_tecnica_iso": "2027-01-26T11:00:00",
+    "fapertura_economica_raw": "03-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-03T11:00:00",
+    "fadjudicacion_raw": "15-02-2027 18:13",
+    "fadjudicacion_iso": "2027-02-15T18:13:00"
+   },
+   "contexto": {
+    "descripcion": "se refieren a las obras necesarias para el mejoramiento de una parte de la red de distribución del servicio sanitario de la localidad, con sus respectivas reconexiones de arranques y obras menores civiles.",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "FONDOS SECTORIALES"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1505-43-O126",
+    "nombre": "“MEJORAMIENTO SSR LA LAJUELA - PANAMÁ, SANTA CRUZ”.",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - VI Región",
+    "region": "O'Higgins",
+    "comuna": "Rancagua",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1505-43-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "02-02-2027 09:30",
+    "fcierre_iso": "2027-02-02T09:30:00",
+    "finicio_preguntas_raw": "29-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-29T18:00:00",
+    "ffinal_preguntas_raw": "15-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-15T12:00:00",
+    "frespuestas_raw": "26-01-2027 18:00",
+    "frespuestas_iso": "2027-01-26T18:00:00",
+    "fapertura_tecnica_raw": "02-02-2027 10:00",
+    "fapertura_tecnica_iso": "2027-02-02T10:00:00",
+    "fapertura_economica_raw": "17-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-17T11:00:00",
+    "fadjudicacion_raw": "31-05-2027 19:15",
+    "fadjudicacion_iso": "2027-05-31T19:15:00"
+   },
+   "contexto": {
+    "descripcion": "“MEJORAMIENTO SSR LA LAJUELA - PANAMÁ,\r\nSANTA CRUZ”.\r\n",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado"
+   ],
+   "registro": {
+    "id": "3671-112-LP26",
+    "nombre": "“MEJORAMIENTO PTA Y PEAS DE SISTEMA DE ALCANTARILLADO RUCAPEQUÉN CHILLÁN VIEJO” CÓD. BIP 40072887-0.",
+    "entidad": "ILUSTRE MUNICIPALIDAD DE CHILLAN VIEJO - Secplan",
+    "region": "Ñuble",
+    "comuna": "Chillán Viejo",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "180 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3671-112-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "18-01-2027 15:00",
+    "fcierre_iso": "2027-01-18T15:00:00",
+    "finicio_preguntas_raw": "29-12-2026 15:30",
+    "finicio_preguntas_iso": "2026-12-29T15:30:00",
+    "ffinal_preguntas_raw": "08-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-08T12:00:00",
+    "frespuestas_raw": "13-01-2027 18:00",
+    "frespuestas_iso": "2027-01-13T18:00:00",
+    "fapertura_tecnica_raw": "18-01-2027 15:01",
+    "fapertura_tecnica_iso": "2027-01-18T15:01:00",
+    "fapertura_economica_raw": "20-01-2027 15:05",
+    "fapertura_economica_iso": "2027-01-20T15:05:00",
+    "fadjudicacion_raw": "18-04-2027 16:21",
+    "fadjudicacion_iso": "2027-04-18T16:21:00"
+   },
+   "contexto": {
+    "descripcion": "La presente licitación tiene por objeto la ejecución del proyecto denominado “Mejoramiento PTAS y PEAS Sistema de Alcantarillado Rucapequén, Chillán Viejo”, el cual contempla obras destinadas a recuperar y mejorar las condiciones operativas y sanitarias de la Planta de Tratamiento de Aguas Servidas y de sus Plantas Elevadoras Asociadas. Las intervenciones consideran, entre otras, limpieza y rehabilitación de unidades del sistema, reposición de componentes electromecánicos e hidráulicos deteriorados, incorporación de equipamiento de respaldo eléctrico, mejoramiento de las condiciones de operación y acceso mediante obras civiles complementarias, y demás partidas necesarias para restituir el adecuado funcionamiento del sistema, todo ello conforme a las Bases Administrativas, Especificaciones Técnicas, planos y demás antecedentes de la presente licitación.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · MEJORAMIENTO PTAS Y PEAS SISTEMA DE ALCANTARILLADO RUCAPEQUEN, CHILLÁN VIEJO CÓDIGO BIP 10072887-0 PRESUPUESTO $145.795.000. SEGÚN REQUERIMIENTOS TÉCNICOS ADJUNTOS."
+    ],
+    "fuente_financiamiento": "FRIL - GORE "
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "953-26-LR26",
+    "nombre": "Serv. Distr. Agua Potable en camión Aljibe",
+    "entidad": "DELEGACIÓN PRESIDENCIAL REGIONAL DE COQUIMBO - Ministerio del Interior - Delegación Reg  Coquimbo",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "29-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "3 semanas",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=953-26-LR26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-01-2027 15:00",
+    "fcierre_iso": "2027-01-29T15:00:00",
+    "finicio_preguntas_raw": "29-12-2026 16:30",
+    "finicio_preguntas_iso": "2026-12-29T16:30:00",
+    "ffinal_preguntas_raw": "11-01-2027 15:00",
+    "ffinal_preguntas_iso": "2027-01-11T15:00:00",
+    "frespuestas_raw": "18-01-2027 15:00",
+    "frespuestas_iso": "2027-01-18T15:00:00",
+    "fapertura_tecnica_raw": "29-01-2027 15:05",
+    "fapertura_tecnica_iso": "2027-01-29T15:05:00",
+    "fapertura_economica_raw": "29-01-2027 15:05",
+    "fapertura_economica_iso": "2027-01-29T15:05:00",
+    "fadjudicacion_raw": "08-02-2027 16:00",
+    "fadjudicacion_iso": "2027-02-08T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "Servicio de distribución de agua potable en vehículos aljibes para localidades rurales de las comunas de la Provincia de Elqui, periodo comprendido entre el 01 de abril al 30 de junio de 2027.",
+    "tipo": "LR",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Vicuña (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Paihuano (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 2 comuna de Paihuano (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Andacollo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 2 comuna de Andacollo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Coquimbo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación)."
+    ],
+    "fuente_financiamiento": "Recursos de Emergencia Hídrica"
+   }
+  }
+ ]
+}
