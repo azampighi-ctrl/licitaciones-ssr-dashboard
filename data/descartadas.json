@@ -1013,5 +1013,35 @@
   "nombre": "RED DE ALCANTARILLADO Y AGUA POTABLE PASAJE SIN NOMBRE",
   "motivo": "Obra de alcantarillado y agua potable de 100 m (rubro construcción de obras civiles): obra.",
   "fecha": "29-12-2026"
+ },
+ "1063487-56-O126": {
+  "nombre": "MEJORAMIENTO Y AMPLIACIÓN SSR TRABUNCURA, COMUNA DE SAN FABIÁN",
+  "motivo": "Obra (ítem «Licitación Pública de Obra», DOH Ñuble): mejoramiento y ampliación de sistema existente.",
+  "fecha": "30-12-2026"
+ },
+ "1063487-59-O126": {
+  "nombre": "MEJORAMIENTO SERVICIO SANITARIO RURAL QUINCHAMALÍ, COMUNA DE CHILLÁN",
+  "motivo": "Obra (ítem «Licitación Pública de Obra», DOH Ñuble): mejoramiento de SSR.",
+  "fecha": "30-12-2026"
+ },
+ "1502-13-O126": {
+  "nombre": "MEJORAMIENTO SSR DOMEYKO ETAPA 1, COMUNA  DE VALLENAR, REGION DE ATACAMA",
+  "motivo": "Obra (ítem «Licitación Pública de Obra», DOH Atacama): mejoramiento de red de distribución con reconexiones de arranques.",
+  "fecha": "30-12-2026"
+ },
+ "1505-43-O126": {
+  "nombre": "“MEJORAMIENTO SSR LA LAJUELA - PANAMÁ, SANTA CRUZ”.",
+  "motivo": "Obra (ítem «Licitación Pública de Obra», DOH O'Higgins): mejoramiento de SSR.",
+  "fecha": "30-12-2026"
+ },
+ "3671-112-LP26": {
+  "nombre": "“MEJORAMIENTO PTA Y PEAS DE SISTEMA DE ALCANTARILLADO RUCAPEQUÉN CHILLÁN VIEJO” CÓD. BIP 40072887-0.",
+  "motivo": "Ejecución de obras de mejoramiento de PTAS y PEAS (obras civiles y reposición electromecánica); no es diseño ni estudio.",
+  "fecha": "30-12-2026"
+ },
+ "953-26-LR26": {
+  "nombre": "Serv. Distr. Agua Potable en camión Aljibe",
+  "motivo": "Suministro: distribución de agua potable en camión aljibe.",
+  "fecha": "30-12-2026"
  }
 }
