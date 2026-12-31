@@ -1,0 +1,213 @@
+{
+ "generado": "2026-12-31T07:32:35",
+ "fecha_barrido": "31-12-2026 07:32",
+ "candidatas": [
+  {
+   "palabras": [
+    "APR"
+   ],
+   "registro": {
+    "id": "1503-27-O126",
+    "nombre": "MEJORAMIENTO INTEGRAL SISTEMA APR LAS CAÑAS I, COMUNA DE ILLAPEL",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - IV Región",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "30-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1503-27-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "05-02-2027 10:00",
+    "fcierre_iso": "2027-02-05T10:00:00",
+    "finicio_preguntas_raw": "30-12-2026 18:05",
+    "finicio_preguntas_iso": "2026-12-30T18:05:00",
+    "ffinal_preguntas_raw": "21-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-21T12:00:00",
+    "frespuestas_raw": "29-01-2027 17:00",
+    "frespuestas_iso": "2027-01-29T17:00:00",
+    "fapertura_tecnica_raw": "05-02-2027 10:30",
+    "fapertura_tecnica_iso": "2027-02-05T10:30:00",
+    "fapertura_economica_raw": "16-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-16T10:30:00",
+    "fadjudicacion_raw": "31-05-2027 18:00",
+    "fadjudicacion_iso": "2027-05-31T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO INTEGRAL SISTEMA APR LAS CAÑAS I, COMUNA DE ILLAPEL",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "alcantarillado",
+    "impulsión"
+   ],
+   "registro": {
+    "id": "1698-27-LE26",
+    "nombre": "SERV. MANT. IMPULSIÓN DE AGUA Y ALCANTARILLADO",
+    "entidad": "CORP ADMINISTRATIVA DEL PODER JUDICIAL - Corp. Adm. del Poder Judicial - La Serena",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "30-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "36 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1698-27-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "21-01-2027 15:00",
+    "fcierre_iso": "2027-01-21T15:00:00",
+    "finicio_preguntas_raw": "30-12-2026 16:00",
+    "finicio_preguntas_iso": "2026-12-30T16:00:00",
+    "ffinal_preguntas_raw": "13-01-2027 15:00",
+    "ffinal_preguntas_iso": "2027-01-13T15:00:00",
+    "frespuestas_raw": "18-01-2027 15:00",
+    "frespuestas_iso": "2027-01-18T15:00:00",
+    "fapertura_tecnica_raw": "22-01-2027 15:00",
+    "fapertura_tecnica_iso": "2027-01-22T15:00:00",
+    "fapertura_economica_raw": "22-01-2027 15:00",
+    "fapertura_economica_iso": "2027-01-22T15:00:00",
+    "fadjudicacion_raw": "22-03-2027 15:00",
+    "fadjudicacion_iso": "2027-03-22T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "SERVICIO DE MANTENIMIENTO SISTEMAS DE IMPULSIÓN DE AGUA Y ALCANTARILLADO EN EDIFICIOS DEL PODER JUDICIAL DE LA REGIÓN DE COQUIMBO",
+    "tipo": "LE",
+    "items": [
+     "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Metodologías y tecnologías para mejorar la producción y la fabricación / Administración de edificios e instalaciones · Servicio de gasfitería y alcantarillado · SERVICIO DE MANTENIMIENTO SISTEMAS DE IMPULSIÓN DE AGUA Y ALCANTARILLADO EN EDIFICIOS DEL PODER JUDICIAL DE LA REGIÓN DE COQUIMBO"
+    ],
+    "fuente_financiamiento": "CORPORACIÓN ADMINISTRATIVA DEL PODER JUDICIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "387-72-LP26",
+    "nombre": "MEJORAMIENTO SSR PARAGUAY CHICO",
+    "entidad": "I MUNICIPALIDAD DE LOS MUERMOS - Municipalidad de Los Muermos-Adquisiciones",
+    "region": "Los Lagos",
+    "comuna": "Los Muermos",
+    "fpub": "30-12-2026",
+    "monto_raw": "$89.573.880",
+    "monto_num": 89573880,
+    "plazo": "120 días",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=387-72-LP26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "01-02-2027 15:01",
+    "fcierre_iso": "2027-02-01T15:01:00",
+    "finicio_preguntas_raw": "30-12-2026 20:00",
+    "finicio_preguntas_iso": "2026-12-30T20:00:00",
+    "ffinal_preguntas_raw": "18-01-2027 08:00",
+    "ffinal_preguntas_iso": "2027-01-18T08:00:00",
+    "frespuestas_raw": "22-01-2027 17:00",
+    "frespuestas_iso": "2027-01-22T17:00:00",
+    "fapertura_tecnica_raw": "01-02-2027 15:02",
+    "fapertura_tecnica_iso": "2027-02-01T15:02:00",
+    "fapertura_economica_raw": "01-02-2027 15:20",
+    "fapertura_economica_iso": "2027-02-01T15:20:00",
+    "fadjudicacion_raw": "26-02-2027 17:00",
+    "fadjudicacion_iso": "2027-02-26T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "Ejecución del Proyecto MEJORAMIENTO SSR PARAGUAY CHICO, LOS MUERMOS ID del proyecto: 10106260701-C conforme a las bases administrativas, planimetria, especificaciones tecnicas y demás antecedentes adjuntos.",
+    "tipo": "LP",
+    "items": [
+     "Servicios de construcción y mantenimiento / Construcción de edificios en general / Construcción de obras civiles y infraestructuras · Construcción de obras civiles · Ejecución del Proyecto \"MEJORAMIENTO SSR PARAGUAY CHICO, LOS MUERMOS\" ID del proyecto: 10106260701-C conforme a las bases administrativas, planimetría, especificaciones técnicas y demás antecedentes adjuntos."
+    ],
+    "fuente_financiamiento": "SUBDERE"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "817-74-O126",
+    "nombre": "Mejoramiento y Ampliación SSR Cañitas Río Frío",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - X Región",
+    "region": "Los Lagos",
+    "comuna": "Puerto Montt",
+    "fpub": "30-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=817-74-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "27-01-2027 14:30",
+    "fcierre_iso": "2027-01-27T14:30:00",
+    "finicio_preguntas_raw": "30-12-2026 13:01",
+    "finicio_preguntas_iso": "2026-12-30T13:01:00",
+    "ffinal_preguntas_raw": "18-01-2027 16:00",
+    "ffinal_preguntas_iso": "2027-01-18T16:00:00",
+    "frespuestas_raw": "22-01-2027 16:00",
+    "frespuestas_iso": "2027-01-22T16:00:00",
+    "fapertura_tecnica_raw": "27-01-2027 15:00",
+    "fapertura_tecnica_iso": "2027-01-27T15:00:00",
+    "fapertura_economica_raw": "04-02-2027 15:00",
+    "fapertura_economica_iso": "2027-02-04T15:00:00",
+    "fadjudicacion_raw": "30-03-2027 16:00",
+    "fadjudicacion_iso": "2027-03-30T16:00:00"
+   },
+   "contexto": {
+    "descripcion": "La Subdirección de Servicios Sanitarios Rurales  considera la ejecución de las obras civiles para el Mejoramiento del Servicio Sanitario Rural de Cañitas Rio Frio. La obra requiere la habilitación del sondaje existente, la cual posee un caudal disponible de 12 ls, el agua extraída requiere un tratamiento mediante filtro para abatir el exceso de hierro y turbiedad, además de la potabilización mediante hipoclorito de sodio. El agua se regulara mediante un estanque de hormigón armado elevado de 200m3 de capacidad y 25 m de altura, la infraestructura se ubicara en dos recintos. En el primer recinto se emplaza la captación y en un segundo recinto se proyecta el tratamiento y regulación. Desde el estanque se distribuirá el agua potable a toda la localidad a través de redes de distribución de HDPE PN 10 de 110, 90 y 75 mm de diámetro, la longitud de la red es de 16.2 km. Y se considera la instalación de 349 arranques domiciliarios.",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "953-27-LE26",
+    "nombre": "Serv. Distr. Agua Potable en camión Aljibe",
+    "entidad": "DELEGACIÓN PRESIDENCIAL REGIONAL DE COQUIMBO - Ministerio del Interior - Delegación Reg  Coquimbo",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "30-12-2026",
+    "monto_raw": "$28.678.690",
+    "monto_num": 28678690,
+    "plazo": "3 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=953-27-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "11-01-2027 16:19",
+    "fcierre_iso": "2027-01-11T16:19:00",
+    "finicio_preguntas_raw": "30-12-2026 16:30",
+    "finicio_preguntas_iso": "2026-12-30T16:30:00",
+    "ffinal_preguntas_raw": "05-01-2027 13:00",
+    "ffinal_preguntas_iso": "2027-01-05T13:00:00",
+    "frespuestas_raw": "06-01-2027 16:30",
+    "frespuestas_iso": "2027-01-06T16:30:00",
+    "fapertura_tecnica_raw": "11-01-2027 16:20",
+    "fapertura_tecnica_iso": "2027-01-11T16:20:00",
+    "fapertura_economica_raw": "11-01-2027 16:20",
+    "fapertura_economica_iso": "2027-01-11T16:20:00",
+    "fadjudicacion_raw": "15-01-2027 16:20",
+    "fadjudicacion_iso": "2027-01-15T16:20:00"
+   },
+   "contexto": {
+    "descripcion": "Servicio de distribución de agua potable en vehículos aljibes para localidades de las comunas de Paihuano Ruta 01 y Coquimbo Ruta 04, de la Provincia de Elqui, periodo comprendido entre el 18 de enero al 31 de marzo de 2027.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Paihuano (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación).",
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Distribución de agua · Servicio de distribución de agua potable en vehículos aljibes para Ruta 4 comuna de Coquimbo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación)."
+    ],
+    "fuente_financiamiento": "Recursos de Emergencia Hídrica"
+   }
+  }
+ ]
+}

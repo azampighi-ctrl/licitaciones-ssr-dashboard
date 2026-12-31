@@ -1,24 +1,26 @@
 {
  "fecha_barrido": "30-12-2026 07:32",
  "api": {
-  "fecha": "2026-12-30T07:32:28",
-  "peticiones": 73,
-  "activas": 3295,
-  "candidatas": 6,
-  "excluidas_construccion_mantencion": 30,
-  "actualizadas": 4,
-  "actas": 1,
-  "errores": 2,
+  "fecha": "2026-12-31T07:32:35",
+  "peticiones": 74,
+  "activas": 3410,
+  "candidatas": 5,
+  "excluidas_construccion_mantencion": 35,
+  "actualizadas": 5,
+  "actas": 2,
+  "errores": 3,
   "detalle_errores": [
    "1272045-6-LR26 «Suministro Agua Potable  Aljibes Olmué 2027» (candidata sin detalle, cierre 27-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
+   "2387-123-LP26 «Rep.y Mejor. APR V. San Pedro comuna de Pucón» (candidata sin detalle, cierre 19-01-2027 16:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
    "582-19-LE26 «SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD» (candidata sin detalle, cierre 04-01-2027 15:01): API 500: String or binary data would be truncated.\r\nThe statement has been terminated."
   ],
   "postulaciones_detectadas": 0,
   "novedades": [
-   "4237-14-LP26 «DISEÑO ALCANTARILLADO PMB SAN JOSE DE COLICO Y COL»: estado Cerrada → Adjudicada.",
-   "4237-14-LP26 «DISEÑO ALCANTARILLADO PMB SAN JOSE DE COLICO Y COL»: acta de adjudicación con 6 oferentes; adjudicada a MATÍAS ALBERTO ARAYA OBREQUE ($52.968.750).",
-   "896-16-LP26 «AMPLIACION RED DE MONITOREO AGUAS SUBTERRANEAS I»: estado Publicada → Cerrada.",
-   "4988-38-LE26 «ESTUDIO DE FACTIBILIDAD Y DISEÑO AGUAS LLUVIAS»: estado Publicada → Cerrada."
+   "3676-30-LP26 «DISEÑO CONSTRUCCIÓN SERVICIO APR FRUTILLAR»: estado Cerrada → Adjudicada.",
+   "3676-30-LP26 «DISEÑO CONSTRUCCIÓN SERVICIO APR FRUTILLAR»: acta de adjudicación con 3 oferentes; adjudicada a JAIME ANDRÉS CASTILLO BREVIS ($125.000.000).",
+   "2446-376-LP26 «Licitación Pública N°5192026 “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES COMUNA DE COQUIMBO.” CÓDIGO BIP 50001514-0»: estado Publicada → Cerrada.",
+   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: estado Cerrada → Adjudicada.",
+   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: acta de adjudicación con 11 oferentes; adjudicada a CONSTRUCTORA LOS LILENES SPA ($1.150.000)."
   ]
  },
  "ultimo_resumen": {

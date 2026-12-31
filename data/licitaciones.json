@@ -3325,9 +3325,28 @@
   "estado": "Revisar",
   "observaciones": "Diseño de ingeniería para la instalación del Servicio de Agua Potable Rural de Frutillar (Petorca); calza de lleno con nuestra especialidad y monto relevante. Pese a 'construcción' en el nombre, la descripción indica solo diseño; confirmar alcance y plazo en las bases.",
   "fdeteccion": "03-11-2026",
-  "estado_mp": "Cerrada",
+  "estado_mp": "Adjudicada",
   "visita_terreno": "No exige",
-  "oferentes": [],
+  "oferentes": [
+   {
+    "nombre": "JAIME ANDRÉS CASTILLO BREVIS",
+    "monto": 125000000,
+    "adjudicado": true,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "JUAN CARLOS RINCONES GALLARDO",
+    "monto": 130226218,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "H R A INGENIEROS CONSULTORES LTDA",
+    "monto": 130226218,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   }
+  ],
   "finicio_preguntas_raw": "03-11-2026 09:00",
   "finicio_preguntas_iso": "2026-11-03T09:00:00",
   "ffinal_preguntas_raw": "10-11-2026 18:00",
@@ -3338,8 +3357,8 @@
   "fapertura_tecnica_iso": "2026-11-23T17:00:00",
   "fapertura_economica_raw": "23-11-2026 17:00",
   "fapertura_economica_iso": "2026-11-23T17:00:00",
-  "fadjudicacion_raw": "30-12-2026 18:00",
-  "fadjudicacion_iso": "2026-12-30T18:00:00",
+  "fadjudicacion_raw": "30-12-2026 17:12",
+  "fadjudicacion_iso": "2026-12-30T17:12:00",
   "categoria_display": "Resultados",
   "n_grupo": 4
  },
@@ -4543,8 +4562,8 @@
   "fapertura_tecnica_iso": "2026-12-18T13:45:00",
   "fapertura_economica_raw": "18-12-2026 13:45",
   "fapertura_economica_iso": "2026-12-18T13:45:00",
-  "fadjudicacion_raw": "29-12-2026 18:00",
-  "fadjudicacion_iso": "2026-12-29T18:00:00",
+  "fadjudicacion_raw": "29-01-2027 16:04",
+  "fadjudicacion_iso": "2027-01-29T16:04:00",
   "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
@@ -4615,8 +4634,8 @@
   "fapertura_tecnica_iso": "2026-12-14T15:05:00",
   "fapertura_economica_raw": "14-12-2026 15:10",
   "fapertura_economica_iso": "2026-12-14T15:10:00",
-  "fadjudicacion_raw": "29-12-2026 18:49",
-  "fadjudicacion_iso": "2026-12-29T18:49:00",
+  "fadjudicacion_raw": "15-01-2027 13:46",
+  "fadjudicacion_iso": "2027-01-15T13:46:00",
   "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
@@ -4646,14 +4665,14 @@
   "ffinal_preguntas_iso": "2026-12-11T12:00:00",
   "frespuestas_raw": "16-12-2026 13:00",
   "frespuestas_iso": "2026-12-16T13:00:00",
-  "estado_mp": "Publicada",
+  "estado_mp": "Cerrada",
   "fapertura_tecnica_raw": "30-12-2026 15:31",
   "fapertura_tecnica_iso": "2026-12-30T15:31:00",
   "fapertura_economica_raw": "30-12-2026 15:31",
   "fapertura_economica_iso": "2026-12-30T15:31:00",
   "fadjudicacion_raw": "21-01-2027 17:30",
   "fadjudicacion_iso": "2027-01-21T17:30:00",
-  "categoria_display": "Equipos e Instrumentación (Welko)",
+  "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
   "oferentes": [],
@@ -4792,17 +4811,84 @@
   "ffinal_preguntas_iso": "2026-12-12T18:00:00",
   "frespuestas_raw": "16-12-2026 17:00",
   "frespuestas_iso": "2026-12-16T17:00:00",
-  "estado_mp": "Cerrada",
+  "estado_mp": "Adjudicada",
   "fapertura_tecnica_raw": "24-12-2026 10:00",
   "fapertura_tecnica_iso": "2026-12-24T10:00:00",
   "fapertura_economica_raw": "24-12-2026 10:00",
   "fapertura_economica_iso": "2026-12-24T10:00:00",
-  "fadjudicacion_raw": "29-12-2026 18:00",
-  "fadjudicacion_iso": "2026-12-29T18:00:00",
+  "fadjudicacion_raw": "30-12-2026 22:54",
+  "fadjudicacion_iso": "2026-12-30T22:54:00",
   "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "Verificar visita",
-  "oferentes": [],
+  "oferentes": [
+   {
+    "nombre": "CRISTIAN ALEJANDRO FIGUEROA ARIBEL",
+    "monto": 1590000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "DISTRIBUIDORA NACIONAL LIMITADA",
+    "monto": 1568000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "VERA Y BAHAMONDEZ INGENIERÍA LIMITADA",
+    "monto": 1100000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "MARCOS DANIEL ANTILEO COLIHUINCA",
+    "monto": 1400000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "FELIPE ANDRES BUSTAMANTE BURDILES",
+    "monto": 1200000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "CONSTRUCTORA LOS LILENES SPA",
+    "monto": 1150000,
+    "adjudicado": true,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "RIBASTÍAS ET AL LIMITADA",
+    "monto": 1280880,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "DANIEL DE JESUS URRUTIA OYARZO",
+    "monto": 1200000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "GABRIEL ANGEL FIGUEROA NEIRA",
+    "monto": 1600000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "JAIME ALEJANDRO HIDALGO JARA",
+    "monto": 1290000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "RICHARD WILDO DÍAZ BAEZA",
+    "monto": 1250000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   }
+  ],
   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707423-91-L126",
   "id": "707423-91-L126",
   "nombre": "SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA",
