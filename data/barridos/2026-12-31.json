@@ -1,0 +1,12 @@
+{
+ "fecha_barrido": "31-12-2026 07:32",
+ "nuevas": [],
+ "actualizaciones": [],
+ "descartadas": [
+  {"id":"1503-27-O126","nombre":"MEJORAMIENTO INTEGRAL SISTEMA APR LAS CAÑAS I, COMUNA DE ILLAPEL","motivo":"Obra (ítem «Licitación Pública de Obra», DOH Coquimbo): mejoramiento integral de sistema APR."},
+  {"id":"1698-27-LE26","nombre":"SERV. MANT. IMPULSIÓN DE AGUA Y ALCANTARILLADO","motivo":"Mantención de sistemas en edificios del Poder Judicial; no corresponde."},
+  {"id":"387-72-LP26","nombre":"MEJORAMIENTO SSR PARAGUAY CHICO","motivo":"Obra: ejecución del proyecto (construcción de obras civiles), Municipalidad de Los Muermos."},
+  {"id":"817-74-O126","nombre":"Mejoramiento y Ampliación SSR Cañitas Río Frío","motivo":"Obra (ítem «Licitación Pública de Obra», DOH Los Lagos): estanque, redes y arranques."},
+  {"id":"953-27-LE26","nombre":"Serv. Distr. Agua Potable en camión Aljibe","motivo":"Suministro: distribución de agua en camión aljibe."}
+ ]
+}
