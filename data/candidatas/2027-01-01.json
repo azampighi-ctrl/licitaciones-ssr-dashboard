@@ -1,0 +1,335 @@
+{
+ "generado": "2027-01-01T07:32:27",
+ "fecha_barrido": "01-01-2027 07:32",
+ "candidatas": [
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1503-29-O126",
+    "nombre": "MEJORAMIENTO INTEGRAL SSR BATUCO, COMUNA DE SALAMANCA",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - IV Región",
+    "region": "Coquimbo",
+    "comuna": "La Serena",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1503-29-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "27-01-2027 09:00",
+    "fcierre_iso": "2027-01-27T09:00:00",
+    "finicio_preguntas_raw": "31-12-2026 15:05",
+    "finicio_preguntas_iso": "2026-12-31T15:05:00",
+    "ffinal_preguntas_raw": "13-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-13T12:00:00",
+    "frespuestas_raw": "20-01-2027 17:00",
+    "frespuestas_iso": "2027-01-20T17:00:00",
+    "fapertura_tecnica_raw": "27-01-2027 09:30",
+    "fapertura_tecnica_iso": "2027-01-27T09:30:00",
+    "fapertura_economica_raw": "09-02-2027 09:30",
+    "fapertura_economica_iso": "2027-02-09T09:30:00",
+    "fadjudicacion_raw": "28-06-2027 18:00",
+    "fadjudicacion_iso": "2027-06-28T18:00:00"
+   },
+   "contexto": {
+    "descripcion": "MEJORAMIENTO INTEGRAL SSR BATUCO, COMUNA DE SALAMANCA",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": "Sectorial"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-25-O126",
+    "nombre": "DISEÑO AMPLIACIÓN Y MEJORAMIENTO SSR SANTA ROSA EL ROBLE",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-25-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "25-01-2027 15:30",
+    "fcierre_iso": "2027-01-25T15:30:00",
+    "finicio_preguntas_raw": "31-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-31T13:00:00",
+    "ffinal_preguntas_raw": "11-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-11T12:00:00",
+    "frespuestas_raw": "18-01-2027 18:00",
+    "frespuestas_iso": "2027-01-18T18:00:00",
+    "fapertura_tecnica_raw": "25-01-2027 15:31",
+    "fapertura_tecnica_iso": "2027-01-25T15:31:00",
+    "fapertura_economica_raw": "04-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-04T10:30:00",
+    "fadjudicacion_raw": "15-03-2027 15:00",
+    "fadjudicacion_iso": "2027-03-15T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SERVICIO SANITARIO RURAL SANTA ROSA EL ROBLE, COMUNA DE LLAY LLAY, PROVINCIA DE SAN FELIPE, REGIÓN DE VALPARAÍSO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-26-O126",
+    "nombre": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR EL TOTORAL Y SSR AGUAS BUENAS",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-26-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "26-01-2027 10:30",
+    "fcierre_iso": "2027-01-26T10:30:00",
+    "finicio_preguntas_raw": "31-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-31T13:00:00",
+    "ffinal_preguntas_raw": "12-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-12T12:00:00",
+    "frespuestas_raw": "19-01-2027 18:00",
+    "frespuestas_iso": "2027-01-19T18:00:00",
+    "fapertura_tecnica_raw": "26-01-2027 10:31",
+    "fapertura_tecnica_iso": "2027-01-26T10:31:00",
+    "fapertura_economica_raw": "05-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-05T10:30:00",
+    "fadjudicacion_raw": "16-03-2027 15:31",
+    "fadjudicacion_iso": "2027-03-16T15:31:00"
+   },
+   "contexto": {
+    "descripcion": "Diseño de Ampliación y Mejoramiento SSR El Totoral y SSR Aguas Buenas, comunas de El Quisco y San Antonio, Región de Valparaíso ",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-27-O126",
+    "nombre": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR EL ZAINO Y SSR POBLACIÓN HIDALGO",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-27-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "27-01-2027 10:30",
+    "fcierre_iso": "2027-01-27T10:30:00",
+    "finicio_preguntas_raw": "31-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-31T13:00:00",
+    "ffinal_preguntas_raw": "13-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-13T12:00:00",
+    "frespuestas_raw": "20-01-2027 18:00",
+    "frespuestas_iso": "2027-01-20T18:00:00",
+    "fapertura_tecnica_raw": "27-01-2027 10:31",
+    "fapertura_tecnica_iso": "2027-01-27T10:31:00",
+    "fapertura_economica_raw": "08-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-08T10:30:00",
+    "fadjudicacion_raw": "22-03-2027 15:00",
+    "fadjudicacion_iso": "2027-03-22T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR LAS CORTADERAS EL ZAINO, TABOLANGO Y JAHUELITO Y SSR POBLACIÓN HIDALGO, COMUNAS DE SANTA MARÍA Y PUTAENDO, REGIÓN DE VALPARAÍSO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-28-O126",
+    "nombre": "DISEÑO DE AMPL. Y MEJ. SSR MANUEL MONTT, SSR PADRE HURTADO Y SSR PARADERO 4",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-28-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "28-01-2027 10:30",
+    "fcierre_iso": "2027-01-28T10:30:00",
+    "finicio_preguntas_raw": "31-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-31T13:00:00",
+    "ffinal_preguntas_raw": "14-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-14T12:00:00",
+    "frespuestas_raw": "21-01-2027 18:00",
+    "frespuestas_iso": "2027-01-21T18:00:00",
+    "fapertura_tecnica_raw": "28-01-2027 10:31",
+    "fapertura_tecnica_iso": "2027-01-28T10:31:00",
+    "fapertura_economica_raw": "09-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-09T10:30:00",
+    "fadjudicacion_raw": "20-03-2029 15:00",
+    "fadjudicacion_iso": "2029-03-20T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR MANUEL MONTT, SSR PADRE HURTADO Y SSR PARADERO 4, COMUNAS DE PETORCA Y CABILDO, REGIÓN DE VALPARAÍSO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "SSR"
+   ],
+   "registro": {
+    "id": "1504-29-O126",
+    "nombre": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR RENACER Y SSR LA VICTORIA",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - V Región",
+    "region": "Valparaíso",
+    "comuna": "Limache",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1504-29-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "29-01-2027 10:30",
+    "fcierre_iso": "2027-01-29T10:30:00",
+    "finicio_preguntas_raw": "31-12-2026 13:00",
+    "finicio_preguntas_iso": "2026-12-31T13:00:00",
+    "ffinal_preguntas_raw": "15-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-15T12:00:00",
+    "frespuestas_raw": "22-01-2027 18:00",
+    "frespuestas_iso": "2027-01-22T18:00:00",
+    "fapertura_tecnica_raw": "29-01-2027 10:31",
+    "fapertura_tecnica_iso": "2027-01-29T10:31:00",
+    "fapertura_economica_raw": "10-02-2027 10:30",
+    "fapertura_economica_iso": "2027-02-10T10:30:00",
+    "fadjudicacion_raw": "30-03-2027 15:00",
+    "fadjudicacion_iso": "2027-03-30T15:00:00"
+   },
+   "contexto": {
+    "descripcion": "DISEÑO DE AMPLIACIÓN Y MEJORAMIENTO SSR RENACER Y SSR LA VICTORIA, COMUNAS DE QUINTERO Y LIMACHE, REGIÓN DE VALPARAÍSO",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Consultoria · Licitación Pública de Consultoria"
+    ],
+    "fuente_financiamiento": "SECTORIAL"
+   }
+  },
+  {
+   "palabras": [
+    "agua potable",
+    "SSR"
+   ],
+   "registro": {
+    "id": "1506-55-O126",
+    "nombre": "AMPLIACIÓN Y MEJORAMIENTO SISTEMA AGUA POTABLE SSR SAN GABRIEL – LA AGUADA, LONGAVÍ",
+    "entidad": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF - Dirección de Obras Hidráulicas  - VII Región",
+    "region": "Maule",
+    "comuna": "Talca",
+    "fpub": "31-12-2026",
+    "monto_raw": "No informado en ficha pública",
+    "monto_num": null,
+    "plazo": "No especificado en ficha",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1506-55-O126",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "12-02-2027 11:00",
+    "fcierre_iso": "2027-02-12T11:00:00",
+    "finicio_preguntas_raw": "31-12-2026 18:00",
+    "finicio_preguntas_iso": "2026-12-31T18:00:00",
+    "ffinal_preguntas_raw": "15-01-2027 17:00",
+    "ffinal_preguntas_iso": "2027-01-15T17:00:00",
+    "frespuestas_raw": "01-02-2027 19:00",
+    "frespuestas_iso": "2027-02-01T19:00:00",
+    "fapertura_tecnica_raw": "12-02-2027 11:01",
+    "fapertura_tecnica_iso": "2027-02-12T11:01:00",
+    "fapertura_economica_raw": "24-02-2027 11:00",
+    "fapertura_economica_iso": "2027-02-24T11:00:00",
+    "fadjudicacion_raw": "12-04-2027 19:00",
+    "fadjudicacion_iso": "2027-04-12T19:00:00"
+   },
+   "contexto": {
+    "descripcion": "AMPLIACIÓN Y MEJORAMIENTO SISTEMA AGUA POTABLE SSR SAN GABRIEL – LA AGUADA, LONGAVÍ",
+    "tipo": "O1",
+    "items": [
+     "Consultoria / Consultoria / Planificación y Factibilidad · Licitación Pública de Obra · Licitación Pública de Obra"
+    ],
+    "fuente_financiamiento": ""
+   }
+  },
+  {
+   "palabras": [
+    "agua potable"
+   ],
+   "registro": {
+    "id": "4080-33-LE26",
+    "nombre": "ADQUISICIÓN AGUA POTABLE A GRANEL CAMIONES ALJIBE",
+    "entidad": "I MUNICIPALIDAD DE CABRERO - Secretaria Comunal De Planificacion",
+    "region": "Biobío",
+    "comuna": "Cabrero",
+    "fpub": "31-12-2026",
+    "monto_raw": "$11.700.000",
+    "monto_num": 11700000,
+    "plazo": "12 meses",
+    "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4080-33-LE26",
+    "visita_terreno": "Verificar visita",
+    "estado_mp": "Publicada",
+    "fcierre_raw": "07-01-2027 15:00",
+    "fcierre_iso": "2027-01-07T15:00:00",
+    "finicio_preguntas_raw": "31-12-2026 12:30",
+    "finicio_preguntas_iso": "2026-12-31T12:30:00",
+    "ffinal_preguntas_raw": "04-01-2027 12:00",
+    "ffinal_preguntas_iso": "2027-01-04T12:00:00",
+    "frespuestas_raw": "05-01-2027 17:00",
+    "frespuestas_iso": "2027-01-05T17:00:00",
+    "fapertura_tecnica_raw": "07-01-2027 15:10",
+    "fapertura_tecnica_iso": "2027-01-07T15:10:00",
+    "fapertura_economica_raw": "07-01-2027 15:10",
+    "fapertura_economica_iso": "2027-01-07T15:10:00",
+    "fadjudicacion_raw": "25-02-2027 17:00",
+    "fadjudicacion_iso": "2027-02-25T17:00:00"
+   },
+   "contexto": {
+    "descripcion": "La presente licitación pública tiene por objeto la adquisición de agua potable a granel, apta para consumo humano, para el abastecimiento de los camiones aljibe dispuestos por la Ilustre Municipalidad de Cabrero, para su posterior distribución a las familias y personas de los sectores de la comuna que determine la Municipalidad y que requieren de este apoyo social.",
+    "tipo": "LE",
+    "items": [
+     "Servicios básicos y de información pública / Servicios básicos / Servicios relacionados con el agua · Abastecimiento de agua · Agua potable a granel, apta para consumo humano, suministrada y cargada en los camiones aljibe municipales en el punto de carga ofertado. Volumen máximo: 7.280 m3. Se oferta el precio unitario neto por m3, según Bases Técnicas."
+    ],
+    "fuente_financiamiento": "Presupuesto Municipal 2027"
+   }
+  }
+ ]
+}

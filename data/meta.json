@@ -1,13 +1,13 @@
 {
  "fecha_barrido": "31-12-2026 07:32",
  "api": {
-  "fecha": "2026-12-31T07:32:35",
-  "peticiones": 74,
-  "activas": 3410,
-  "candidatas": 5,
-  "excluidas_construccion_mantencion": 35,
-  "actualizadas": 5,
-  "actas": 2,
+  "fecha": "2027-01-01T07:32:27",
+  "peticiones": 81,
+  "activas": 3536,
+  "candidatas": 8,
+  "excluidas_construccion_mantencion": 42,
+  "actualizadas": 2,
+  "actas": 1,
   "errores": 3,
   "detalle_errores": [
    "1272045-6-LR26 «Suministro Agua Potable  Aljibes Olmué 2027» (candidata sin detalle, cierre 27-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
@@ -16,11 +16,9 @@
   ],
   "postulaciones_detectadas": 0,
   "novedades": [
-   "3676-30-LP26 «DISEÑO CONSTRUCCIÓN SERVICIO APR FRUTILLAR»: estado Cerrada → Adjudicada.",
-   "3676-30-LP26 «DISEÑO CONSTRUCCIÓN SERVICIO APR FRUTILLAR»: acta de adjudicación con 3 oferentes; adjudicada a JAIME ANDRÉS CASTILLO BREVIS ($125.000.000).",
-   "2446-376-LP26 «Licitación Pública N°5192026 “PREVENCIÓN APOYO PARA EQUIPAMIENTOS DE LOS SERVICIOS SANITARIOS RURALES COMUNA DE COQUIMBO.” CÓDIGO BIP 50001514-0»: estado Publicada → Cerrada.",
-   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: estado Cerrada → Adjudicada.",
-   "707423-91-L126 «SERVICIO DE ELABORACION DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL JARDIN INFANTIL TORTUGUITA DE LA REGION DE LA ARAUCANIA»: acta de adjudicación con 11 oferentes; adjudicada a CONSTRUCTORA LOS LILENES SPA ($1.150.000)."
+   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: estado Cerrada → Adjudicada.",
+   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: acta de adjudicación con 5 oferentes; adjudicada a INGENIERIA MOLINA LIMITADA ($16.800.000).",
+   "552578-71-LE26 «ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL»: estado Cerrada → Revocada."
   ]
  },
  "ultimo_resumen": {

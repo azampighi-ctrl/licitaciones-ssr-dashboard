@@ -4207,17 +4207,48 @@
   "ffinal_preguntas_iso": "2026-11-25T15:00:00",
   "frespuestas_raw": "26-11-2026 17:30",
   "frespuestas_iso": "2026-11-26T17:30:00",
-  "estado_mp": "Cerrada",
+  "estado_mp": "Adjudicada",
   "fapertura_tecnica_raw": "04-12-2026 15:30",
   "fapertura_tecnica_iso": "2026-12-04T15:30:00",
   "fapertura_economica_raw": "04-12-2026 15:30",
   "fapertura_economica_iso": "2026-12-04T15:30:00",
-  "fadjudicacion_raw": "28-12-2026 15:30",
-  "fadjudicacion_iso": "2026-12-28T15:30:00",
+  "fadjudicacion_raw": "31-12-2026 11:16",
+  "fadjudicacion_iso": "2026-12-31T11:16:00",
   "categoria_display": "Resultados",
   "n_grupo": 1,
   "visita_terreno": "No exige",
-  "oferentes": [],
+  "oferentes": [
+   {
+    "nombre": "DISTRIBUIDORA NACIONAL LIMITADA",
+    "monto": 16150001,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "INGENIERIA MOLINA LIMITADA",
+    "monto": 16800000,
+    "adjudicado": true,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "INGENIERIA SOCIAL A Y P LIMITADA",
+    "monto": 16500000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "MJM INGENIERIA Y CONSULTORIA SPA",
+    "monto": 15900000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   },
+   {
+    "nombre": "GUIDO ANDRÉS JARA ORELLANA",
+    "monto": 16000000,
+    "adjudicado": false,
+    "estado": "Aceptada"
+   }
+  ],
   "link": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4179-59-LE26",
   "id": "4179-59-LE26",
   "nombre": "Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro",
@@ -4521,7 +4552,7 @@
   "ffinal_preguntas_iso": "2026-12-03T16:00:00",
   "frespuestas_raw": "15-12-2026 19:00",
   "frespuestas_iso": "2026-12-15T19:00:00",
-  "estado_mp": "Cerrada",
+  "estado_mp": "Revocada",
   "fapertura_tecnica_raw": "21-12-2026 18:00",
   "fapertura_tecnica_iso": "2026-12-21T18:00:00",
   "fapertura_economica_raw": "21-12-2026 18:00",
