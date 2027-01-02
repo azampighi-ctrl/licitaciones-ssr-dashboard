@@ -1,13 +1,13 @@
 {
- "fecha_barrido": "01-01-2027 07:32",
+ "fecha_barrido": "02-01-2027 07:32",
  "api": {
-  "fecha": "2027-01-01T07:32:27",
-  "peticiones": 81,
+  "fecha": "2027-01-02T07:32:30",
+  "peticiones": 72,
   "activas": 3536,
-  "candidatas": 8,
+  "candidatas": 0,
   "excluidas_construccion_mantencion": 42,
-  "actualizadas": 2,
-  "actas": 1,
+  "actualizadas": 0,
+  "actas": 0,
   "errores": 3,
   "detalle_errores": [
    "1272045-6-LR26 «Suministro Agua Potable  Aljibes Olmué 2027» (candidata sin detalle, cierre 27-01-2027 15:00): API 500: String or binary data would be truncated.\r\nThe statement has been terminated.",
@@ -15,15 +15,11 @@
    "582-19-LE26 «SERVICIO DISTRIBUCIÓN DE AGUA POTABLE SSR ANCUD» (candidata sin detalle, cierre 04-01-2027 15:01): API 500: String or binary data would be truncated.\r\nThe statement has been terminated."
   ],
   "postulaciones_detectadas": 0,
-  "novedades": [
-   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: estado Cerrada → Adjudicada.",
-   "4179-59-LE26 «Estudio diseño pavimentación aguas lluvias calle Rio Cautin Lautaro»: acta de adjudicación con 5 oferentes; adjudicada a INGENIERIA MOLINA LIMITADA ($16.800.000).",
-   "552578-71-LE26 «ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL»: estado Cerrada → Revocada."
-  ]
+  "novedades": []
  },
  "ultimo_resumen": {
-  "nuevas": 5,
+  "nuevas": 0,
   "actualizadas": 0,
-  "descartadas": 3
+  "descartadas": 0
  }
 }
